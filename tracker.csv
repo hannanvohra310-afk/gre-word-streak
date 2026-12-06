@@ -1,0 +1,1260 @@
+#,Day,ID,Word,Meaning,First-look line,FL1 line,FL1 voice,FL1 comic,FL2 line,FL2 voice,FL2 comic,Everyday life line,Everyday life voice,Everyday life comic,Overheard line,Overheard voice,Overheard comic,At work line,At work voice,At work comic,Reels ready (of 5),Status
+1,1,L1G1-1,Anticipate,expect or prepare for something before it happens,I anticipated this storm! My umbrella was ready before the first drop!,✓,✓,✓,,,,✓,✓,✓,✓,✓,✓,✓,✓,✓,4,In progress
+2,1,L1G1-2,Forecast,predict a future event or trend,Tonight's forecast: sunshine in the east... and thunderstorms by midnight!,✓,✓,✓,,,,✓,✓,✓,✓,✓,✓,✓,✓,✓,4,In progress
+3,1,L1G1-3,Foresight / Foresee,ability to see or know beforehand,"Stop! STOP! A little foresight, people: that bridge ahead is broken!",✓,✓,✓,,,,✓,✓,✓,✓,✓,✓,✓,✓,✓,4,In progress
+4,1,L1G1-4,Foretell,predict or indicate beforehand,The crystal ball... foretells... a crown in your future.,✓,✓,✓,,,,✓,✓,✓,✓,✓,✓,✓,✓,✓,4,In progress
+5,1,L1G1-5,Portend,be a sign that something is likely to happen,A crow... dark clouds... falling sales... this can only portend trouble.,✓,✓,✓,,,,✓,✓,✓,✓,✓,✓,✓,✓,✓,4,In progress
+6,1,L1G1-6,Presage,be a sign or warning of a future event,"Those cracks presage a flood! Everyone, to higher ground! NOW!",✓,✓,✓,,,,✓,✓,✓,✓,✓,✓,✓,✓,✓,4,In progress
+7,1,L1G1-7,Prescience,knowledge of an event before it happens,Laugh all you like. My prescience says you'll want these by noon.,✓,✓,✓,,,,✓,✓,✓,✓,✓,✓,✓,✓,✓,4,In progress
+8,1,L1G1-8,Prognosis,a prediction of the likely outcome,"Great prognosis! With this healing, you'll be running again by spring!",✓,✓,✓,,,,✓,✓,✓,✓,✓,✓,✓,✓,✓,4,In progress
+9,1,L1G2-1,Forebode,suggest that something bad is likely to happen,This silence... it FOREBODES something terrible.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+10,1,L1G2-2,Foreshadow,give an advance indication of a future event,That first scene FORESHADOWS the twist. Watch closely.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+11,2,L1G2-3,Ominous,suggesting that something bad is about to happen,Those clouds look OMINOUS. Turn the boat around.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+12,2,L1G2-4,Premonition,a strong feeling that something is about to happen,I had a PREMONITION... don't board that train!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+13,2,L1G3-1,Daunting,intimidating because something seems difficult,That mountain looks DAUNTING... but I'm climbing it!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+14,2,L1G3-2,Intimidate,frighten or overawe someone,Hand over your lunch. I INTIMIDATE everyone.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+15,2,L1G3-3,Sinister,suggesting evil or harm,Welcome to my castle... stay a while.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+16,2,L1G3-4,Coward,a person who lacks courage,Nope! Nope! I'm a total COWARD. You go first!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+17,2,L1G4-1,Enrage,make extremely angry,This unfair decision ENRAGES every worker here!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+18,2,L1G4-2,Fume,be extremely angry,Ignored again! I just sit here and FUME!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+19,2,L1G4-3,Incense,make extremely angry,That accusation INCENSES me. How dare you!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+20,2,L1G4-4,Indignation,anger caused by perceived injustice,I'm full of INDIGNATION. This ruling is unjust!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+21,3,L1G4-5,Infuriate,make extremely angry,Another delay? This INFURIATES me!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+22,3,L1G4-6,Irate,extremely angry,I am IRATE! I demand to see the manager!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+23,3,L1G4-7,Ire,strong anger,That new tax drew the IRE of the whole town.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+24,3,L1G4-8,Livid,furiously angry,I'm LIVID! You deleted my whole thesis?!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+25,3,L1G4-9,Wrath,"extreme anger, often expressed as punishment",Feel the WRATH of the king!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+26,3,L1G5-1,Cerebral,intellectual rather than emotional,"Let's be CEREBRAL about this, not emotional.",✓,✓,✓,,,,,,,,,,,,,1,In progress
+27,3,L1G5-2,Erudite,highly educated and knowledgeable,"As the ERUDITE scholar, I've read every book here.",✓,✓,✓,,,,,,,,,,,,,1,In progress
+28,3,L1G5-3,Enlightened / Enlightenment,having or giving deeper understanding,"After meditating, I feel truly ENLIGHTENED.",✓,✓,✓,,,,,,,,,,,,,1,In progress
+29,3,L1G5-4,Pundit,an expert who comments publicly on a subject,"As your political PUNDIT, here's what tonight means.",✓,✓,✓,,,,,,,,,,,,,1,In progress
+30,3,L1G5-5,Refined / Refinement,"polished, cultured, or improved through development","A REFINED palate, darling. Only the finest tea.",✓,✓,✓,,,,,,,,,,,,,1,In progress
+31,4,L1G6-1,Adept,highly skilled or proficient,I'm ADEPT at this. Watch me solve it!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+32,4,L1G6-2,Adroit,"clever and skillful, especially in handling situations",An ADROIT answer always gets you out of trouble.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+33,4,L1G6-3,Consummate,extremely skilled or accomplished,A CONSUMMATE professional never misses a step.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+34,4,L1G6-4,Deft,skillful and quick,One DEFT move and the bomb is defused!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+35,4,L1G6-5,Dexterous,"skillful, especially with the hands",A surgeon must be DEXTEROUS. Steady hands.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+36,4,L1G6-6,Finesse,skillful handling of a difficult situation,"Diplomacy requires FINESSE, my friend.",✓,✓,✓,,,,,,,,,,,,,1,In progress
+37,4,L1G6-7,Proficient,competent or skilled through practice,I'm PROFICIENT in three languages! Bonjour! Hola!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+38,4,L1G6-8,Prowess,great skill or ability,Behold my PROWESS with the sword!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+39,4,L1G6-9,Inept,lacking skill or competence,Oops! I'm totally INEPT at cooking!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+40,4,L1G6-10,Maladroit,clumsy or awkward in action,So MALADROIT... I broke the vase again.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+41,5,L1G7-1,Agile,able to move quickly and easily; adaptable,"Stay AGILE! Dodge, jump, roll!",✓,✓,✓,,,,,,,,,,,,,1,In progress
+42,5,L1G7-2,Lithe,flexible and graceful in movement,The dancer is so LITHE... she moves like water.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+43,5,L1G7-3,Supple,flexible and easily bent or adapted,"Yoga keeps me SUPPLE. Look, I can touch my toes!",✓,✓,✓,,,,,,,,,,,,,1,In progress
+44,5,L1G8-1,Circuitous,indirect; following a winding route,We took a CIRCUITOUS route. Three hours for a ten-minute drive.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+45,5,L1G8-2,Convoluted,extremely complicated and hard to follow,"This contract is so CONVOLUTED, I can't follow it!",✓,✓,✓,,,,,,,,,,,,,1,In progress
+46,5,L1G8-3,Complicated,made difficult by many connected parts,It's more COMPLICATED than it looks.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+47,5,L1G8-4,Intertwined,closely connected or woven together,Our families' stories are INTERTWINED.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+48,5,L1G8-5,Involved,complicated or requiring considerable effort,The recipe is rather INVOLVED. Forty-seven steps.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+49,5,L1G8-6,Meander,follow a winding course; wander without direction,Let the river MEANDER... no rush.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+50,5,L1G8-7,Tortuous,full of twists and turns; excessively complicated,This mountain road is TORTUOUS. Hold on!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+51,6,L1G9-1,Affinity,a natural liking or connection,I have such an AFFINITY for cats!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+52,6,L1G9-2,Aptitude,natural ability or talent for something,This kid has a real APTITUDE for math!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+53,6,L1G9-3,Bent,a natural tendency or inclination,She always had a BENT for science.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+54,6,L1G9-4,Disposed,inclined or willing to do something,I'm favorably DISPOSED toward your proposal.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+55,6,L1G9-5,Penchant,a strong liking or tendency,I have a PENCHANT for unusual hats.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+56,6,L1G9-6,Predilection,a strong preference or liking,I have a PREDILECTION for classical music.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+57,6,L1G9-7,Predisposition,a natural tendency or susceptibility,My PREDISPOSITION toward caution kept me safe.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+58,6,L1G9-8,Proclivity,a natural tendency or inclination,I have a PROCLIVITY for risk. Let's skydive!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+59,6,L1G9-9,Propensity,a natural tendency to behave in a particular way,I have a PROPENSITY to overthink everything.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+60,6,L1G10-1,Futile,incapable of producing a useful result; pointless,Arguing with him is FUTILE. Pointless.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+61,7,L1G10-2,Ineffectual,not producing the desired result,The reform was INEFFECTUAL. Nothing changed.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+62,7,L1G10-3,Efficacy,the ability to produce the intended result,The trial proved the EFFICACY of our medicine!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+63,7,L1G10-4,Feckless,"weak, ineffective, and irresponsible",FECKLESS fool! You lost the map AND the boat!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+64,7,L1G11-1,Aghast,filled with shock or horror,I'm AGHAST! Who destroyed the garden?!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+65,7,L1G11-2,Appalling,"extremely bad, shocking, or horrifying",These conditions are simply APPALLING.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+66,7,L1G11-3,Egregious,outstandingly bad or shocking,This report contains an EGREGIOUS error!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+67,7,L1G11-4,Ghastly,"extremely unpleasant, frightening, or ugly",What a GHASTLY scene...,✓,✓,✓,,,,,,,,,,,,,1,In progress
+68,7,L1G11-5,Gross,disgusting or offensive; also flagrant (gross negligence) or total before deductions,Ewww! That smell is GROSS!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+69,7,L1G11-6,Gruesome,causing horror or disgust,The documentary showed GRUESOME images.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+70,7,L1G11-7,Heinous,shockingly evil or wicked,A HEINOUS crime. The thief stole from orphans.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+71,8,L1G11-8,Hideous,extremely ugly or unpleasant,That statue is HIDEOUS!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+72,8,L1G11-9,Horrendous,extremely unpleasant or shocking,The storm caused HORRENDOUS damage.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+73,8,L1G11-10,Monstrous,"extremely cruel, ugly, or unnatural",What a MONSTROUS act!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+74,8,L1G11-11,Morbid,having an unhealthy interest in death or unpleasant subjects,I have a MORBID interest in old graveyards.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+75,8,L1G11-12,Unsightly,unpleasant or unattractive to look at,That building is UNSIGHTLY. Tear it down.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+76,8,L1G11-13,Vile,"extremely unpleasant, immoral, or wicked","A VILE villain, wicked to the core.",✓,✓,✓,,,,,,,,,,,,,1,In progress
+77,8,L1G12-1,Aesthetic,concerned with beauty or artistic taste; (noun) a set of artistic principles or a style,I love the café's minimalist AESTHETIC.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+78,8,L1G12-2,Comely,pleasant-looking; attractive,What a COMELY young couple.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+79,8,L1G13-1,Disjointed,lacking connection or coherence,Your explanation is so DISJOINTED. I'm lost.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+80,8,L1G13-2,Polarize,divide into two sharply opposed groups,"This issue POLARIZES everyone. Two sides, no middle.",✓,✓,✓,,,,,,,,,,,,,1,In progress
+81,9,L1G13-3,Segregate,separate people or things from one another,The old system SEGREGATED people. It was wrong.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+82,9,L1G13-4,Nexus,a connection or link between things,The NEXUS between poverty and crime is clear.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+83,9,L1G14-1,Prodigy,a young person with exceptional talent,A seven-year-old chess PRODIGY just beat the champion!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+84,9,L1G14-2,Precocious,unusually advanced at a young age,Such a PRECOCIOUS child! Reading at three!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+85,9,L1G15-1,Avert,prevent something bad from happening,Brakes! Quick action AVERTED a disaster!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+86,9,L1G15-2,Circumvent,avoid a rule or obstacle by going around it,There's always a way to CIRCUMVENT the rules.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+87,9,L1G15-3,Deflect,turn aside or divert attention,I DEFLECTED that criticism with a joke!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+88,9,L1G15-4,Elude / Elusive,escape or avoid; difficult to grasp,You'll never catch me. I always ELUDE the guards!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+89,9,L1G15-5,Evade / Evasive,avoid or escape; avoiding a direct answer,I'd rather not say... I EVADE every question.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+90,9,L1G15-6,Shirk,avoid a duty or responsibility,Chores? Nah. I SHIRK my duties. Nap time!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+91,10,L1G15-7,Skirt,avoid dealing with something directly,The report SKIRTED the central issue entirely.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+92,10,L1G15-8,Swerve,change direction suddenly,Hold on! I'm going to SWERVE!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+93,10,L1G15-9,Head-On,directly and without avoidance,We face this problem HEAD-ON.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+94,10,L1G15-10,Inevitable,certain to happen; unavoidable,"Some change is INEVITABLE, kid.",✓,✓,✓,,,,,,,,,,,,,1,In progress
+95,10,L1G15-11,Unavoidable,impossible to prevent or escape,"Sorry, the delay was UNAVOIDABLE. Look at that traffic.",✓,✓,✓,,,,,,,,,,,,,1,In progress
+96,10,L1G16-1,Fumble,handle awkwardly or clumsily,I FUMBLED the keys! Down the drain!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+97,10,L1G16-2,Gauche,socially awkward or lacking tact,"Oops... that was GAUCHE of me, wasn't it?",✓,✓,✓,,,,,,,,,,,,,1,In progress
+98,10,L1G16-3,Gawky,awkward or clumsy in appearance,I'm a little GAWKY... these legs are too long!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+99,10,L1G16-4,Ungainly,awkward or clumsy in movement or appearance,This UNGAINLY machine barely fits through the door.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+100,10,L1G17-1,Buoyant,cheerful and optimistic; also able to float,"I stay BUOYANT, no matter what!",✓,✓,✓,,,,,,,,,,,,,1,In progress
+101,11,L1G17-2,Sanguine,optimistic or confident about the future,I'm SANGUINE about our future. Profits are up!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+102,11,L1G17-3,Upbeat,cheerful and optimistic,"Lost the game, but we stay UPBEAT! Next time!",✓,✓,✓,,,,,,,,,,,,,1,In progress
+103,11,L1G18-1,Dilatory,slow to act or intended to delay,This agency is so DILATORY. Six months for one form!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+104,11,L1G18-2,Linger,remain longer than necessary,The smell of fresh bread LINGERS in the kitchen.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+105,11,L1G18-3,Malinger,pretend to be ill to avoid work,Too sick to work... I'm just MALINGERING.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+106,11,L1G19-1,Didactic,"intended to teach, sometimes preachily",And the moral of the story is... be DIDACTIC!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+107,11,L1G19-2,Pedantic,overly concerned with minor rules or details,"Actually, it's 'whom', not 'who'. How PEDANTIC of me.",✓,✓,✓,,,,,,,,,,,,,1,In progress
+108,11,L1G19-3,Sophist,a person who uses clever but misleading reasoning,"Trust me, my logic is flawless. A true SOPHIST.",✓,✓,✓,,,,,,,,,,,,,1,In progress
+109,11,L1G20-1,Diffuse,spread widely or make less concentrated,The light DIFFUSES through the curtains.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+110,11,L1G20-2,Disseminate,spread information widely,We DISSEMINATE the findings to every city!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+111,12,L1G20-3,Promulgate,formally announce or spread a rule or idea,The king PROMULGATES a new law!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+112,12,L1G20-4,Propagate,"spread an idea, belief, or organism",The rumor PROPAGATES faster than fire.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+113,12,L1G21-1,Adulation,excessive praise or admiration,The ADULATION! The fans are screaming my name!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+114,12,L1G21-2,Fulsome,excessive or insincere in praise,Your FULSOME praise is... a bit much.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+115,12,L1G21-3,Obsequious,excessively obedient or flattering,"Yes sir! Anything sir! So OBSEQUIOUS, sir!",✓,✓,✓,,,,,,,,,,,,,1,In progress
+116,12,L1G21-4,Sycophant,a person who flatters powerful people for advantage,A SYCOPHANT always flatters the boss.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+117,12,L1G22-1,Anatomical,relating to bodily structure,This ANATOMICAL diagram shows every bone.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+118,12,L1G22-2,Corporeal,relating to a physical body,Spirit and body... CORPOREAL desires pull us down.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+119,12,L1G22-3,Physiological,relating to normal bodily functions,Exercise causes PHYSIOLOGICAL changes. Heart's racing!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+120,12,L2G1-1,Animosity,strong hostility or hatred,"There's so much ANIMOSITY between us, we can't share a lift!",✓,✓,✓,,,,,,,,,,,,,1,In progress
+121,13,L2G1-2,Antipathy,a deep-seated dislike,I have a deep ANTIPATHY for liars. Get out.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+122,13,L2G1-3,Aversion,a strong dislike or unwillingness,I have a real AVERSION to spiders. Keep it away!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+123,13,L2G1-4,Despicable,deserving hatred or contempt,Stealing from a charity box? That's DESPICABLE!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+124,13,L2G1-5,Detest,dislike intensely,I DETEST Monday mornings. Five more minutes!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+125,13,L2G1-6,Loathe,hate intensely,I LOATHE mushrooms. Take them off my pizza!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+126,13,L2G1-7,Repel,drive away or cause strong dislike,This spray will REPEL every mosquito in the jungle!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+127,13,L2G1-8,Repugnant,extremely offensive or distasteful,Cheating your own grandmother? That's REPUGNANT!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+128,13,L2G1-9,Repulsion,intense disgust or aversion,Ugh! I feel pure REPULSION at that fridge smell!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+129,13,L2G2-1,Antiquated,very old-fashioned and no longer useful,"This computer is so ANTIQUATED, it runs on floppy disks!",✓,✓,✓,,,,,,,,,,,,,1,In progress
+130,13,L2G2-2,Archaic,belonging to an earlier period; no longer in everyday use,"""Thou art late""? Grandpa, that's ARCHAIC English!",✓,✓,✓,,,,,,,,,,,,,1,In progress
+131,14,L2G2-3,Dated,"outdated, old-fashioned, or no longer current",Bell-bottoms and a flip phone? Your look is so DATED!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+132,14,L2G2-4,Obsolete,no longer used because something newer exists,My old phone is OBSOLETE. Nothing works on it anymore.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+133,14,L2G2-5,Outmoded,old-fashioned and no longer appropriate,"No phones at dinner? That rule is OUTMODED, Mum!",✓,✓,✓,,,,,,,,,,,,,1,In progress
+134,14,L2G2-6,Quaint,attractively old-fashioned or unusual,What a QUAINT little village! Look at those cottages!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+135,14,L2G3-1,Chronicle,record events in the order they occurred,"In this diary, I CHRONICLE every day of my journey.",✓,✓,✓,,,,,,,,,,,,,1,In progress
+136,14,L2G3-2,Chronological,arranged according to time order,"Put the photos in CHRONOLOGICAL order, baby to graduation!",✓,✓,✓,,,,,,,,,,,,,1,In progress
+137,14,L2G4-1,Contemporary,belonging to the same period; modern,I love CONTEMPORARY art! Look at this giant banana!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+138,14,L2G4-2,Simultaneous,happening at the same time,Both phones rang at the SIMULTANEOUS second. Spooky!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+139,14,L2G4-3,Erstwhile,former; of an earlier time,My ERSTWHILE enemy is now my best friend!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+140,14,L2G4-4,Anachronism,something belonging to the wrong historical period,A knight checking his smartwatch? What an ANACHRONISM!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+141,15,L2G4-5,Ahistorical,not based on historical context,Judging ancient kings by today's rules? That's AHISTORICAL!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+142,15,L2G5-1,Caveat,a warning or qualification,One CAVEAT: the free puppy comes with a free bill!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+143,15,L2G5-2,Circumspect,cautious and careful about consequences,Be CIRCUMSPECT. Read every page before you sign.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+144,15,L2G5-3,Heedful,careful to pay attention to warnings,Be HEEDFUL of the signs. Thin ice ahead!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+145,15,L2G5-4,Prudent,wise and careful in practical matters,It's PRUDENT to save something every month.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+146,15,L2G5-5,Wary,cautious because of possible danger or deception,I'm WARY of that email. A prince wants my bank details?,✓,✓,✓,,,,,,,,,,,,,1,In progress
+147,15,L2G5-6,Folly,foolishness or a foolish action,Buying a boat with no license? Pure FOLLY.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+148,15,L2G5-7,Rash,acting without careful thought,Don't be RASH! Count to ten before you quit!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+149,15,L2G5-8,Reckless,careless about danger or consequences,Texting while driving? That's RECKLESS! Eyes on the road!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+150,15,L2G5-9,Foolhardy,recklessly bold and lacking good judgment,Wrestling a crocodile for a selfie? That's FOOLHARDY!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+151,16,L2G6-1,Bask,enjoy a pleasant feeling or condition,"Ahh, let me BASK in this sunshine for a while.",✓,✓,✓,,,,,,,,,,,,,1,In progress
+152,16,L2G6-2,Complacent,too satisfied and unaware of danger,Don't get COMPLACENT just because we're winning!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+153,16,L2G7-1,Admonish,warn or reprimand firmly,I must ADMONISH you. No running in the corridor!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+154,16,L2G7-2,Berate,scold or criticize angrily,Stop BERATING the waiter! He just started today!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+155,16,L2G7-3,Censure,express strong official disapproval,The board voted to CENSURE the senator for lying.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+156,16,L2G7-4,Chastise,rebuke or punish severely,Mum will CHASTISE you for eating all the cookies!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+157,16,L2G7-5,Rebuke,express sharp disapproval,The coach will REBUKE anyone who's late again!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+158,16,L2G7-6,Reprimand,formally scold,The manager will REPRIMAND him for the missing files.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+159,16,L2G7-7,Reproach,express disapproval or blame,Don't REPROACH me! I said sorry for forgetting your birthday!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+160,16,L2G7-8,Reprove,criticize because of wrongdoing,"The judge will REPROVE you, but she'll let you go.",✓,✓,✓,,,,,,,,,,,,,1,In progress
+161,17,L2G7-9,Upbraid,scold or criticize sharply,She UPBRAIDED him in front of everyone for the mistake!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+162,17,L2G8-1,Assail,"attack strongly, verbally or physically",Reporters ASSAILED the actress with questions!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+163,17,L2G8-2,Castigate,criticize or punish severely,The critic CASTIGATED the chef for the burnt soufflé.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+164,17,L2G8-3,Decry,publicly condemn or criticize,We DECRY the dumping of plastic in our oceans!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+165,17,L2G8-4,Denounce,publicly declare strong disapproval,I DENOUNCE this unfair tax in front of everyone!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+166,17,L2G8-5,Denunciation,public condemnation or criticism,Her fiery DENUNCIATION of the scam shocked the crowd.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+167,17,L2G8-6,Epithet,"a descriptive term, often insulting","""Lionheart"" is the EPITHET everyone gave our brave captain!",✓,✓,✓,,,,,,,,,,,,,1,In progress
+168,17,L2G8-7,Excoriate,criticize very harshly,The review EXCORIATED the movie as a total disaster!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+169,17,L2G8-8,Invective,insulting or abusive language,Such INVECTIVE! Mind your language at the dinner table!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+170,17,L2G8-9,Vituperative,bitterly abusive or condemning,That VITUPERATIVE comment section is full of hate.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+171,18,L2G8-10,Fulminate,attack or denounce angrily,Dad FULMINATES about traffic every single morning!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+172,18,L2G9-1,Pulverize,defeat completely,"Our team PULVERIZED them, ten goals to nil!",✓,✓,✓,,,,,,,,,,,,,1,In progress
+173,18,L2G9-2,Subjugate,bring under control or domination,The empire tried to SUBJUGATE every village in the valley.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+174,18,L2G9-3,Vanquish,defeat completely,The young queen VANQUISHED the dragon at dawn!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+175,18,L2G9-4,Capitulate,surrender or stop resisting,"After hours of crying, the toddler finally CAPITULATED and slept.",✓,✓,✓,,,,,,,,,,,,,1,In progress
+176,18,L2G10-1,Canons,established rules or principles,Breaking the CANONS of classical music made her famous.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+177,18,L2G10-2,Doctrine,a set of beliefs or principles,The party's DOCTRINE says every member must vote together.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+178,18,L2G10-3,Dogmas,beliefs accepted as unquestionably true,Science grows when we question old DOGMAS.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+179,18,L2G10-4,Ideology,a system of ideas or beliefs,Each candidate has a very different IDEOLOGY.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+180,18,L2G10-5,Mandate,an authoritative command or requirement,The voters gave us a clear MANDATE for change!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+181,19,L2G10-6,Tenets,principles or beliefs held by a group,Kindness and honesty are the TENETS of our family.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+182,19,L2G11-1,Dissident,a person who openly disagrees with official policy,"The DISSIDENT wrote the truth, even from prison.",✓,✓,✓,,,,,,,,,,,,,1,In progress
+183,19,L2G11-2,Heresy,a belief contrary to accepted doctrine,"Pineapple on pizza? In Italy, that's HERESY!",✓,✓,✓,,,,,,,,,,,,,1,In progress
+184,19,L2G11-3,Heretical,contrary to established beliefs,Saying the Earth moves was HERETICAL back then.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+185,19,L2G11-4,Heterodox,not conforming to established beliefs,Her HETERODOX theory turned the whole field upside down.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+186,19,L2G11-5,Iconoclast,a person who challenges cherished beliefs,She's an ICONOCLAST! She painted a moustache on the old portrait!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+187,19,L2G11-6,Insurgent,rebelling against or opposing established authority,The INSURGENT forces have taken the bridge!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+188,19,L2G11-7,Insurrection,an organized revolt against authority,The farmers' INSURRECTION began at dawn.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+189,19,L2G11-8,Maverick,an independent-minded person who rejects convention,She's a real MAVERICK. She does things her own way!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+190,19,L2G11-9,Nonconformist,a person who refuses to follow accepted conventions,A NONCONFORMIST like me wears purple to a black-tie gala!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+191,20,L2G11-10,Radical,favoring fundamental or extreme change,"We need a RADICAL change, not tiny tweaks!",✓,✓,✓,,,,,,,,,,,,,1,In progress
+192,20,L2G11-11,Renegade,a person who abandons a group or cause,"He was our leader, now he's a RENEGADE working for the enemy!",✓,✓,✓,,,,,,,,,,,,,1,In progress
+193,20,L2G11-12,Revolutionary,seeking or causing major political or social change,The light bulb was a REVOLUTIONARY invention!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+194,20,L2G11-13,Subversive,seeking to undermine an established system,Those SUBVERSIVE pamphlets are hidden under the floor.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+195,20,L2G11-14,Conservative,favoring established traditions and resisting change,Grandma is CONSERVATIVE. She still writes letters by hand.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+196,20,L2G11-15,Conventional,following accepted customs or ordinary practice,A CONVENTIONAL wedding? I want one underwater!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+197,20,L2G11-16,Hidebound,rigidly unwilling to accept new ideas,This HIDEBOUND office still faxes everything!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+198,20,L2G11-17,Orthodox,conforming to established beliefs or accepted standards,She's an ORTHODOX chef. She cooks pasta the traditional way.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+199,20,L2G11-18,Reactionary,strongly opposed to political or social change,"My uncle is so REACTIONARY, he hates every new idea!",✓,✓,✓,,,,,,,,,,,,,1,In progress
+200,20,L2G12-1,Incite,"encourage or provoke an action, especially unrest",That speech could INCITE a riot!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+201,21,L2G12-2,Incendiary,designed to provoke strong feelings or conflict,Delete that INCENDIARY post before it starts a war!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+202,21,L2G12-3,Instigate,"cause or encourage an action, especially trouble","You INSTIGATED this food fight, didn't you?!",✓,✓,✓,,,,,,,,,,,,,1,In progress
+203,21,L2G12-4,Provoke,"cause a reaction, especially anger",Don't PROVOKE the bull with that red cape!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+204,21,L2G12-5,Sedition,conduct or speech encouraging rebellion,Plotting against the queen? That's SEDITION!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+205,21,L2G12-6,Engender,cause or give rise to something,Small acts of kindness ENGENDER trust.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+206,21,L2G13-1,Captious,inclined to find fault or raise petty objections,Stop being CAPTIOUS! Who cares if the comma is crooked?,✓,✓,✓,,,,,,,,,,,,,1,In progress
+207,21,L2G13-2,Querulous,complaining in a whining manner,Are we there yet? I'm hungry! I'm bored! What a QUERULOUS kid!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+208,21,L2G14-1,Jeopardy,danger or risk of loss or harm,One more mistake puts the whole mission in JEOPARDY!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+209,21,L2G14-2,Pitfall,a hidden danger or difficulty,Watch out for the PITFALLS of buying a used car.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+210,21,L2G14-3,Precarious,unstable and dangerously uncertain,That ladder looks PRECARIOUS. Don't climb it!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+211,22,L2G14-4,Snare,a trap designed to catch someone,The detective set a SNARE and the thief walked right in!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+212,22,L2G15-1,Malevolence,desire to do harm or show ill will,I can see the MALEVOLENCE in that villain's eyes.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+213,22,L2G15-2,Malice,desire to harm someone,She didn't forget it. She did it out of MALICE.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+214,22,L2G15-3,Vicious,deliberately cruel or violent,Careful! That dog looks VICIOUS!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+215,22,L2G15-4,Virulent,bitterly hostile; also (of a disease) extremely harmful or infectious,This VIRULENT flu is spreading across the whole city!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+216,22,L2G15-5,Nefarious,wicked or criminal,The villain's NEFARIOUS plan? Steal all the world's chocolate!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+217,22,L2G16-1,Beset,trouble or threaten persistently,"BESET by deadlines, I haven't slept in two days!",✓,✓,✓,,,,,,,,,,,,,1,In progress
+218,22,L2G16-2,Beleaguered,troubled by persistent difficulties,The BELEAGUERED coach has lost ten games in a row.,✓,✓,,,,,,,,,,,,,,0,In progress
+219,22,L2G16-3,Plagued,troubled continually by something bad,"Our trip was PLAGUED by rain, delays and lost bags!",✓,✓,,,,,,,,,,,,,,0,In progress
+220,22,L2G17-1,Banter,playful teasing or joking conversation,I love the BANTER between my friends at breakfast!,✓,✓,,,,,,,,,,,,,,0,In progress
+221,23,L2G17-2,Belittle,make someone seem less important,Don't BELITTLE my dream just because it's big!,✓,✓,,,,,,,,,,,,,,0,In progress
+222,23,L2G17-3,Condescend,treat someone as inferior,Don't CONDESCEND to me. I built this engine myself!,✓,✓,,,,,,,,,,,,,,0,In progress
+223,23,L2G17-4,Contempt,scornful lack of respect,She looked at the cheater with total CONTEMPT.,✓,✓,,,,,,,,,,,,,,0,In progress
+224,23,L2G17-5,Denigrate,criticize or belittle,Stop DENIGRATING my cooking! You ate three plates!,✓,✓,,,,,,,,,,,,,,0,In progress
+225,23,L2G17-6,Deride,mock or ridicule scornfully,"They DERIDED her invention, until it made millions.",✓,✓,,,,,,,,,,,,,,0,In progress
+226,23,L2G17-7,Disdain,feel or show contempt for,The princess DISDAINS anything that isn't gold.,✓,,,,,,,,,,,,,,,0,In progress
+227,23,L2G17-8,Disparage,speak of something as inferior,Never DISPARAGE someone else's hard work.,✓,,,,,,,,,,,,,,,0,In progress
+228,23,L2G17-9,Raillery,good-humored teasing or mockery,Their friendly RAILLERY kept the whole office laughing.,✓,,,,,,,,,,,,,,,0,In progress
+229,23,L2G17-10,Sarcastic,using mocking or ironic remarks,"Oh great, another Monday. I'm SO thrilled. That's me being SARCASTIC.",✓,,,,,,,,,,,,,,,0,In progress
+230,23,L2G17-11,Scorn,contempt or rejection,She ignored their SCORN and won the gold medal!,✓,,,,,,,,,,,,,,,0,In progress
+231,24,L2G17-12,Spurn,reject with contempt,She SPURNED his offer of a million dollars!,✓,,,,,,,,,,,,,,,0,In progress
+232,24,L2G17-13,Taunt,mock or provoke deliberately,Stop TAUNTING the lion! It will bite!,✓,,,,,,,,,,,,,,,0,In progress
+233,24,L2G18-1,Acclaim,enthusiastic public praise,Her first novel won worldwide ACCLAIM!,✓,,,,,,,,,,,,,,,0,In progress
+234,24,L2G18-2,Accolade,an award or expression of praise,This ACCOLADE means everything to me. Thank you!,✓,,,,,,,,,,,,,,,0,In progress
+235,24,L2G18-3,Applaud,praise or show approval,We all APPLAUD the nurses who worked all night!,✓,,,,,,,,,,,,,,,0,In progress
+236,24,L2G18-4,Approbation,approval or praise,The plan won the APPROBATION of the whole board.,✓,,,,,,,,,,,,,,,0,In progress
+237,24,L2G18-5,Commendable,deserving praise,Returning the lost wallet was truly COMMENDABLE.,✓,,,,,,,,,,,,,,,0,In progress
+238,24,L2G18-6,Encomiastic,expressing enthusiastic praise,Her ENCOMIASTIC speech praised the teacher for ten minutes!,✓,,,,,,,,,,,,,,,0,In progress
+239,24,L2G18-7,Exalt,praise highly or glorify,The poets EXALT her as the greatest queen who ever lived.,✓,,,,,,,,,,,,,,,0,In progress
+240,24,L2G18-8,Extol,praise enthusiastically,Every critic EXTOLS her cooking. Five stars everywhere!,✓,,,,,,,,,,,,,,,0,In progress
+241,25,L2G18-9,Glorify,praise or represent as admirable,"Movies GLORIFY war, but real battles are terrifying.",✓,,,,,,,,,,,,,,,0,In progress
+242,25,L2G18-10,Hail,praise or acclaim enthusiastically,The whole town HAILED her as a hero!,✓,,,,,,,,,,,,,,,0,In progress
+243,25,L2G18-11,Laud,praise highly,Teachers LAUD her for helping every new student.,✓,,,,,,,,,,,,,,,0,In progress
+244,25,L2G18-12,Lionize,treat someone as a celebrity or hero,"After one viral video, the whole city LIONIZED her!",✓,,,,,,,,,,,,,,,0,In progress
+245,25,L2G19-1,Accentuate,make more noticeable; emphasize,This red scarf will ACCENTUATE your eyes!,✓,,,,,,,,,,,,,,,0,In progress
+246,25,L2G19-2,Foreground,give particular importance or prominence to,Let's FOREGROUND safety before profits in this report.,✓,,,,,,,,,,,,,,,0,In progress
+247,25,L2G19-3,Underscore,emphasize or highlight,These numbers UNDERSCORE how fast we're growing!,✓,,,,,,,,,,,,,,,0,In progress
+248,25,L2G20-1,Analogy,a comparison showing similarity,Here's an ANALOGY: the heart is like a water pump.,✓,,,,,,,,,,,,,,,0,In progress
+249,25,L2G20-2,Antithetical,directly opposite or strongly contrasting,Cheating is ANTITHETICAL to everything this team stands for.,✓,,,,,,,,,,,,,,,0,In progress
+250,25,L2G21-1,Coalesce,come together to form one whole,Watch the little drops COALESCE into one big puddle!,✓,,,,,,,,,,,,,,,0,In progress
+251,26,L2G21-2,Rally,come together or recover strength around a cause,Let's RALLY together and save our library!,✓,,,,,,,,,,,,,,,0,In progress
+252,26,GM1a-1,Abound,exist in large numbers; be plentiful,"Butterflies ABOUND in this garden. Look, hundreds!",✓,,,,,,,,,,,,,,,0,In progress
+253,26,GM1a-2,Amorphous,without a clear shape or structure,This plan is so AMORPHOUS. It has no shape at all!,✓,,,,,,,,,,,,,,,0,In progress
+254,26,GM1a-3,Austere,severely simple and plain; strict and serious,"Her room is so AUSTERE: one bed, one chair, nothing else.",✓,,,,,,,,,,,,,,,0,In progress
+255,26,GM1a-4,Belie,give a false impression of; contradict,Her sweet smile BELIES her fierce temper!,✓,,,,,,,,,,,,,,,0,In progress
+256,26,GM1a-5,Capricious,"given to sudden, unpredictable changes","The weather is so CAPRICIOUS: sun, snow, then rain!",✓,,,,,,,,,,,,,,,0,In progress
+257,26,GM1a-6,Congenial,pleasant and friendly; suited to one's taste,My new roommate is so CONGENIAL. We get along great!,✓,,,,,,,,,,,,,,,0,In progress
+258,26,GM1a-7,Conspicuous,clearly visible; attracting notice,A pink suit at a funeral? That's a bit CONSPICUOUS!,✓,,,,,,,,,,,,,,,0,In progress
+259,26,GM1a-8,Cursory,hasty and not thorough,You gave my essay only a CURSORY glance!,✓,,,,,,,,,,,,,,,0,In progress
+260,26,GM1b-1,Deify,treat or worship as a god,The fans practically DEIFY that pop star!,✓,,,,,,,,,,,,,,,0,In progress
+261,27,GM1b-2,Feasible,possible and practical to do,Is a trip to Mars FEASIBLE? Maybe someday!,✓,,,,,,,,,,,,,,,0,In progress
+262,27,GM1b-3,Flout,openly disregard a rule or convention,He FLOUTS every rule. He even parked on the lawn!,✓,,,,,,,,,,,,,,,0,In progress
+263,27,GM1b-4,Homogeneous,of the same kind; uniform throughout,"Every house on this street is HOMOGENEOUS. Same door, same roof!",✓,,,,,,,,,,,,,,,0,In progress
+264,27,GM1b-5,Humdrum,dull and lacking variety,Another HUMDRUM day of filing papers.,✓,,,,,,,,,,,,,,,0,In progress
+265,27,GM1b-6,Insipid,"lacking flavor, interest or vigor",This soup is so INSIPID. Did you forget the salt?,✓,,,,,,,,,,,,,,,0,In progress
+266,27,GM1b-7,Loquacious,very talkative,My LOQUACIOUS aunt talked for three hours straight!,✓,,,,,,,,,,,,,,,0,In progress
+267,27,GM1b-8,Misanthropic,disliking or distrusting people in general,The MISANTHROPIC old man yells at anyone near his gate.,✓,,,,,,,,,,,,,,,0,In progress
+268,27,GM1c-1,Misnomer,a wrong or misleading name,"""Tiny"" for a huge dog? What a MISNOMER!",✓,✓,✓,,,,,,,,,,,,,1,In progress
+269,27,GM1c-2,Negligent,failing to take proper care,The NEGLIGENT babysitter let the kids paint the walls!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+270,27,GM1c-3,Placate,calm or soothe someone's anger,I tried to PLACATE the crying baby with a song.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+271,28,GM1c-4,Puerile,childishly silly,Fart jokes at a wedding? That's so PUERILE!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+272,28,GM1c-5,Quixotic,idealistic in an impractical way,Ending world hunger alone? Such a QUIXOTIC dream!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+273,28,GM1c-6,Spendthrift,a person who spends money wastefully,My SPENDTHRIFT brother spent his whole salary in one day!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+274,28,GM1c-7,Taciturn,habitually silent; saying little,My TACITURN neighbour only ever says one word: hello.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+275,28,GM2a-1,Adulterate,make impure by adding inferior substances,Somebody ADULTERATED the honey with sugar water!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+276,28,GM2a-2,Advocate,publicly support or recommend,I ADVOCATE for free books in every school!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+277,28,GM2a-3,Aggrandize,"increase the power or status of, often unfairly",He only helps others to AGGRANDIZE himself.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+278,28,GM2a-4,Alacrity,cheerful eagerness and speed,He accepted the job with ALACRITY. He started that very minute!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+279,28,GM2a-5,Ambivalent,having mixed feelings,"I'm AMBIVALENT about moving. Love the city, hate the rent.",✓,✓,✓,,,,,,,,,,,,,1,In progress
+280,28,GM2a-6,Ameliorate,make something bad better,These new trees will AMELIORATE the city's dirty air.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+281,29,GM2a-7,Amenable,open and responsive to suggestion,"I'm AMENABLE to pizza, pasta, anything you like!",✓,✓,✓,,,,,,,,,,,,,1,In progress
+282,29,GM2a-8,Anachronistic,belonging to a different time period,A typewriter in a modern office? That's ANACHRONISTIC!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+283,29,GM2a-9,Audacious,boldly daring; willing to take risks,What an AUDACIOUS plan! Climb the tower blindfolded?,✓,✓,✓,,,,,,,,,,,,,1,In progress
+284,29,GM2b-1,Avaricious,extremely greedy for wealth,The AVARICIOUS king wanted even more gold.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+285,29,GM2b-2,Banal,so ordinary it is boring,"""Nice weather today."" What a BANAL thing to say.",✓,✓,✓,,,,,,,,,,,,,1,In progress
+286,29,GM2b-3,Benign,gentle and kindly; not harmful,"Good news, the lump is BENIGN. Nothing to worry about.",✓,✓,✓,,,,,,,,,,,,,1,In progress
+287,29,GM2b-4,Brazen,bold and shameless,What a BRAZEN thief! He waved at the camera!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+288,29,GM2b-5,Calumny,a false statement meant to damage a reputation,That article is pure CALUMNY. Every word is a lie!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+289,29,GM2b-6,Candid,truthful and straightforward; frank,Let me be CANDID: your business plan has no profits.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+290,29,GM2b-7,Caustic,"sarcastic in a bitter, hurtful way",Her CAUSTIC remark left everyone speechless.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+291,30,GM2b-8,Construe,interpret in a particular way,How did you CONSTRUE my wave as an insult?,✓,✓,✓,,,,,,,,,,,,,1,In progress
+292,30,GM2b-9,Contrite,feeling remorse for wrongdoing,The CONTRITE puppy hid under the bed after chewing the shoes.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+293,30,GM2c-1,Covet,desire something that belongs to another,I COVET my neighbour's shiny red sports car.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+294,30,GM2c-2,Craven,contemptibly lacking courage,The CRAVEN knight ran away from a tiny mouse!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+295,30,GM2c-3,Decorum,proper and polite behavior,Please maintain DECORUM. This is a royal dinner!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+296,30,GM2c-4,Demur,raise doubts or objections; hesitate,I DEMUR. Are we sure jumping off this cliff is safe?,✓,✓,✓,,,,,,,,,,,,,1,In progress
+297,30,GM2c-5,Derivative,imitative of others; unoriginal,This movie is so DERIVATIVE. It copies ten other films!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+298,30,GM2c-6,Desiccate,dry out completely,The desert sun will DESICCATE anything left outside!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+299,30,GM2c-7,Diatribe,a bitter verbal attack,Dad launched into a DIATRIBE about my messy room.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+300,30,GM2c-8,Incredulous,unwilling or unable to believe,I was INCREDULOUS. A cat that plays piano?,✓,✓,✓,,,,,,,,,,,,,1,In progress
+301,31,GM2c-9,Ingenuous,innocent and unsuspecting; naively trusting,The INGENUOUS boy believed the magic beans story.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+302,31,GM3a-1,Abate,become less intense,"Finally, the storm has ABATED. We can go outside!",✓,✓,✓,,,,,,,,,,,,,1,In progress
+303,31,GM3a-2,Abjure,solemnly renounce a belief or claim,The king ABJURED the throne and became a farmer.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+304,31,GM3a-3,Anomalous,deviating from what is normal,Snow in the desert? That's ANOMALOUS!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+305,31,GM3a-4,Arcane,understood by few; mysterious,Only three monks still understand this ARCANE language.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+306,31,GM3a-5,Arduous,requiring great effort; difficult,Climbing Everest is an ARDUOUS journey!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+307,31,GM3a-6,Artless,natural and simple; without guile,The child's ARTLESS answer made everyone smile.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+308,31,GM3a-7,Ascetic,practicing strict self-denial,The ASCETIC monk eats one bowl of rice a day.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+309,31,GM3a-8,Assuage,make an unpleasant feeling less intense,A cup of tea will ASSUAGE your worries.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+310,31,GM3a-9,Betray,be disloyal to; unintentionally reveal,My own friend BETRAYED me to the enemy!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+311,32,GM3b-1,Bucolic,relating to pleasant country life,I dream of a BUCOLIC life with cows and green fields.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+312,32,GM3b-2,Burgeon,grow or expand rapidly,Small startups are BURGEONING all over the city!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+313,32,GM3b-3,Cacophonous,harsh and jarring in sound,This CACOPHONOUS traffic is giving me a headache!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+314,32,GM3b-4,Canonize,treat as a saint; glorify,The fans want to CANONIZE their football coach!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+315,32,GM3b-5,Chicanery,trickery to deceive,Free money for nothing? This smells like CHICANERY!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+316,32,GM3b-6,Cogent,"clear, logical and convincing",Her argument was so COGENT that the whole jury agreed.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+317,32,GM3b-7,Compelling,powerfully persuasive or attention-grabbing,"This mystery novel is so COMPELLING, I can't put it down!",✓,✓,✓,,,,,,,,,,,,,1,In progress
+318,32,GM3b-8,Contend,assert; or compete in a struggle,I CONTEND that our team deserves the trophy!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+319,32,GM3b-9,Copious,abundant in supply,COPIOUS amounts of food! This buffet never ends!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+320,32,GM3c-1,Cosmopolitan,familiar with many cultures; worldly,He's so COSMOPOLITAN. He speaks six languages!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+321,33,GM3c-2,Deference,polite respect and submission,"Out of DEFERENCE to the elders, we let them speak first.",✓,✓,✓,,,,,,,,,,,,,1,In progress
+322,33,GM3c-3,Desultory,lacking a plan or purpose; random,Our DESULTORY chat jumped from cats to taxes to pizza.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+323,33,GM3c-4,Diffident,shy due to lack of self-confidence,The DIFFIDENT new boy barely spoke on his first day.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+324,33,GM3c-5,Equivocate,use vague language to avoid committing,Stop EQUIVOCATING! Did you eat my sandwich or not?,✓,✓,✓,,,,,,,,,,,,,1,In progress
+325,33,GM3c-6,Prodigal,wastefully extravagant,The PRODIGAL son spent his whole inheritance on parties.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+326,33,GM3c-7,Verbose,using more words than needed,His email was so VERBOSE: ten pages to say yes!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+327,33,GM4a-1,Abstain,choose not to do something,"I'll ABSTAIN from dessert tonight. Okay, maybe one bite.",✓,✓,✓,,,,,,,,,,,,,1,In progress
+328,33,GM4a-2,Cherish,hold dear; care for lovingly,I CHERISH this old photo of my grandfather.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+329,33,GM4a-3,Corroborate,confirm or support with evidence,The CCTV footage CORROBORATES my story!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+330,33,GM4a-4,Disparate,essentially different; not comparable,Cats and cars? Those are completely DISPARATE things!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+331,34,GM4a-5,Emulate,imitate in order to match or surpass,I want to EMULATE my hero and become a great surgeon.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+332,34,GM4a-6,Enervate,drain of energy; weaken,This heat ENERVATES me. I can barely move.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+333,34,GM4a-7,Ephemeral,lasting a very short time,Fame is EPHEMERAL. Yesterday's star is today's nobody.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+334,34,GM4a-8,Fervid,intensely enthusiastic or passionate,He's a FERVID fan. He paints his face every match!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+335,34,GM4a-9,Garrulous,excessively talkative about trivial things,The GARRULOUS barber talked about pigeons for an hour.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+336,34,GM4b-1,Inimical,harmful or hostile,Too much sugar is INIMICAL to your health.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+337,34,GM4b-2,Intimate,imply or hint indirectly,He INTIMATED that a big promotion was coming my way.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+338,34,GM4b-3,Invigorate,give strength and energy to,A cold shower really INVIGORATES me in the morning!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+339,34,GM4b-4,Mitigate,make less severe,Sandbags will MITIGATE the flood damage.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+340,34,GM4b-5,Opaque,not transparent; hard to understand,These instructions are totally OPAQUE. What is step three?,✓,✓,✓,,,,,,,,,,,,,1,In progress
+341,35,GM4b-6,Paradigmatic,serving as a typical example or model,Her career is PARADIGMATIC: the model for every young lawyer.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+342,35,GM4b-7,Placid,calm and peaceful,The lake is so PLACID this morning. Not a ripple.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+343,35,GM4b-8,Polemical,strongly attacking or controversial in argument,His POLEMICAL speech split the room in half!,✓,,,,,,,,,,,,,,,0,In progress
+344,35,GM4b-9,Precipitate,cause something to happen suddenly,One careless spark could PRECIPITATE a forest fire!,✓,,,,,,,,,,,,,,,0,In progress
+345,35,GM4c-1,Profundity,deep insight or wisdom,The PROFUNDITY of her words left us speechless.,✓,,,,,,,,,,,,,,,0,In progress
+346,35,GM4c-2,Prophetic,accurately predicting the future,Grandpa's dream was PROPHETIC. It came true the next day!,✓,,,,,,,,,,,,,,,0,In progress
+347,35,GM4c-3,Punctilious,very attentive to detail and correct behavior,The PUNCTILIOUS butler folds every napkin perfectly.,✓,,,,,,,,,,,,,,,0,In progress
+348,35,GM4c-4,Recondite,little known; obscure and difficult,This RECONDITE book is about ancient snail languages!,✓,,,,,,,,,,,,,,,0,In progress
+349,35,GM4c-5,Scrupulous,"very careful, honest and thorough",Be SCRUPULOUS with the accounts. Every rupee counts!,✓,,,,,,,,,,,,,,,0,In progress
+350,35,GM4c-6,Tranquil,free from disturbance; calm,This TRANQUIL garden is my favourite place to read.,✓,,,,,,,,,,,,,,,0,In progress
+351,36,GM4c-7,Vacillate,waver between options; be indecisive,Stop VACILLATING! Chocolate or vanilla? Pick one!,✓,,,,,,,,,,,,,,,0,In progress
+352,36,GM5a-1,Aloof,cool and distant; not friendly,The new boss is so ALOOF. He never says good morning.,✓,,,,,,,,,,,,,,,0,In progress
+353,36,GM5a-2,Clangor,"a loud, continuous clanging noise",,,,,,,,,,,,,,,,,0,Not started
+354,36,GM5a-3,Debunk,expose a false or exaggerated claim,,,,,,,,,,,,,,,,,0,Not started
+355,36,GM5a-4,Diminutive,extremely small,,,,,,,,,,,,,,,,,0,Not started
+356,36,GM5a-5,Discernible,able to be perceived or recognized,,,,,,,,,,,,,,,,,0,Not started
+357,36,GM5a-6,Enigmatic,mysterious and hard to understand,,,,,,,,,,,,,,,,,0,Not started
+358,36,GM5a-7,Estranged,no longer close or friendly,,,,,,,,,,,,,,,,,0,Not started
+359,36,GM5a-8,Extravagant,"excessive, especially in spending",,,,,,,,,,,,,,,,,0,Not started
+360,36,GM5b-1,Fanciful,imaginative but unrealistic,,,,,,,,,,,,,,,,,0,Not started
+361,37,GM5b-2,Frivolous,not serious; trivial,,,,,,,,,,,,,,,,,0,Not started
+362,37,GM5b-3,Heterogeneous,diverse in character or content,,,,,,,,,,,,,,,,,0,Not started
+363,37,GM5b-4,Imperious,arrogantly domineering,,,,,,,,,,,,,,,,,0,Not started
+364,37,GM5b-5,Impertinent,rude and disrespectful,,,,,,,,,,,,,,,,,0,Not started
+365,37,GM5b-6,Invasive,spreading harmfully; intrusive,,,,,,,,,,,,,,,,,0,Not started
+366,37,GM5b-7,Irresolute,uncertain how to act; indecisive,,,,,,,,,,,,,,,,,0,Not started
+367,37,GM5b-8,Laudable,deserving praise,,,,,,,,,,,,,,,,,0,Not started
+368,37,GM5c-1,Lax,not strict or careful enough,,,,,,,,,,,,,,,,,0,Not started
+369,37,GM5c-2,Marginalize,treat as unimportant or powerless,,,,,,,,,,,,,,,,,0,Not started
+370,37,GM5c-3,Panache,stylish confidence and flair,,,,,,,,,,,,,,,,,0,Not started
+371,38,GM5c-4,Plodding,"slow, dull and laborious",,,,,,,,,,,,,,,,,0,Not started
+372,38,GM5c-5,Prosaic,ordinary and lacking imagination,,,,,,,,,,,,,,,,,0,Not started
+373,38,GM5c-6,Remedial,intended to fix or improve a problem,,,,,,,,,,,,,,,,,0,Not started
+374,38,GM5c-7,Restive,restless and hard to control,,,,,,,,,,,,,,,,,0,Not started
+375,38,GM5c-8,Sporadic,occurring at irregular intervals,,,,,,,,,,,,,,,,,0,Not started
+376,38,GM5d-1,Stigmatize,mark as shameful,,,,,,,,,,,,,,,,,0,Not started
+377,38,GM5d-2,Undermine,weaken gradually or secretly,,,,,,,,,,,,,,,,,0,Not started
+378,38,GM5d-3,Utterly,completely and absolutely,,,,,,,,,,,,,,,,,0,Not started
+379,38,GM5d-4,Weary,very tired,,,,,,,,,,,,,,,,,0,Not started
+380,38,GM5d-5,Zealous,showing great passion for a cause,,,,,,,,,,,,,,,,,0,Not started
+381,39,GM6a-1,Affectation,behavior meant to impress; pretense,,,,,,,,,,,,,,,,,0,Not started
+382,39,GM6a-2,Alleviate,make pain or difficulty less severe,,,,,,,,,,,,,,,,,0,Not started
+383,39,GM6a-3,Analogous,comparable in certain respects,,,,,,,,,,,,,,,,,0,Not started
+384,39,GM6a-4,Bolster,support or strengthen,,,,,,,,,,,,,,,,,0,Not started
+385,39,GM6a-5,Chauvinistic,showing excessive or prejudiced loyalty to one's group,,,,,,,,,,,,,,,,,0,Not started
+386,39,GM6a-6,Connoisseur,an expert judge in matters of taste,,,,,,,,,,,,,,,,,0,Not started
+387,39,GM6a-7,Dissemble,hide one's true feelings or motives,,,,,,,,,,,,,,,,,0,Not started
+388,39,GM6a-8,Dogged,stubbornly persistent,,,,,,,,,,,,,,,,,0,Not started
+389,39,GM6a-9,Dupe,deceive or trick,,,,,,,,,,,,,,,,,0,Not started
+390,39,GM6b-1,Empirical,based on observation or experiment,,,,,,,,,,,,,,,,,0,Not started
+391,40,GM6b-2,Entitled,believing one deserves special treatment,,,,,,,,,,,,,,,,,0,Not started
+392,40,GM6b-3,Pertinacious,holding firmly to a purpose; persistent,,,,,,,,,,,,,,,,,0,Not started
+393,40,GM6b-4,Presumptuous,overstepping proper limits; too bold,,,,,,,,,,,,,,,,,0,Not started
+394,40,GM6b-5,Probity,strong moral honesty,,,,,,,,,,,,,,,,,0,Not started
+395,40,GM6b-6,Proliferate,increase rapidly in number,,,,,,,,,,,,,,,,,0,Not started
+396,40,GM6b-7,Specious,seemingly true but actually false,,,,,,,,,,,,,,,,,0,Not started
+397,40,GM6b-8,Spurious,false or fake; not genuine,,,,,,,,,,,,,,,,,0,Not started
+398,40,GM6b-9,Subjective,"based on personal feelings, not facts",,,,,,,,,,,,,,,,,0,Not started
+399,40,GM6c-1,Subvert,undermine the power of a system,,,,,,,,,,,,,,,,,0,Not started
+400,40,GM6c-2,Timorous,showing nervousness or fear,,,,,,,,,,,,,,,,,0,Not started
+401,41,GM6c-3,Tractable,easily managed or controlled,,,,,,,,,,,,,,,,,0,Not started
+402,41,GM6c-4,Transient,lasting only a short time,,,,,,,,,,,,,,,,,0,Not started
+403,41,GM6c-5,Ubiquitous,found everywhere,,,,,,,,,,,,,,,,,0,Not started
+404,41,GM6c-6,Venal,open to bribery; corrupt,,,,,,,,,,,,,,,,,0,Not started
+405,41,GM6c-7,Venerate,regard with great respect,,,,,,,,,,,,,,,,,0,Not started
+406,41,GM7a-1,Appease,calm someone by giving in to demands,,,,,,,,,,,,,,,,,0,Not started
+407,41,GM7a-2,Arbitrary,"based on random choice, not reason",,,,,,,,,,,,,,,,,0,Not started
+408,41,GM7a-3,Clamorous,loud and insistent; noisy,,,,,,,,,,,,,,,,,0,Not started
+409,41,GM7a-4,Dearth,a scarcity or lack,,,,,,,,,,,,,,,,,0,Not started
+410,41,GM7a-5,Explicable,able to be explained,,,,,,,,,,,,,,,,,0,Not started
+411,42,GM7a-6,Hyperbole,deliberate exaggeration,,,,,,,,,,,,,,,,,0,Not started
+412,42,GM7a-7,Immutable,unchanging over time,,,,,,,,,,,,,,,,,0,Not started
+413,42,GM7a-8,Indefatigable,tireless; never giving up,,,,,,,,,,,,,,,,,0,Not started
+414,42,GM7a-9,Indolent,lazy; avoiding effort,,,,,,,,,,,,,,,,,0,Not started
+415,42,GM7b-1,Insular,narrow-minded; isolated from outside ideas,,,,,,,,,,,,,,,,,0,Not started
+416,42,GM7b-2,Intransigent,refusing to change one's views,,,,,,,,,,,,,,,,,0,Not started
+417,42,GM7b-3,Intrepid,fearless; adventurous,,,,,,,,,,,,,,,,,0,Not started
+418,42,GM7b-4,Irreverent,showing a lack of respect for serious things,,,,,,,,,,,,,,,,,0,Not started
+419,42,GM7b-5,Malign,speak harmful untruths about,,,,,,,,,,,,,,,,,0,Not started
+420,42,GM7b-6,Malleable,easily shaped or influenced,,,,,,,,,,,,,,,,,0,Not started
+421,43,GM7b-7,Neophyte,a beginner or novice,,,,,,,,,,,,,,,,,0,Not started
+422,43,GM7b-8,Plastic,easily shaped or molded; adaptable,,,,,,,,,,,,,,,,,0,Not started
+423,43,GM7b-9,Platitude,"a dull, overused remark",,,,,,,,,,,,,,,,,0,Not started
+424,43,GM7c-1,Prescient,having knowledge of events before they happen,,,,,,,,,,,,,,,,,0,Not started
+425,43,GM7c-2,Pristine,"in original, unspoiled condition",,,,,,,,,,,,,,,,,0,Not started
+426,43,GM7c-3,Robust,strong and healthy; sturdy,,,,,,,,,,,,,,,,,0,Not started
+427,43,GM7c-4,Salubrious,good for health,,,,,,,,,,,,,,,,,0,Not started
+428,43,GM7c-5,Sanction,officially approve; or penalize,,,,,,,,,,,,,,,,,0,Not started
+429,43,GM7c-6,Sedulous,showing dedication and diligence,,,,,,,,,,,,,,,,,0,Not started
+430,43,GM7c-7,Soporific,causing sleep,,,,,,,,,,,,,,,,,0,Not started
+431,44,GM7c-8,Stern,serious and strict,,,,,,,,,,,,,,,,,0,Not started
+432,44,GM7c-9,Tendentious,promoting a particular biased cause,,,,,,,,,,,,,,,,,0,Not started
+433,44,GM8a-1,Conjectural,"based on guesswork, not proof",,,,,,,,,,,,,,,,,0,Not started
+434,44,GM8a-2,Convivial,friendly and lively; festive,,,,,,,,,,,,,,,,,0,Not started
+435,44,GM8a-3,Decadent,morally declining through self-indulgence,,,,,,,,,,,,,,,,,0,Not started
+436,44,GM8a-4,Evanescent,quickly fading from sight or memory,,,,,,,,,,,,,,,,,0,Not started
+437,44,GM8a-5,Flamboyant,showy and attention-seeking,,,,,,,,,,,,,,,,,0,Not started
+438,44,GM8a-6,Forestall,prevent by acting in advance,,,,,,,,,,,,,,,,,0,Not started
+439,44,GM8a-7,Gainsay,deny or contradict,,,,,,,,,,,,,,,,,0,Not started
+440,44,GM8a-8,Galvanize,shock or excite into action,,,,,,,,,,,,,,,,,0,Not started
+441,45,GM8a-9,Indiscriminate,done without careful choice,,,,,,,,,,,,,,,,,0,Not started
+442,45,GM8b-1,Innocuous,harmless; inoffensive,,,,,,,,,,,,,,,,,0,Not started
+443,45,GM8b-2,Momentary,lasting a very short time,,,,,,,,,,,,,,,,,0,Not started
+444,45,GM8b-3,Mundane,ordinary and dull,,,,,,,,,,,,,,,,,0,Not started
+445,45,GM8b-4,Nettlesome,causing annoyance; irritating,,,,,,,,,,,,,,,,,0,Not started
+446,45,GM8b-5,Nullify,make legally void; cancel out,,,,,,,,,,,,,,,,,0,Not started
+447,45,GM8b-6,Obviate,remove a need or difficulty,,,,,,,,,,,,,,,,,0,Not started
+448,45,GM8b-7,Omnipresent,present everywhere,,,,,,,,,,,,,,,,,0,Not started
+449,45,GM8b-8,Oust,force out of a position,,,,,,,,,,,,,,,,,0,Not started
+450,45,GM8b-9,Palpable,so intense it can almost be touched,,,,,,,,,,,,,,,,,0,Not started
+451,46,GM8c-1,Perfidy,deliberate betrayal; treachery,,,,,,,,,,,,,,,,,0,Not started
+452,46,GM8c-2,Profuse,abundant; given freely,,,,,,,,,,,,,,,,,0,Not started
+453,46,GM8c-3,Pugnacious,eager to argue or fight,,,,,,,,,,,,,,,,,0,Not started
+454,46,GM8c-4,Sagacious,wise and showing good judgment,,,,,,,,,,,,,,,,,0,Not started
+455,46,GM8c-5,Scant,barely enough; insufficient,,,,,,,,,,,,,,,,,0,Not started
+456,46,GM8c-6,Skullduggery,underhanded trickery,,,,,,,,,,,,,,,,,0,Not started
+457,46,GM8c-7,Trivial,of little importance,,,,,,,,,,,,,,,,,0,Not started
+458,46,GM8c-8,Utilitarian,designed to be useful rather than attractive,,,,,,,,,,,,,,,,,0,Not started
+459,46,GM8c-9,Vapid,lacking liveliness or substance,,,,,,,,,,,,,,,,,0,Not started
+460,46,GM9a-1,Boorish,rough and bad-mannered,,,,,,,,,,,,,,,,,0,Not started
+461,47,GM9a-2,Brook,tolerate (usually in negatives),,,,,,,,,,,,,,,,,0,Not started
+462,47,GM9a-3,Comity,courteous and friendly relations,,,,,,,,,,,,,,,,,0,Not started
+463,47,GM9a-4,Commensurate,in proportion; corresponding in size,,,,,,,,,,,,,,,,,0,Not started
+464,47,GM9a-5,Cordial,warm and friendly,,,,,,,,,,,,,,,,,0,Not started
+465,47,GM9a-6,Deleterious,causing harm,,,,,,,,,,,,,,,,,0,Not started
+466,47,GM9a-7,Dichotomy,a sharp division into two contrasting parts,,,,,,,,,,,,,,,,,0,Not started
+467,47,GM9a-8,Edify,instruct and improve morally or intellectually,,,,,,,,,,,,,,,,,0,Not started
+468,47,GM9a-9,Elicit,draw out a response or reaction,,,,,,,,,,,,,,,,,0,Not started
+469,47,GM9b-1,Fecund,highly fertile; productive,,,,,,,,,,,,,,,,,0,Not started
+470,47,GM9b-2,Feeble,weak; lacking strength,,,,,,,,,,,,,,,,,0,Not started
+471,48,GM9b-3,Felicitous,well chosen; apt; pleasing,,,,,,,,,,,,,,,,,0,Not started
+472,48,GM9b-4,Forbear,politely hold back from doing,,,,,,,,,,,,,,,,,0,Not started
+473,48,GM9b-5,Haphazard,lacking order or planning,,,,,,,,,,,,,,,,,0,Not started
+474,48,GM9b-6,Hodgepodge,a confused mixture,,,,,,,,,,,,,,,,,0,Not started
+475,48,GM9b-7,Impede,delay or block progress,,,,,,,,,,,,,,,,,0,Not started
+476,48,GM9b-8,Impetuous,acting quickly without thought,,,,,,,,,,,,,,,,,0,Not started
+477,48,GM9b-9,Irascible,easily angered,,,,,,,,,,,,,,,,,0,Not started
+478,48,GM9c-1,Mercenary,motivated only by money,,,,,,,,,,,,,,,,,0,Not started
+479,48,GM9c-2,Meticulous,very careful and precise,,,,,,,,,,,,,,,,,0,Not started
+480,48,GM9c-3,Mordant,sharply sarcastic; biting,,,,,,,,,,,,,,,,,0,Not started
+481,49,GM9c-4,Outstrip,exceed or move faster than,,,,,,,,,,,,,,,,,0,Not started
+482,49,GM9c-5,Quirky,oddly unusual in an appealing way,,,,,,,,,,,,,,,,,0,Not started
+483,49,GM9c-6,Repudiate,reject or refuse to accept,,,,,,,,,,,,,,,,,0,Not started
+484,49,GM9c-7,Tact,sensitivity in dealing with others,,,,,,,,,,,,,,,,,0,Not started
+485,49,GM9c-8,Trifling,unimportant; trivial,,,,,,,,,,,,,,,,,0,Not started
+486,49,GM9c-9,Turbulent,chaotic; marked by disorder,,,,,,,,,,,,,,,,,0,Not started
+487,49,GM10a-1,Acumen,sharp insight and good judgment,,,,,,,,,,,,,,,,,0,Not started
+488,49,GM10a-2,Antithesis,the direct opposite,,,,,,,,,,,,,,,,,0,Not started
+489,49,GM10a-3,Ascribe,attribute something to a cause,,,,,,,,,,,,,,,,,0,Not started
+490,49,GM10a-4,Befuddled,confused; bewildered,,,,,,,,,,,,,,,,,0,Not started
+491,50,GM10a-5,Eschew,deliberately avoid,,,,,,,,,,,,,,,,,0,Not started
+492,50,GM10a-6,Esoteric,understood by only a small group,,,,,,,,,,,,,,,,,0,Not started
+493,50,GM10a-7,Exculpate,clear from blame,,,,,,,,,,,,,,,,,0,Not started
+494,50,GM10b-1,Expedite,speed up a process,,,,,,,,,,,,,,,,,0,Not started
+495,50,GM10b-2,Fastidious,very attentive to detail and cleanliness,,,,,,,,,,,,,,,,,0,Not started
+496,50,GM10b-3,Feign,pretend to feel or be,,,,,,,,,,,,,,,,,0,Not started
+497,50,GM10b-4,Furtive,secretive and sly,,,,,,,,,,,,,,,,,0,Not started
+498,50,GM10b-5,Hamper,hinder or obstruct,,,,,,,,,,,,,,,,,0,Not started
+499,50,GM10b-6,Indispensable,absolutely necessary,,,,,,,,,,,,,,,,,0,Not started
+500,50,GM10b-7,Lament,express grief or regret,,,,,,,,,,,,,,,,,0,Not started
+501,51,GM10c-1,Myopic,lacking foresight; short-sighted,,,,,,,,,,,,,,,,,0,Not started
+502,51,GM10c-2,Nonchalant,calm and casual; unconcerned,,,,,,,,,,,,,,,,,0,Not started
+503,51,GM10c-3,Partial,biased; favoring one side,,,,,,,,,,,,,,,,,0,Not started
+504,51,GM10c-4,Pensive,deeply thoughtful,,,,,,,,,,,,,,,,,0,Not started
+505,51,GM10c-5,Provincial,narrow-minded and unsophisticated,,,,,,,,,,,,,,,,,0,Not started
+506,51,GM10c-6,Rudimentary,basic; elementary,,,,,,,,,,,,,,,,,0,Not started
+507,51,GM10c-7,Salutary,"beneficial, often in an unpleasant way",,,,,,,,,,,,,,,,,0,Not started
+508,51,GM10d-1,Sever,cut off; end a relationship,,,,,,,,,,,,,,,,,0,Not started
+509,51,GM10d-2,Slight,insult by ignoring or treating as unimportant,,,,,,,,,,,,,,,,,0,Not started
+510,51,GM10d-3,Somnolent,sleepy; drowsy,,,,,,,,,,,,,,,,,0,Not started
+511,52,GM10d-4,Stoic,enduring hardship without complaint,,,,,,,,,,,,,,,,,0,Not started
+512,52,GM10d-5,Supersede,replace something older,,,,,,,,,,,,,,,,,0,Not started
+513,52,GM10d-6,Tout,promote or praise loudly,,,,,,,,,,,,,,,,,0,Not started
+514,52,GM10d-7,Wane,decrease gradually,,,,,,,,,,,,,,,,,0,Not started
+515,52,GM11a-1,Abhor,hate intensely,,,,,,,,,,,,,,,,,0,Not started
+516,52,GM11a-2,Boisterous,noisy and energetic,,,,,,,,,,,,,,,,,0,Not started
+517,52,GM11a-3,Chivalrous,courteous and gallant,,,,,,,,,,,,,,,,,0,Not started
+518,52,GM11a-4,Churlish,rude and mean-spirited,,,,,,,,,,,,,,,,,0,Not started
+519,52,GM11a-5,Clandestine,"kept secret, often illicitly",,,,,,,,,,,,,,,,,0,Not started
+520,52,GM11a-6,Cumbersome,large or heavy and hard to handle,,,,,,,,,,,,,,,,,0,Not started
+521,53,GM11a-7,Debilitating,severely weakening,,,,,,,,,,,,,,,,,0,Not started
+522,53,GM11a-8,Deliberate,intentional; done with careful thought,,,,,,,,,,,,,,,,,0,Not started
+523,53,GM11a-9,Droll,dryly amusing,,,,,,,,,,,,,,,,,0,Not started
+524,53,GM11b-1,Eccentric,unconventional and slightly strange,,,,,,,,,,,,,,,,,0,Not started
+525,53,GM11b-2,Fractious,irritable and quarrelsome,,,,,,,,,,,,,,,,,0,Not started
+526,53,GM11b-3,Limpid,clear and transparent,,,,,,,,,,,,,,,,,0,Not started
+527,53,GM11b-4,Mawkish,excessively sentimental,,,,,,,,,,,,,,,,,0,Not started
+528,53,GM11b-5,Obeisance,deep respect; a gesture of submission,,,,,,,,,,,,,,,,,0,Not started
+529,53,GM11b-6,Ostentatious,showy to impress others,,,,,,,,,,,,,,,,,0,Not started
+530,53,GM11b-7,Panacea,a cure-all solution,,,,,,,,,,,,,,,,,0,Not started
+531,54,GM11b-8,Perfunctory,done with minimal effort,,,,,,,,,,,,,,,,,0,Not started
+532,54,GM11b-9,Perilous,full of danger,,,,,,,,,,,,,,,,,0,Not started
+533,54,GM11c-1,Pervasive,spreading widely throughout,,,,,,,,,,,,,,,,,0,Not started
+534,54,GM11c-2,Preclude,prevent from happening,,,,,,,,,,,,,,,,,0,Not started
+535,54,GM11c-3,Rapacious,aggressively greedy,,,,,,,,,,,,,,,,,0,Not started
+536,54,GM11c-4,Relish,enjoy greatly,,,,,,,,,,,,,,,,,0,Not started
+537,54,GM11c-5,Satirical,using humor to mock or criticize,,,,,,,,,,,,,,,,,0,Not started
+538,54,GM11c-6,Sham,a fake; something false,,,,,,,,,,,,,,,,,0,Not started
+539,54,GM11c-7,Sluggish,slow-moving; lacking energy,,,,,,,,,,,,,,,,,0,Not started
+540,54,GM11c-8,Spartan,plain and without comfort,,,,,,,,,,,,,,,,,0,Not started
+541,55,GM11c-9,Truculent,eager to fight; aggressive,,,,,,,,,,,,,,,,,0,Not started
+542,55,GM12a-1,Acrimonious,angry and bitter,,,,,,,,,,,,,,,,,0,Not started
+543,55,GM12a-2,Belligerent,hostile and aggressive,,,,,,,,,,,,,,,,,0,Not started
+544,55,GM12a-3,Beneficent,doing good; generous,,,,,,,,,,,,,,,,,0,Not started
+545,55,GM12a-4,Canny,shrewd and careful,,,,,,,,,,,,,,,,,0,Not started
+546,55,GM12a-5,Cavalier,showing arrogant disregard,,,,,,,,,,,,,,,,,0,Not started
+547,55,GM12a-6,Distressed,suffering anxiety or hardship,,,,,,,,,,,,,,,,,0,Not started
+548,55,GM12a-7,Dwindling,gradually shrinking,,,,,,,,,,,,,,,,,0,Not started
+549,55,GM12a-8,Eclipse,overshadow; surpass,,,,,,,,,,,,,,,,,0,Not started
+550,55,GM12b-1,Encyclopedic,comprehensive; covering many subjects,,,,,,,,,,,,,,,,,0,Not started
+551,56,GM12b-2,Exacerbate,make a problem worse,,,,,,,,,,,,,,,,,0,Not started
+552,56,GM12b-3,Exasperated,intensely irritated,,,,,,,,,,,,,,,,,0,Not started
+553,56,GM12b-4,Fungible,interchangeable with something identical,,,,,,,,,,,,,,,,,0,Not started
+554,56,GM12b-5,Hackneyed,overused and unoriginal,,,,,,,,,,,,,,,,,0,Not started
+555,56,GM12b-6,Incongruous,out of place; not fitting,,,,,,,,,,,,,,,,,0,Not started
+556,56,GM12b-7,Interchangeable,able to be swapped,,,,,,,,,,,,,,,,,0,Not started
+557,56,GM12b-8,Laconic,using very few words,,,,,,,,,,,,,,,,,0,Not started
+558,56,GM12c-1,Lucrative,producing much profit,,,,,,,,,,,,,,,,,0,Not started
+559,56,GM12c-2,Magisterial,having or showing great authority,,,,,,,,,,,,,,,,,0,Not started
+560,56,GM12c-3,Onerous,burdensome; involving heavy effort,,,,,,,,,,,,,,,,,0,Not started
+561,57,GM12c-4,Opprobrium,harsh public criticism or disgrace,,,,,,,,,,,,,,,,,0,Not started
+562,57,GM12c-5,Parsimonious,extremely unwilling to spend,,,,,,,,,,,,,,,,,0,Not started
+563,57,GM12c-6,Peripheral,on the edge; of minor importance,,,,,,,,,,,,,,,,,0,Not started
+564,57,GM12c-7,Provocative,"causing strong reaction, often deliberately",,,,,,,,,,,,,,,,,0,Not started
+565,57,GM12c-8,Renounce,formally give up,,,,,,,,,,,,,,,,,0,Not started
+566,57,GM12d-1,Tempestuous,stormy; full of strong emotion,,,,,,,,,,,,,,,,,0,Not started
+567,57,GM12d-2,Tenable,able to be defended or maintained,,,,,,,,,,,,,,,,,0,Not started
+568,57,GM12d-3,Transgression,an act that breaks a rule or law,,,,,,,,,,,,,,,,,0,Not started
+569,57,GM12d-4,Urbane,"suave, courteous and refined",,,,,,,,,,,,,,,,,0,Not started
+570,57,GM12d-5,Verisimilitude,the appearance of being true or real,,,,,,,,,,,,,,,,,0,Not started
+571,58,GM12d-6,Vitiate,spoil or impair the quality of,,,,,,,,,,,,,,,,,0,Not started
+572,58,GM13a-1,Altruistic,selflessly concerned for others,,,,,,,,,,,,,,,,,0,Not started
+573,58,GM13a-2,Baroque,highly ornate and elaborate,,,,,,,,,,,,,,,,,0,Not started
+574,58,GM13a-3,Byzantine,excessively complicated,,,,,,,,,,,,,,,,,0,Not started
+575,58,GM13a-4,Compromise,weaken or endanger; or settle by concession,,,,,,,,,,,,,,,,,0,Not started
+576,58,GM13a-5,Conciliatory,intended to make peace,,,,,,,,,,,,,,,,,0,Not started
+577,58,GM13a-6,Countenance,tolerate or approve,,,,,,,,,,,,,,,,,0,Not started
+578,58,GM13a-7,Covert,secret; hidden,,,,,,,,,,,,,,,,,0,Not started
+579,58,GM13a-8,Credible,believable; convincing,,,,,,,,,,,,,,,,,0,Not started
+580,58,GM13a-9,Documentary,consisting of documents or records,,,,,,,,,,,,,,,,,0,Not started
+581,59,GM13b-1,Exhaustive,thorough and complete,,,,,,,,,,,,,,,,,0,Not started
+582,59,GM13b-2,Exhilarating,making one very happy and excited,,,,,,,,,,,,,,,,,0,Not started
+583,59,GM13b-3,Extraneous,irrelevant or unrelated,,,,,,,,,,,,,,,,,0,Not started
+584,59,GM13b-4,Fervor,intense passion,,,,,,,,,,,,,,,,,0,Not started
+585,59,GM13b-5,Illusory,based on illusion; not real,,,,,,,,,,,,,,,,,0,Not started
+586,59,GM13b-6,Invidious,likely to cause resentment; unfair,,,,,,,,,,,,,,,,,0,Not started
+587,59,GM13b-7,Lethargic,sluggish and lacking energy,,,,,,,,,,,,,,,,,0,Not started
+588,59,GM13b-8,Metaphorical,symbolic rather than literal,,,,,,,,,,,,,,,,,0,Not started
+589,59,GM13b-9,Mimic,imitate closely,,,,,,,,,,,,,,,,,0,Not started
+590,59,GM13c-1,Numinous,having a mysterious spiritual quality,,,,,,,,,,,,,,,,,0,Not started
+591,60,GM13c-2,Obscure,not well known; unclear,,,,,,,,,,,,,,,,,0,Not started
+592,60,GM13c-3,Overt,done openly; not hidden,,,,,,,,,,,,,,,,,0,Not started
+593,60,GM13c-4,Pellucid,very clear; easy to understand,,,,,,,,,,,,,,,,,0,Not started
+594,60,GM13c-5,Perpetuate,make something continue indefinitely,,,,,,,,,,,,,,,,,0,Not started
+595,60,GM13c-6,Rational,based on reason and logic,,,,,,,,,,,,,,,,,0,Not started
+596,60,GM13c-7,Scathing,bitterly severe in criticism,,,,,,,,,,,,,,,,,0,Not started
+597,60,GM13c-8,Subtle,delicate; hard to notice,,,,,,,,,,,,,,,,,0,Not started
+598,60,GM13c-9,Superficial,existing only on the surface; shallow,,,,,,,,,,,,,,,,,0,Not started
+599,60,GM14a-1,Acquiesce,accept reluctantly without protest,,,,,,,,,,,,,,,,,0,Not started
+600,60,GM14a-2,Amend,make changes to improve,,,,,,,,,,,,,,,,,0,Not started
+601,61,GM14a-3,Animus,hostility or ill feeling,,,,,,,,,,,,,,,,,0,Not started
+602,61,GM14a-4,Apologist,a person who defends a controversial cause,,,,,,,,,,,,,,,,,0,Not started
+603,61,GM14a-5,Astringent,sharp and severe in manner,,,,,,,,,,,,,,,,,0,Not started
+604,61,GM14a-6,Collaborate,work jointly with others,,,,,,,,,,,,,,,,,0,Not started
+605,61,GM14a-7,Competent,having the needed skill,,,,,,,,,,,,,,,,,0,Not started
+606,61,GM14b-1,Correlate,have a mutual relationship,,,,,,,,,,,,,,,,,0,Not started
+607,61,GM14b-2,Dictate,state or order authoritatively,,,,,,,,,,,,,,,,,0,Not started
+608,61,GM14b-3,Discreet,careful to avoid embarrassment,,,,,,,,,,,,,,,,,0,Not started
+609,61,GM14b-4,Divorced,separated or cut off from,,,,,,,,,,,,,,,,,0,Not started
+610,61,GM14b-5,Elitist,favoring a privileged few,,,,,,,,,,,,,,,,,0,Not started
+611,62,GM14b-6,Exacting,demanding great effort or skill,,,,,,,,,,,,,,,,,0,Not started
+612,62,GM14b-7,Flummoxed,completely bewildered,,,,,,,,,,,,,,,,,0,Not started
+613,62,GM14c-1,Fruitful,producing good results,,,,,,,,,,,,,,,,,0,Not started
+614,62,GM14c-2,Inborn,present from birth; natural,,,,,,,,,,,,,,,,,0,Not started
+615,62,GM14c-3,Polymath,a person with wide-ranging knowledge,,,,,,,,,,,,,,,,,0,Not started
+616,62,GM14c-4,Reticent,not revealing one's thoughts readily,,,,,,,,,,,,,,,,,0,Not started
+617,62,GM14c-5,Stringent,strict and precise,,,,,,,,,,,,,,,,,0,Not started
+618,62,GM14c-6,Subservient,overly willing to obey others,,,,,,,,,,,,,,,,,0,Not started
+619,62,GM14c-7,Surreptitious,done secretly,,,,,,,,,,,,,,,,,0,Not started
+620,62,GM14d-1,Tantalizing,tempting but out of reach,,,,,,,,,,,,,,,,,0,Not started
+621,63,GM14d-2,Tantamount,equivalent in effect,,,,,,,,,,,,,,,,,0,Not started
+622,63,GM14d-3,Torpor,a state of sluggish inactivity,,,,,,,,,,,,,,,,,0,Not started
+623,63,GM14d-4,Trenchant,vigorous and incisive,,,,,,,,,,,,,,,,,0,Not started
+624,63,GM14d-5,Umbrage,offense or annoyance,,,,,,,,,,,,,,,,,0,Not started
+625,63,GM14d-6,Versatile,able to adapt to many functions,,,,,,,,,,,,,,,,,0,Not started
+626,63,GM14d-7,Wayward,difficult to control; unpredictable,,,,,,,,,,,,,,,,,0,Not started
+627,63,GM15a-1,Alienate,cause to feel isolated or estranged,,,,,,,,,,,,,,,,,0,Not started
+628,63,GM15a-2,Apathy,lack of interest or concern,,,,,,,,,,,,,,,,,0,Not started
+629,63,GM15a-3,Apropos,appropriate to the situation,,,,,,,,,,,,,,,,,0,Not started
+630,63,GM15a-4,Apt,suitable; fitting,,,,,,,,,,,,,,,,,0,Not started
+631,64,GM15a-5,Cloak,hide or disguise,,,,,,,,,,,,,,,,,0,Not started
+632,64,GM15a-6,Consensus,general agreement,,,,,,,,,,,,,,,,,0,Not started
+633,64,GM15a-7,Distort,twist the meaning or shape of,,,,,,,,,,,,,,,,,0,Not started
+634,64,GM15a-8,Divergent,tending to differ or move apart,,,,,,,,,,,,,,,,,0,Not started
+635,64,GM15b-1,Elated,extremely happy,,,,,,,,,,,,,,,,,0,Not started
+636,64,GM15b-2,Enchant,charm or delight,,,,,,,,,,,,,,,,,0,Not started
+637,64,GM15b-3,Entrenched,firmly established and hard to change,,,,,,,,,,,,,,,,,0,Not started
+638,64,GM15b-4,Exotic,strikingly foreign or unusual,,,,,,,,,,,,,,,,,0,Not started
+639,64,GM15b-5,Exploitative,taking unfair advantage of others,,,,,,,,,,,,,,,,,0,Not started
+640,64,GM15b-6,Foreseeable,able to be predicted,,,,,,,,,,,,,,,,,0,Not started
+641,65,GM15b-7,Forsake,abandon; give up,,,,,,,,,,,,,,,,,0,Not started
+642,65,GM15b-8,Gratify,give pleasure or satisfaction,,,,,,,,,,,,,,,,,0,Not started
+643,65,GM15c-1,Heed,pay careful attention to,,,,,,,,,,,,,,,,,0,Not started
+644,65,GM15c-2,Judicious,showing good judgment,,,,,,,,,,,,,,,,,0,Not started
+645,65,GM15c-3,Lucid,clear and easy to understand,,,,,,,,,,,,,,,,,0,Not started
+646,65,GM15c-4,Pertinent,relevant to the matter,,,,,,,,,,,,,,,,,0,Not started
+647,65,GM15c-5,Propriety,"correct, decent behavior",,,,,,,,,,,,,,,,,0,Not started
+648,65,GM15c-6,Scintillating,brilliantly lively and clever,,,,,,,,,,,,,,,,,0,Not started
+649,65,GM15c-7,Sensational,causing great excitement; lurid,,,,,,,,,,,,,,,,,0,Not started
+650,65,GM15c-8,Sophisticated,complex; worldly and refined,,,,,,,,,,,,,,,,,0,Not started
+651,66,GM15d-1,Strife,bitter conflict,,,,,,,,,,,,,,,,,0,Not started
+652,66,GM15d-2,Understated,subtle and restrained,,,,,,,,,,,,,,,,,0,Not started
+653,66,GM15d-3,Unscrupulous,without moral principles,,,,,,,,,,,,,,,,,0,Not started
+654,66,GM15d-4,Veracity,truthfulness; accuracy,,,,,,,,,,,,,,,,,0,Not started
+655,66,GM15d-5,Volatile,liable to change rapidly and unpredictably,,,,,,,,,,,,,,,,,0,Not started
+656,66,GM16a-1,Antedate,come before in time,,,,,,,,,,,,,,,,,0,Not started
+657,66,GM16a-2,Banish,send away; expel,,,,,,,,,,,,,,,,,0,Not started
+658,66,GM16a-3,Bridle,restrain; or show resentment,,,,,,,,,,,,,,,,,0,Not started
+659,66,GM16a-4,Comply,act in accordance with a rule,,,,,,,,,,,,,,,,,0,Not started
+660,66,GM16a-5,Crestfallen,sad and disappointed,,,,,,,,,,,,,,,,,0,Not started
+661,67,GM16a-6,Curtail,reduce or cut short,,,,,,,,,,,,,,,,,0,Not started
+662,67,GM16a-7,Elucidate,make clear; explain,,,,,,,,,,,,,,,,,0,Not started
+663,67,GM16a-8,Fester,become worse over time,,,,,,,,,,,,,,,,,0,Not started
+664,67,GM16a-9,Iconoclastic,attacking established beliefs,,,,,,,,,,,,,,,,,0,Not started
+665,67,GM16b-1,Immure,confine or imprison,,,,,,,,,,,,,,,,,0,Not started
+666,67,GM16b-2,Improvise,create without preparation,,,,,,,,,,,,,,,,,0,Not started
+667,67,GM16b-3,Inhibit,hinder or restrain,,,,,,,,,,,,,,,,,0,Not started
+668,67,GM16b-4,Inscrutable,impossible to understand or interpret,,,,,,,,,,,,,,,,,0,Not started
+669,67,GM16b-5,Monotonous,dull and repetitive,,,,,,,,,,,,,,,,,0,Not started
+670,67,GM16b-6,Peculiar,strange; or belonging to one,,,,,,,,,,,,,,,,,0,Not started
+671,68,GM16b-7,Premeditate,plan beforehand,,,,,,,,,,,,,,,,,0,Not started
+672,68,GM16b-8,Profligate,recklessly wasteful,,,,,,,,,,,,,,,,,0,Not started
+673,68,GM16b-9,Reconcile,restore friendly relations; make consistent,,,,,,,,,,,,,,,,,0,Not started
+674,68,GM16c-1,Refine,improve by small changes,,,,,,,,,,,,,,,,,0,Not started
+675,68,GM16c-2,Relinquish,give up willingly,,,,,,,,,,,,,,,,,0,Not started
+676,68,GM16c-3,Ruminate,think deeply about,,,,,,,,,,,,,,,,,0,Not started
+677,68,GM16c-4,Skittish,nervous and easily scared,,,,,,,,,,,,,,,,,0,Not started
+678,68,GM16c-5,Superfluous,unnecessary; more than needed,,,,,,,,,,,,,,,,,0,Not started
+679,68,GM16c-6,Synoptic,giving a general summary,,,,,,,,,,,,,,,,,0,Not started
+680,68,GM16c-7,Thorough,complete and careful,,,,,,,,,,,,,,,,,0,Not started
+681,69,GM16c-8,Visionary,thinking about the future with imagination,,,,,,,,,,,,,,,,,0,Not started
+682,69,GM16c-9,Vociferous,loud and forceful in expressing opinions,,,,,,,,,,,,,,,,,0,Not started
+683,69,GM17a-1,Ascertain,find out for certain,,,,,,,,,,,,,,,,,0,Not started
+684,69,GM17a-2,Assertive,confident and forceful,,,,,,,,,,,,,,,,,0,Not started
+685,69,GM17a-3,Bogus,fake; not genuine,,,,,,,,,,,,,,,,,0,Not started
+686,69,GM17a-4,Cataclysmic,violently destructive,,,,,,,,,,,,,,,,,0,Not started
+687,69,GM17a-5,Circumscribe,restrict within limits,,,,,,,,,,,,,,,,,0,Not started
+688,69,GM17a-6,Complementary,combining to complete each other,,,,,,,,,,,,,,,,,0,Not started
+689,69,GM17a-7,Contentious,causing argument; controversial,,,,,,,,,,,,,,,,,0,Not started
+690,69,GM17a-8,Disingenuous,not sincere; pretending ignorance,,,,,,,,,,,,,,,,,0,Not started
+691,70,GM17a-9,Divulge,reveal secret information,,,,,,,,,,,,,,,,,0,Not started
+692,70,GM17b-1,Dogmatic,insisting one's views are undeniably right,,,,,,,,,,,,,,,,,0,Not started
+693,70,GM17b-2,Fallacious,based on a mistaken belief,,,,,,,,,,,,,,,,,0,Not started
+694,70,GM17b-3,Hinder,make it difficult to progress,,,,,,,,,,,,,,,,,0,Not started
+695,70,GM17b-4,Impair,weaken or damage,,,,,,,,,,,,,,,,,0,Not started
+696,70,GM17b-5,Impugn,challenge the truth or honesty of,,,,,,,,,,,,,,,,,0,Not started
+697,70,GM17b-6,Incessant,never stopping,,,,,,,,,,,,,,,,,0,Not started
+698,70,GM17b-7,Inclined,tending toward; willing,,,,,,,,,,,,,,,,,0,Not started
+699,70,GM17b-8,Inveterate,having a long-standing habit,,,,,,,,,,,,,,,,,0,Not started
+700,70,GM17b-9,Miserly,stingy with money,,,,,,,,,,,,,,,,,0,Not started
+701,71,GM17c-1,Patent,obvious; clear,,,,,,,,,,,,,,,,,0,Not started
+702,71,GM17c-2,Petulant,childishly sulky,,,,,,,,,,,,,,,,,0,Not started
+703,71,GM17c-3,Pithy,brief and full of meaning,,,,,,,,,,,,,,,,,0,Not started
+704,71,GM17c-4,Pliant,flexible; easily influenced,,,,,,,,,,,,,,,,,0,Not started
+705,71,GM17c-5,Sanctimonious,acting morally superior,,,,,,,,,,,,,,,,,0,Not started
+706,71,GM17c-6,Sound,reliable; well-founded,,,,,,,,,,,,,,,,,0,Not started
+707,71,GM17c-7,Tarnish,damage the reputation of,,,,,,,,,,,,,,,,,0,Not started
+708,71,GM17c-8,Tepid,lukewarm; lacking enthusiasm,,,,,,,,,,,,,,,,,0,Not started
+709,71,GM17c-9,Vexation,annoyance or worry,,,,,,,,,,,,,,,,,0,Not started
+710,71,GM18a-1,Abet,help or encourage wrongdoing,,,,,,,,,,,,,,,,,0,Not started
+711,72,GM18a-2,Accessible,easy to reach or understand,,,,,,,,,,,,,,,,,0,Not started
+712,72,GM18a-3,Acquisitive,eager to acquire things,,,,,,,,,,,,,,,,,0,Not started
+713,72,GM18a-4,Amalgamate,combine into one,,,,,,,,,,,,,,,,,0,Not started
+714,72,GM18a-5,Attenuate,weaken or reduce,,,,,,,,,,,,,,,,,0,Not started
+715,72,GM18a-6,Augment,increase or add to,,,,,,,,,,,,,,,,,0,Not started
+716,72,GM18a-7,Blithe,cheerfully carefree; casually indifferent,,,,,,,,,,,,,,,,,0,Not started
+717,72,GM18a-8,Dawdle,waste time; move slowly,,,,,,,,,,,,,,,,,0,Not started
+718,72,GM18b-1,Discount,regard as unimportant or untrue,,,,,,,,,,,,,,,,,0,Not started
+719,72,GM18b-2,Efficacious,effective; producing results,,,,,,,,,,,,,,,,,0,Not started
+720,72,GM18b-3,Equitable,fair and impartial,,,,,,,,,,,,,,,,,0,Not started
+721,73,GM18b-4,Erratic,unpredictable; inconsistent,,,,,,,,,,,,,,,,,0,Not started
+722,73,GM18b-5,Industrious,hardworking,,,,,,,,,,,,,,,,,0,Not started
+723,73,GM18b-6,Inform,give knowledge to; shape,,,,,,,,,,,,,,,,,0,Not started
+724,73,GM18b-7,Irksome,irritating; annoying,,,,,,,,,,,,,,,,,0,Not started
+725,73,GM18b-8,Manacle,restrain with chains; restrict,,,,,,,,,,,,,,,,,0,Not started
+726,73,GM18c-1,Modest,humble; not large,,,,,,,,,,,,,,,,,0,Not started
+727,73,GM18c-2,Noxious,harmful or poisonous,,,,,,,,,,,,,,,,,0,Not started
+728,73,GM18c-3,Pernicious,harmful in a gradual or subtle way,,,,,,,,,,,,,,,,,0,Not started
+729,73,GM18c-4,Predicament,a difficult situation,,,,,,,,,,,,,,,,,0,Not started
+730,73,GM18c-5,Prolix,tediously long and wordy,,,,,,,,,,,,,,,,,0,Not started
+731,74,GM18c-6,Subordinate,lower in rank or importance,,,,,,,,,,,,,,,,,0,Not started
+732,74,GM18c-7,Unseemly,improper; inappropriate,,,,,,,,,,,,,,,,,0,Not started
+733,74,GM18c-8,Veritable,truly; genuine (used for emphasis),,,,,,,,,,,,,,,,,0,Not started
+734,74,GM19a-1,Acolyte,a devoted follower or assistant,,,,,,,,,,,,,,,,,0,Not started
+735,74,GM19a-2,Anoint,choose or nominate as if by divine election,,,,,,,,,,,,,,,,,0,Not started
+736,74,GM19a-3,Base,without moral principles; low,,,,,,,,,,,,,,,,,0,Not started
+737,74,GM19a-4,Coercion,use of force or threats to persuade,,,,,,,,,,,,,,,,,0,Not started
+738,74,GM19a-5,Coin,invent a new word or phrase,,,,,,,,,,,,,,,,,0,Not started
+739,74,GM19a-6,Cunning,clever at deceiving,,,,,,,,,,,,,,,,,0,Not started
+740,74,GM19a-7,Discomfit,make uneasy or embarrassed,,,,,,,,,,,,,,,,,0,Not started
+741,75,GM19b-1,Dissent,disagreement with official views,,,,,,,,,,,,,,,,,0,Not started
+742,75,GM19b-2,Distill,extract the essential meaning,,,,,,,,,,,,,,,,,0,Not started
+743,75,GM19b-3,Dubious,doubtful; questionable,,,,,,,,,,,,,,,,,0,Not started
+744,75,GM19b-4,Ebullient,cheerful and full of energy,,,,,,,,,,,,,,,,,0,Not started
+745,75,GM19b-5,Facetious,joking inappropriately,,,,,,,,,,,,,,,,,0,Not started
+746,75,GM19b-6,Fallible,capable of making mistakes,,,,,,,,,,,,,,,,,0,Not started
+747,75,GM19b-7,Florid,overly ornate; or red-faced,,,,,,,,,,,,,,,,,0,Not started
+748,75,GM19c-1,Inveigle,persuade by flattery or deception,,,,,,,,,,,,,,,,,0,Not started
+749,75,GM19c-2,Jettison,throw away; abandon,,,,,,,,,,,,,,,,,0,Not started
+750,75,GM19c-3,Mendacity,untruthfulness; lying,,,,,,,,,,,,,,,,,0,Not started
+751,76,GM19c-4,Munificent,very generous,,,,,,,,,,,,,,,,,0,Not started
+752,76,GM19c-5,Naive,lacking experience; innocent,,,,,,,,,,,,,,,,,0,Not started
+753,76,GM19c-6,Noble,having high moral qualities,,,,,,,,,,,,,,,,,0,Not started
+754,76,GM19c-7,Parochial,narrow in outlook,,,,,,,,,,,,,,,,,0,Not started
+755,76,GM19d-1,Pedestrian,lacking imagination; dull,,,,,,,,,,,,,,,,,0,Not started
+756,76,GM19d-2,Prevaricate,speak evasively to avoid the truth,,,,,,,,,,,,,,,,,0,Not started
+757,76,GM19d-3,Prime,prepare someone for a situation,,,,,,,,,,,,,,,,,0,Not started
+758,76,GM19d-4,Recrudescent,breaking out again after inactivity,,,,,,,,,,,,,,,,,0,Not started
+759,76,GM19d-5,Temporal,"relating to time; worldly, not spiritual",,,,,,,,,,,,,,,,,0,Not started
+760,76,GM19d-6,Transitory,not permanent,,,,,,,,,,,,,,,,,0,Not started
+761,77,GM19d-7,Viable,capable of working successfully,,,,,,,,,,,,,,,,,0,Not started
+762,77,GM20a-1,Abreast,up to date with the latest,,,,,,,,,,,,,,,,,0,Not started
+763,77,GM20a-2,Confound,confuse; or prove wrong,,,,,,,,,,,,,,,,,0,Not started
+764,77,GM20a-3,Digression,a temporary departure from the main topic,,,,,,,,,,,,,,,,,0,Not started
+765,77,GM20a-4,Discrepancy,a lack of agreement between facts,,,,,,,,,,,,,,,,,0,Not started
+766,77,GM20a-5,Duplicitous,deceitful; two-faced,,,,,,,,,,,,,,,,,0,Not started
+767,77,GM20a-6,Expedient,convenient but possibly improper,,,,,,,,,,,,,,,,,0,Not started
+768,77,GM20a-7,Fabricate,invent in order to deceive,,,,,,,,,,,,,,,,,0,Not started
+769,77,GM20b-1,Glum,looking dejected,,,,,,,,,,,,,,,,,0,Not started
+770,77,GM20b-2,Harbinger,a sign of something to come,,,,,,,,,,,,,,,,,0,Not started
+771,78,GM20b-3,Intrinsic,belonging naturally; essential,,,,,,,,,,,,,,,,,0,Not started
+772,78,GM20b-4,Largesse,generosity in giving,,,,,,,,,,,,,,,,,0,Not started
+773,78,GM20b-5,Libertine,one who lives without moral restraint,,,,,,,,,,,,,,,,,0,Not started
+774,78,GM20b-6,Malfeasance,wrongdoing by a public official,,,,,,,,,,,,,,,,,0,Not started
+775,78,GM20b-7,Manifest,show clearly; display,,,,,,,,,,,,,,,,,0,Not started
+776,78,GM20c-1,Minute,extremely small,,,,,,,,,,,,,,,,,0,Not started
+777,78,GM20c-2,Modish,fashionable,,,,,,,,,,,,,,,,,0,Not started
+778,78,GM20c-3,Nascent,just beginning to develop,,,,,,,,,,,,,,,,,0,Not started
+779,78,GM20c-4,Perennial,lasting a long time; recurring,,,,,,,,,,,,,,,,,0,Not started
+780,78,GM20c-5,Pious,devoutly religious,,,,,,,,,,,,,,,,,0,Not started
+781,79,GM20c-6,Providential,occurring at a lucky time,,,,,,,,,,,,,,,,,0,Not started
+782,79,GM20c-7,Schism,a split into opposing groups,,,,,,,,,,,,,,,,,0,Not started
+783,79,GM20d-1,Slander,false spoken statements damaging a reputation,,,,,,,,,,,,,,,,,0,Not started
+784,79,GM20d-2,Stalwart,loyal and hardworking,,,,,,,,,,,,,,,,,0,Not started
+785,79,GM20d-3,Supplicate,ask humbly for something,,,,,,,,,,,,,,,,,0,Not started
+786,79,GM20d-4,Terse,brief and abrupt,,,,,,,,,,,,,,,,,0,Not started
+787,79,GM20d-5,Tirade,a long angry speech,,,,,,,,,,,,,,,,,0,Not started
+788,79,GM20d-6,Universal,applying to everyone,,,,,,,,,,,,,,,,,0,Not started
+789,79,GM20d-7,Woeful,very sad; or very bad,,,,,,,,,,,,,,,,,0,Not started
+790,79,GM21a-1,Abject,extremely bad; hopeless,,,,,,,,,,,,,,,,,0,Not started
+791,80,GM21a-2,Amicable,friendly and without disagreement,,,,,,,,,,,,,,,,,0,Not started
+792,80,GM21a-3,Aver,state firmly,,,,,,,,,,,,,,,,,0,Not started
+793,80,GM21a-4,Barrage,an overwhelming quantity,,,,,,,,,,,,,,,,,0,Not started
+794,80,GM21a-5,Cathartic,providing emotional release,,,,,,,,,,,,,,,,,0,Not started
+795,80,GM21a-6,Decipher,figure out the meaning of,,,,,,,,,,,,,,,,,0,Not started
+796,80,GM21a-7,Delusion,a false belief held firmly,,,,,,,,,,,,,,,,,0,Not started
+797,80,GM21b-1,Dispense,distribute; or do without,,,,,,,,,,,,,,,,,0,Not started
+798,80,GM21b-2,Eloquent,fluent and persuasive in speaking,,,,,,,,,,,,,,,,,0,Not started
+799,80,GM21b-3,Enthrall,captivate; hold attention,,,,,,,,,,,,,,,,,0,Not started
+800,80,GM21b-4,Eradicate,destroy completely,,,,,,,,,,,,,,,,,0,Not started
+801,81,GM21b-5,Fledgling,new and inexperienced,,,,,,,,,,,,,,,,,0,Not started
+802,81,GM21b-6,Fortitude,courage in pain or adversity,,,,,,,,,,,,,,,,,0,Not started
+803,81,GM21b-7,Fortuitous,"happening by chance, often luckily",,,,,,,,,,,,,,,,,0,Not started
+804,81,GM21c-1,Goad,provoke or urge on,,,,,,,,,,,,,,,,,0,Not started
+805,81,GM21c-2,Imminent,about to happen,,,,,,,,,,,,,,,,,0,Not started
+806,81,GM21c-3,Incontrovertible,not able to be denied,,,,,,,,,,,,,,,,,0,Not started
+807,81,GM21c-4,Itinerant,traveling from place to place,,,,,,,,,,,,,,,,,0,Not started
+808,81,GM21c-5,Magnanimous,generous toward a rival,,,,,,,,,,,,,,,,,0,Not started
+809,81,GM21c-6,Meritorious,deserving praise,,,,,,,,,,,,,,,,,0,Not started
+810,81,GM21c-7,Mutiny,a rebellion against authority,,,,,,,,,,,,,,,,,0,Not started
+811,82,GM21d-1,Paradoxical,seemingly contradictory,,,,,,,,,,,,,,,,,0,Not started
+812,82,GM21d-2,Perseverance,persistence despite difficulty,,,,,,,,,,,,,,,,,0,Not started
+813,82,GM21d-3,Render,cause to become; provide,,,,,,,,,,,,,,,,,0,Not started
+814,82,GM21d-4,Repertoire,a stock of skills or works one can perform,,,,,,,,,,,,,,,,,0,Not started
+815,82,GM21d-5,Resilient,able to recover quickly,,,,,,,,,,,,,,,,,0,Not started
+816,82,GM21d-6,Resolute,determined and unwavering,,,,,,,,,,,,,,,,,0,Not started
+817,82,GM21d-7,Valor,great courage in danger,,,,,,,,,,,,,,,,,0,Not started
+818,82,GM22a-1,Arresting,striking; attracting attention,,,,,,,,,,,,,,,,,0,Not started
+819,82,GM22a-2,Economy,careful use of resources; efficiency,,,,,,,,,,,,,,,,,0,Not started
+820,82,GM22a-3,Elementary,basic; simple,,,,,,,,,,,,,,,,,0,Not started
+821,83,GM22a-4,Embellish,decorate; add details to a story,,,,,,,,,,,,,,,,,0,Not started
+822,83,GM22a-5,Euphoric,intensely happy,,,,,,,,,,,,,,,,,0,Not started
+823,83,GM22a-6,Exonerate,clear from blame,,,,,,,,,,,,,,,,,0,Not started
+824,83,GM22a-7,Extrapolate,extend known data to estimate unknowns,,,,,,,,,,,,,,,,,0,Not started
+825,83,GM22a-8,Falter,lose strength; hesitate,,,,,,,,,,,,,,,,,0,Not started
+826,83,GM22a-9,Fervent,having intense feeling,,,,,,,,,,,,,,,,,0,Not started
+827,83,GM22b-1,Foment,stir up trouble,,,,,,,,,,,,,,,,,0,Not started
+828,83,GM22b-2,Gaffe,an embarrassing blunder,,,,,,,,,,,,,,,,,0,Not started
+829,83,GM22b-3,Histrionic,overly dramatic,,,,,,,,,,,,,,,,,0,Not started
+830,83,GM22b-4,Implicit,implied though not stated,,,,,,,,,,,,,,,,,0,Not started
+831,84,GM22b-5,Inviolate,free from injury; untouched,,,,,,,,,,,,,,,,,0,Not started
+832,84,GM22b-6,Liability,a disadvantage; or legal responsibility,,,,,,,,,,,,,,,,,0,Not started
+833,84,GM22b-7,Obstinate,stubbornly refusing to change,,,,,,,,,,,,,,,,,0,Not started
+834,84,GM22b-8,Painstaking,done with great care,,,,,,,,,,,,,,,,,0,Not started
+835,84,GM22b-9,Phlegmatic,calm and unemotional,,,,,,,,,,,,,,,,,0,Not started
+836,84,GM22c-1,Prodigious,remarkably great in size or degree,,,,,,,,,,,,,,,,,0,Not started
+837,84,GM22c-2,Qualm,an uneasy feeling of doubt,,,,,,,,,,,,,,,,,0,Not started
+838,84,GM22c-3,Renege,go back on a promise,,,,,,,,,,,,,,,,,0,Not started
+839,84,GM22c-4,Stinting,ungenerous; limited,,,,,,,,,,,,,,,,,0,Not started
+840,84,GM22c-5,Temper,moderate or soften,,,,,,,,,,,,,,,,,0,Not started
+841,85,GM22c-6,Tentative,not certain; provisional,,,,,,,,,,,,,,,,,0,Not started
+842,85,GM22c-7,Unprecedented,never done or known before,,,,,,,,,,,,,,,,,0,Not started
+843,85,GM22c-8,Vivacious,lively and animated,,,,,,,,,,,,,,,,,0,Not started
+844,85,GM23a-1,Allusive,containing indirect references,,,,,,,,,,,,,,,,,0,Not started
+845,85,GM23a-2,Astute,sharp and shrewd,,,,,,,,,,,,,,,,,0,Not started
+846,85,GM23a-3,Commence,begin,,,,,,,,,,,,,,,,,0,Not started
+847,85,GM23a-4,Convalescent,recovering from illness,,,,,,,,,,,,,,,,,0,Not started
+848,85,GM23a-5,Curb,restrain or limit,,,,,,,,,,,,,,,,,0,Not started
+849,85,GM23a-6,Duress,threats or pressure used to force action,,,,,,,,,,,,,,,,,0,Not started
+850,85,GM23a-7,Evoke,bring a memory or feeling to mind,,,,,,,,,,,,,,,,,0,Not started
+851,86,GM23a-8,Fawn,flatter excessively to gain favor,,,,,,,,,,,,,,,,,0,Not started
+852,86,GM23a-9,Fret,worry anxiously,,,,,,,,,,,,,,,,,0,Not started
+853,86,GM23b-1,Glib,fluent but insincere and shallow,,,,,,,,,,,,,,,,,0,Not started
+854,86,GM23b-2,Headstrong,stubbornly self-willed,,,,,,,,,,,,,,,,,0,Not started
+855,86,GM23b-3,Intermittent,occurring at irregular intervals,,,,,,,,,,,,,,,,,0,Not started
+856,86,GM23b-4,Languid,slow and relaxed; lacking energy,,,,,,,,,,,,,,,,,0,Not started
+857,86,GM23b-5,Lull,a temporary calm,,,,,,,,,,,,,,,,,0,Not started
+858,86,GM23b-6,Mettlesome,full of spirit and courage,,,,,,,,,,,,,,,,,0,Not started
+859,86,GM23b-7,Mollify,soothe anger,,,,,,,,,,,,,,,,,0,Not started
+860,86,GM23b-8,Neutralize,render ineffective,,,,,,,,,,,,,,,,,0,Not started
+861,87,GM23b-9,Nonplussed,so surprised one doesn't know how to react,,,,,,,,,,,,,,,,,0,Not started
+862,87,GM23c-1,Precipitous,dangerously steep; sudden,,,,,,,,,,,,,,,,,0,Not started
+863,87,GM23c-2,Pretentious,trying to seem more important than one is,,,,,,,,,,,,,,,,,0,Not started
+864,87,GM23c-3,Profound,very deep or intense,,,,,,,,,,,,,,,,,0,Not started
+865,87,GM23c-4,Recourse,a source of help in difficulty,,,,,,,,,,,,,,,,,0,Not started
+866,87,GM23c-5,Refute,prove to be false,,,,,,,,,,,,,,,,,0,Not started
+867,87,GM23c-6,Regress,return to an earlier state,,,,,,,,,,,,,,,,,0,Not started
+868,87,GM23c-7,Repercussion,an unintended consequence,,,,,,,,,,,,,,,,,0,Not started
+869,87,GM23c-8,Replenish,fill up again,,,,,,,,,,,,,,,,,0,Not started
+870,87,GM23c-9,Vigilant,watchful for danger,,,,,,,,,,,,,,,,,0,Not started
+871,88,GM24a-1,Benevolent,kind and well-meaning,,,,,,,,,,,,,,,,,0,Not started
+872,88,GM24a-2,Buttress,support or reinforce,,,,,,,,,,,,,,,,,0,Not started
+873,88,GM24a-3,Condone,accept or allow wrong behavior,,,,,,,,,,,,,,,,,0,Not started
+874,88,GM24a-4,Contravene,violate a law or rule,,,,,,,,,,,,,,,,,0,Not started
+875,88,GM24a-5,Despotic,having absolute and cruel power,,,,,,,,,,,,,,,,,0,Not started
+876,88,GM24a-6,Deviate,depart from a standard course,,,,,,,,,,,,,,,,,0,Not started
+877,88,GM24a-7,Disinterested,impartial; not influenced by personal gain,,,,,,,,,,,,,,,,,0,Not started
+878,88,GM24a-8,Escalate,increase rapidly,,,,,,,,,,,,,,,,,0,Not started
+879,88,GM24a-9,Exorcise,drive out an evil spirit or memory,,,,,,,,,,,,,,,,,0,Not started
+880,88,GM24b-1,Finicky,fussy and hard to please,,,,,,,,,,,,,,,,,0,Not started
+881,89,GM24b-2,Foil,prevent from succeeding,,,,,,,,,,,,,,,,,0,Not started
+882,89,GM24b-3,Inundate,overwhelm; flood,,,,,,,,,,,,,,,,,0,Not started
+883,89,GM24b-4,Ironclad,impossible to break or contradict,,,,,,,,,,,,,,,,,0,Not started
+884,89,GM24b-5,Jeopardize,put at risk,,,,,,,,,,,,,,,,,0,Not started
+885,89,GM24b-6,Mercurial,subject to sudden changes of mood,,,,,,,,,,,,,,,,,0,Not started
+886,89,GM24b-7,Oblivious,unaware of what is happening,,,,,,,,,,,,,,,,,0,Not started
+887,89,GM24b-8,Perpetrate,carry out a harmful act,,,,,,,,,,,,,,,,,0,Not started
+888,89,GM24b-9,Plaintive,sounding sad,,,,,,,,,,,,,,,,,0,Not started
+889,89,GM24c-1,Poignant,evoking deep sadness or regret,,,,,,,,,,,,,,,,,0,Not started
+890,89,GM24c-2,Quiescent,inactive; dormant,,,,,,,,,,,,,,,,,0,Not started
+891,90,GM24c-3,Reiterate,say again for emphasis,,,,,,,,,,,,,,,,,0,Not started
+892,90,GM24c-4,Subside,become less intense,,,,,,,,,,,,,,,,,0,Not started
+893,90,GM24c-5,Subsume,include within something larger,,,,,,,,,,,,,,,,,0,Not started
+894,90,GM24c-6,Surmount,overcome a difficulty,,,,,,,,,,,,,,,,,0,Not started
+895,90,GM24c-7,Tangential,only slightly relevant,,,,,,,,,,,,,,,,,0,Not started
+896,90,GM25a-1,Adverse,harmful; unfavorable,,,,,,,,,,,,,,,,,0,Not started
+897,90,GM25a-2,Appropriate,take for oneself without permission,,,,,,,,,,,,,,,,,0,Not started
+898,90,GM25a-3,Archetype,a perfect typical example,,,,,,,,,,,,,,,,,0,Not started
+899,90,GM25a-4,Articulate,able to express ideas clearly,,,,,,,,,,,,,,,,,0,Not started
+900,90,GM25a-5,Auspicious,favorable; promising success,,,,,,,,,,,,,,,,,0,Not started
+901,91,GM25a-6,Bereft,deprived of; lacking,,,,,,,,,,,,,,,,,0,Not started
+902,91,GM25a-7,Conclusive,settling a question; decisive,,,,,,,,,,,,,,,,,0,Not started
+903,91,GM25b-1,Conspire,plan secretly to do harm,,,,,,,,,,,,,,,,,0,Not started
+904,91,GM25b-2,Delineate,describe or outline precisely,,,,,,,,,,,,,,,,,0,Not started
+905,91,GM25b-3,Disentangle,free from a tangle; separate,,,,,,,,,,,,,,,,,0,Not started
+906,91,GM25b-4,Exhort,strongly urge,,,,,,,,,,,,,,,,,0,Not started
+907,91,GM25b-5,Frailty,weakness in health or character,,,,,,,,,,,,,,,,,0,Not started
+908,91,GM25b-6,Grievance,a cause for complaint,,,,,,,,,,,,,,,,,0,Not started
+909,91,GM25b-7,Harangue,a lengthy aggressive speech,,,,,,,,,,,,,,,,,0,Not started
+910,91,GM25c-1,Ploy,a cunning plan to gain advantage,,,,,,,,,,,,,,,,,0,Not started
+911,92,GM25c-2,Poise,graceful self-assurance,,,,,,,,,,,,,,,,,0,Not started
+912,92,GM25c-3,Pomposity,self-important arrogance,,,,,,,,,,,,,,,,,0,Not started
+913,92,GM25c-4,Proxy,one authorized to act for another,,,,,,,,,,,,,,,,,0,Not started
+914,92,GM25c-5,Relent,give in; become less severe,,,,,,,,,,,,,,,,,0,Not started
+915,92,GM25c-6,Rhetoric,"persuasive language, sometimes insincere",,,,,,,,,,,,,,,,,0,Not started
+916,92,GM25c-7,Rigor,thoroughness and strictness,,,,,,,,,,,,,,,,,0,Not started
+917,92,GM25d-1,Sparse,thinly scattered,,,,,,,,,,,,,,,,,0,Not started
+918,92,GM25d-2,Steadfast,firm and unwavering,,,,,,,,,,,,,,,,,0,Not started
+919,92,GM25d-3,Suspect,of doubtful truth or quality,,,,,,,,,,,,,,,,,0,Not started
+920,92,GM25d-4,Tedious,"too long, slow or dull",,,,,,,,,,,,,,,,,0,Not started
+921,93,GM25d-5,Vitality,energy and liveliness,,,,,,,,,,,,,,,,,0,Not started
+922,93,GM25d-6,Whimsical,playfully quaint or unpredictable,,,,,,,,,,,,,,,,,0,Not started
+923,93,GM25d-7,Yield,produce; or give way,,,,,,,,,,,,,,,,,0,Not started
+924,93,GM26a-1,Apprehension,anxiety about the future,,,,,,,,,,,,,,,,,0,Not started
+925,93,GM26a-2,Ardent,enthusiastic and passionate,,,,,,,,,,,,,,,,,0,Not started
+926,93,GM26a-3,Axiomatic,self-evident; unquestionable,,,,,,,,,,,,,,,,,0,Not started
+927,93,GM26a-4,Cease,bring to an end,,,,,,,,,,,,,,,,,0,Not started
+928,93,GM26a-5,Conducive,making a situation likely,,,,,,,,,,,,,,,,,0,Not started
+929,93,GM26a-6,Doctrinaire,rigidly following a theory,,,,,,,,,,,,,,,,,0,Not started
+930,93,GM26a-7,Eclectic,drawing from many sources,,,,,,,,,,,,,,,,,0,Not started
+931,94,GM26a-8,Equanimity,mental calm under stress,,,,,,,,,,,,,,,,,0,Not started
+932,94,GM26b-1,Exorbitant,unreasonably high (of prices),,,,,,,,,,,,,,,,,0,Not started
+933,94,GM26b-2,Fickle,changing loyalties often,,,,,,,,,,,,,,,,,0,Not started
+934,94,GM26b-3,Figurative,not literal; metaphorical,,,,,,,,,,,,,,,,,0,Not started
+935,94,GM26b-4,Flustered,agitated and confused,,,,,,,,,,,,,,,,,0,Not started
+936,94,GM26b-5,Gullible,easily fooled,,,,,,,,,,,,,,,,,0,Not started
+937,94,GM26b-6,Idiosyncratic,peculiar to an individual,,,,,,,,,,,,,,,,,0,Not started
+938,94,GM26b-7,Incidental,occurring as a minor part,,,,,,,,,,,,,,,,,0,Not started
+939,94,GM26b-8,Ingrained,firmly fixed; deep-rooted,,,,,,,,,,,,,,,,,0,Not started
+940,94,GM26c-1,Insolent,rude and disrespectful,,,,,,,,,,,,,,,,,0,Not started
+941,95,GM26c-2,Lampoon,publicly mock through satire,,,,,,,,,,,,,,,,,0,Not started
+942,95,GM26c-3,Lavish,rich and elaborate; generous,,,,,,,,,,,,,,,,,0,Not started
+943,95,GM26c-4,Lugubrious,looking or sounding sad and gloomy,,,,,,,,,,,,,,,,,0,Not started
+944,95,GM26c-5,Macabre,disturbing and related to death,,,,,,,,,,,,,,,,,0,Not started
+945,95,GM26c-6,Morose,sullen and gloomy,,,,,,,,,,,,,,,,,0,Not started
+946,95,GM26c-7,Officious,annoyingly eager to give orders,,,,,,,,,,,,,,,,,0,Not started
+947,95,GM26c-8,Ramification,a complex consequence,,,,,,,,,,,,,,,,,0,Not started
+948,95,GM26d-1,Serene,calm and peaceful,,,,,,,,,,,,,,,,,0,Not started
+949,95,GM26d-2,Supplant,replace,,,,,,,,,,,,,,,,,0,Not started
+950,95,GM26d-3,Tacit,understood without being stated,,,,,,,,,,,,,,,,,0,Not started
+951,96,GM26d-4,Transcend,go beyond normal limits,,,,,,,,,,,,,,,,,0,Not started
+952,96,GM26d-5,Treatise,a formal written work on a subject,,,,,,,,,,,,,,,,,0,Not started
+953,96,GM27a-1,Antagonize,make hostile,,,,,,,,,,,,,,,,,0,Not started
+954,96,GM27a-2,Barren,unable to produce; bleak,,,,,,,,,,,,,,,,,0,Not started
+955,96,GM27a-3,Bombastic,pompous and overblown in language,,,,,,,,,,,,,,,,,0,Not started
+956,96,GM27a-4,Cajole,persuade by flattery,,,,,,,,,,,,,,,,,0,Not started
+957,96,GM27a-5,Chary,cautiously reluctant,,,,,,,,,,,,,,,,,0,Not started
+958,96,GM27a-6,Curmudgeon,"a bad-tempered, cranky person",,,,,,,,,,,,,,,,,0,Not started
+959,96,GM27a-7,Dirge,a mournful song for the dead,,,,,,,,,,,,,,,,,0,Not started
+960,96,GM27b-1,Estimable,worthy of respect,,,,,,,,,,,,,,,,,0,Not started
+961,97,GM27b-2,Euphemism,a mild word substituted for a harsh one,,,,,,,,,,,,,,,,,0,Not started
+962,97,GM27b-3,Exigent,urgent and demanding,,,,,,,,,,,,,,,,,0,Not started
+963,97,GM27b-4,Haughty,arrogantly superior,,,,,,,,,,,,,,,,,0,Not started
+964,97,GM27b-5,Heady,intoxicating; exciting,,,,,,,,,,,,,,,,,0,Not started
+965,97,GM27b-6,Imperturbable,unable to be upset; calm,,,,,,,,,,,,,,,,,0,Not started
+966,97,GM27b-7,Implacable,impossible to appease,,,,,,,,,,,,,,,,,0,Not started
+967,97,GM27c-1,Lambaste,criticize harshly,,,,,,,,,,,,,,,,,0,Not started
+968,97,GM27c-2,Miscreant,a wrongdoer,,,,,,,,,,,,,,,,,0,Not started
+969,97,GM27c-3,Peccadillo,"a small, minor sin",,,,,,,,,,,,,,,,,0,Not started
+970,97,GM27c-4,Philistine,a person hostile to culture and arts,,,,,,,,,,,,,,,,,0,Not started
+971,98,GM27c-5,Relegate,assign to a lower position,,,,,,,,,,,,,,,,,0,Not started
+972,98,GM27c-6,Sentimental,"driven by tender emotions, often excessively",,,,,,,,,,,,,,,,,0,Not started
+973,98,GM27c-7,Squander,waste foolishly,,,,,,,,,,,,,,,,,0,Not started
+974,98,GM27d-1,Swindle,cheat out of money,,,,,,,,,,,,,,,,,0,Not started
+975,98,GM27d-2,Tangible,real and able to be touched,,,,,,,,,,,,,,,,,0,Not started
+976,98,GM27d-3,Turpitude,depravity; wickedness,,,,,,,,,,,,,,,,,0,Not started
+977,98,GM27d-4,Unalloyed,pure; complete,,,,,,,,,,,,,,,,,0,Not started
+978,98,GM27d-5,Undercut,weaken; or offer a lower price than,,,,,,,,,,,,,,,,,0,Not started
+979,98,GM27d-6,Wheedle,coax by flattery,,,,,,,,,,,,,,,,,0,Not started
+980,98,GM27d-7,Xenophobic,fearful or hateful toward foreigners,,,,,,,,,,,,,,,,,0,Not started
+981,99,GM28a-1,Abeyance,temporary suspension,,,,,,,,,,,,,,,,,0,Not started
+982,99,GM28a-2,Abstract,theoretical rather than concrete,,,,,,,,,,,,,,,,,0,Not started
+983,99,GM28a-3,Affront,an open insult,,,,,,,,,,,,,,,,,0,Not started
+984,99,GM28a-4,Agitate,make anxious; or campaign for change,,,,,,,,,,,,,,,,,0,Not started
+985,99,GM28a-5,August,respected and impressive,,,,,,,,,,,,,,,,,0,Not started
+986,99,GM28a-6,Burnish,polish; improve the image of,,,,,,,,,,,,,,,,,0,Not started
+987,99,GM28a-7,Coy,pretending shyness; evasive,,,,,,,,,,,,,,,,,0,Not started
+988,99,GM28a-8,Deprecate,express disapproval of,,,,,,,,,,,,,,,,,0,Not started
+989,99,GM28a-9,Disperse,scatter in different directions,,,,,,,,,,,,,,,,,0,Not started
+990,99,GM28b-1,Distend,swell out from internal pressure,,,,,,,,,,,,,,,,,0,Not started
+991,100,GM28b-2,Endemic,native or regularly found in a place,,,,,,,,,,,,,,,,,0,Not started
+992,100,GM28b-3,Enmity,deep hostility,,,,,,,,,,,,,,,,,0,Not started
+993,100,GM28b-4,Hysterical,wildly emotional; or very funny,,,,,,,,,,,,,,,,,0,Not started
+994,100,GM28b-5,Impudent,disrespectfully bold,,,,,,,,,,,,,,,,,0,Not started
+995,100,GM28b-6,Inchoate,just begun; not fully formed,,,,,,,,,,,,,,,,,0,Not started
+996,100,GM28b-7,Quandary,a state of uncertainty over a choice,,,,,,,,,,,,,,,,,0,Not started
+997,100,GM28b-8,Quarantine,isolate to prevent spread of disease,,,,,,,,,,,,,,,,,0,Not started
+998,100,GM28b-9,Quash,suppress; reject legally,,,,,,,,,,,,,,,,,0,Not started
+999,100,GM28c-1,Quibble,argue over trivial points,,,,,,,,,,,,,,,,,0,Not started
+1000,100,GM28c-2,Ravage,cause severe damage to,,,,,,,,,,,,,,,,,0,Not started
+1001,101,GM28c-3,Recant,publicly withdraw a statement,,,,,,,,,,,,,,,,,0,Not started
+1002,101,GM28c-4,Redoubtable,formidable; worthy of respect,,,,,,,,,,,,,,,,,0,Not started
+1003,101,GM28c-5,Retiring,shy and reserved,,,,,,,,,,,,,,,,,0,Not started
+1004,101,GM28c-6,Shrill,high-pitched and piercing,,,,,,,,,,,,,,,,,0,Not started
+1005,101,GM28c-7,Sophistry,clever but false reasoning,,,,,,,,,,,,,,,,,0,Not started
+1006,101,GM28c-8,Substantiate,provide evidence to support,,,,,,,,,,,,,,,,,0,Not started
+1007,101,GM28c-9,Wily,skilled at gaining advantage by deceit,,,,,,,,,,,,,,,,,0,Not started
+1008,101,GM29a-1,Abscond,leave secretly to avoid arrest,,,,,,,,,,,,,,,,,0,Not started
+1009,101,GM29a-2,Apogee,the highest point; peak,,,,,,,,,,,,,,,,,0,Not started
+1010,101,GM29a-3,Aspersion,a damaging remark,,,,,,,,,,,,,,,,,0,Not started
+1011,102,GM29a-4,Bawdy,humorously crude,,,,,,,,,,,,,,,,,0,Not started
+1012,102,GM29a-5,Chagrin,annoyance from humiliation,,,,,,,,,,,,,,,,,0,Not started
+1013,102,GM29a-6,Collude,cooperate secretly to deceive,,,,,,,,,,,,,,,,,0,Not started
+1014,102,GM29a-7,Commiserate,express sympathy,,,,,,,,,,,,,,,,,0,Not started
+1015,102,GM29a-8,Conflagration,a large destructive fire,,,,,,,,,,,,,,,,,0,Not started
+1016,102,GM29b-1,Contretemps,an unfortunate minor event or dispute,,,,,,,,,,,,,,,,,0,Not started
+1017,102,GM29b-2,Conviction,a firmly held belief,,,,,,,,,,,,,,,,,0,Not started
+1018,102,GM29b-3,Croon,sing softly and sentimentally,,,,,,,,,,,,,,,,,0,Not started
+1019,102,GM29b-4,Depose,remove from power,,,,,,,,,,,,,,,,,0,Not started
+1020,102,GM29b-5,Detente,easing of hostility between countries,,,,,,,,,,,,,,,,,0,Not started
+1021,103,GM29b-6,Dowdy,dull and unfashionable,,,,,,,,,,,,,,,,,0,Not started
+1022,103,GM29b-7,Echelon,a level or rank in an organization,,,,,,,,,,,,,,,,,0,Not started
+1023,103,GM29b-8,Ennui,boredom and listlessness,,,,,,,,,,,,,,,,,0,Not started
+1024,103,GM29c-1,Expatiate,speak or write at length,,,,,,,,,,,,,,,,,0,Not started
+1025,103,GM29c-2,Fraught,filled with something undesirable,,,,,,,,,,,,,,,,,0,Not started
+1026,103,GM29c-3,Fulcrum,a central support or pivot,,,,,,,,,,,,,,,,,0,Not started
+1027,103,GM29c-4,Imbroglio,"an embarrassing, complicated situation",,,,,,,,,,,,,,,,,0,Not started
+1028,103,GM29c-5,Jocund,cheerful and lighthearted,,,,,,,,,,,,,,,,,0,Not started
+1029,103,GM29c-6,Languish,weaken; suffer neglect,,,,,,,,,,,,,,,,,0,Not started
+1030,103,GM29c-7,Nadir,the lowest point,,,,,,,,,,,,,,,,,0,Not started
+1031,104,GM29c-8,Nimble,quick and light in movement,,,,,,,,,,,,,,,,,0,Not started
+1032,104,GM29d-1,Outlandish,bizarre; very strange,,,,,,,,,,,,,,,,,0,Not started
+1033,104,GM29d-2,Propitious,favorable; promising,,,,,,,,,,,,,,,,,0,Not started
+1034,104,GM29d-3,Prurient,excessively interested in sexual matters,,,,,,,,,,,,,,,,,0,Not started
+1035,104,GM29d-4,Sadistic,taking pleasure in cruelty,,,,,,,,,,,,,,,,,0,Not started
+1036,104,GM29d-5,Zenith,the highest point,,,,,,,,,,,,,,,,,0,Not started
+1037,104,GM30a-1,Aberrant,departing from the normal,,,,,,,,,,,,,,,,,0,Not started
+1038,104,GM30a-2,Abide,tolerate; or comply with,,,,,,,,,,,,,,,,,0,Not started
+1039,104,GM30a-3,Bravado,showy display of courage,,,,,,,,,,,,,,,,,0,Not started
+1040,104,GM30a-4,Callow,inexperienced and immature,,,,,,,,,,,,,,,,,0,Not started
+1041,105,GM30a-5,Cogitate,think deeply,,,,,,,,,,,,,,,,,0,Not started
+1042,105,GM30a-6,Deportment,the way a person behaves,,,,,,,,,,,,,,,,,0,Not started
+1043,105,GM30a-7,Extemporize,speak without preparation,,,,,,,,,,,,,,,,,0,Not started
+1044,105,GM30a-8,Factious,causing disagreement within a group,,,,,,,,,,,,,,,,,0,Not started
+1045,105,GM30a-9,Fallow,unused; inactive,,,,,,,,,,,,,,,,,0,Not started
+1046,105,GM30b-1,Feint,a deceptive move to distract,,,,,,,,,,,,,,,,,0,Not started
+1047,105,GM30b-2,Flagrant,conspicuously offensive,,,,,,,,,,,,,,,,,0,Not started
+1048,105,GM30b-3,Gratuitous,uncalled for; unjustified,,,,,,,,,,,,,,,,,0,Not started
+1049,105,GM30b-4,Grovel,act humbly to gain favor,,,,,,,,,,,,,,,,,0,Not started
+1050,105,GM30b-5,Indecorous,improper; in bad taste,,,,,,,,,,,,,,,,,0,Not started
+1051,106,GM30b-6,Intrigue,secret scheming,,,,,,,,,,,,,,,,,0,Not started
+1052,106,GM30b-7,Nominal,in name only; very small,,,,,,,,,,,,,,,,,0,Not started
+1053,106,GM30b-8,Obdurate,stubbornly refusing to change,,,,,,,,,,,,,,,,,0,Not started
+1054,106,GM30b-9,Obstreperous,noisy and difficult to control,,,,,,,,,,,,,,,,,0,Not started
+1055,106,GM30c-1,Odious,extremely unpleasant,,,,,,,,,,,,,,,,,0,Not started
+1056,106,GM30c-2,Plucky,brave and determined,,,,,,,,,,,,,,,,,0,Not started
+1057,106,GM30c-3,Remuneration,payment for work,,,,,,,,,,,,,,,,,0,Not started
+1058,106,GM30c-4,Slovenly,messy and careless,,,,,,,,,,,,,,,,,0,Not started
+1059,106,GM30c-5,Soliloquy,"a speech to oneself, as in a play",,,,,,,,,,,,,,,,,0,Not started
+1060,106,GM30c-6,Stolid,calm and showing little emotion,,,,,,,,,,,,,,,,,0,Not started
+1061,107,GM30c-7,Temerity,reckless boldness,,,,,,,,,,,,,,,,,0,Not started
+1062,107,GM30c-8,Tenuous,very weak or slight,,,,,,,,,,,,,,,,,0,Not started
+1063,107,GM30c-9,Verve,vigor and enthusiasm,,,,,,,,,,,,,,,,,0,Not started
+1064,107,GM31a-1,Abrogate,repeal or abolish a law,,,,,,,,,,,,,,,,,0,Not started
+1065,107,GM31a-2,Apprise,inform,,,,,,,,,,,,,,,,,0,Not started
+1066,107,GM31a-3,Beguile,"charm, sometimes deceptively",,,,,,,,,,,,,,,,,0,Not started
+1067,107,GM31a-4,Boon,a helpful benefit,,,,,,,,,,,,,,,,,0,Not started
+1068,107,GM31a-5,Callous,insensitive and cruel,,,,,,,,,,,,,,,,,0,Not started
+1069,107,GM31a-6,Coddle,treat too indulgently,,,,,,,,,,,,,,,,,0,Not started
+1070,107,GM31a-7,Crescendo,a gradual increase to a peak,,,,,,,,,,,,,,,,,0,Not started
+1071,108,GM31b-1,Extenuating,making a fault seem less serious,,,,,,,,,,,,,,,,,0,Not started
+1072,108,GM31b-2,Frenetic,fast and energetic in a wild way,,,,,,,,,,,,,,,,,0,Not started
+1073,108,GM31b-3,Fringe,not mainstream; peripheral,,,,,,,,,,,,,,,,,0,Not started
+1074,108,GM31b-4,Hapless,unlucky,,,,,,,,,,,,,,,,,0,Not started
+1075,108,GM31b-5,Immaculate,perfectly clean; flawless,,,,,,,,,,,,,,,,,0,Not started
+1076,108,GM31b-6,Obfuscate,make unclear deliberately,,,,,,,,,,,,,,,,,0,Not started
+1077,108,GM31b-7,Ossify,become rigid and unchanging,,,,,,,,,,,,,,,,,0,Not started
+1078,108,GM31c-1,Pastiche,a work imitating other styles,,,,,,,,,,,,,,,,,0,Not started
+1079,108,GM31c-2,Perspicacious,having keen insight,,,,,,,,,,,,,,,,,0,Not started
+1080,108,GM31c-3,Ponderous,slow and clumsy; dull,,,,,,,,,,,,,,,,,0,Not started
+1081,109,GM31c-4,Recluse,a person who lives alone and avoids others,,,,,,,,,,,,,,,,,0,Not started
+1082,109,GM31c-5,Retaliate,strike back,,,,,,,,,,,,,,,,,0,Not started
+1083,109,GM31c-6,Rhapsody,an expression of great enthusiasm,,,,,,,,,,,,,,,,,0,Not started
+1084,109,GM31c-7,Serendipitous,occurring by happy chance,,,,,,,,,,,,,,,,,0,Not started
+1085,109,GM31d-1,Sinecure,a paid job with little work,,,,,,,,,,,,,,,,,0,Not started
+1086,109,GM31d-2,Sinuous,curving; winding,,,,,,,,,,,,,,,,,0,Not started
+1087,109,GM31d-3,Sordid,dishonorable; dirty,,,,,,,,,,,,,,,,,0,Not started
+1088,109,GM31d-4,Stanch,stop the flow of,,,,,,,,,,,,,,,,,0,Not started
+1089,109,GM31d-5,Surfeit,an excessive amount,,,,,,,,,,,,,,,,,0,Not started
+1090,109,GM31d-6,Ulterior,hidden beyond what is stated,,,,,,,,,,,,,,,,,0,Not started
+1091,110,GM31d-7,Voluble,talking fluently and at length,,,,,,,,,,,,,,,,,0,Not started
+1092,110,GM32a-1,Abstruse,difficult to understand,,,,,,,,,,,,,,,,,0,Not started
+1093,110,GM32a-2,Auxiliary,providing extra support,,,,,,,,,,,,,,,,,0,Not started
+1094,110,GM32a-3,Caricature,an exaggerated depiction,,,,,,,,,,,,,,,,,0,Not started
+1095,110,GM32a-4,Depravity,moral corruption,,,,,,,,,,,,,,,,,0,Not started
+1096,110,GM32a-5,Dilettante,a dabbler without serious commitment,,,,,,,,,,,,,,,,,0,Not started
+1097,110,GM32a-6,Effrontery,insolent boldness,,,,,,,,,,,,,,,,,0,Not started
+1098,110,GM32a-7,Encroach,intrude gradually,,,,,,,,,,,,,,,,,0,Not started
+1099,110,GM32a-8,Endow,provide with a quality or fund,,,,,,,,,,,,,,,,,0,Not started
+1100,110,GM32b-1,Entreat,ask earnestly,,,,,,,,,,,,,,,,,0,Not started
+1101,111,GM32b-2,Gregarious,sociable; fond of company,,,,,,,,,,,,,,,,,0,Not started
+1102,111,GM32b-3,Indictment,a formal charge; strong criticism,,,,,,,,,,,,,,,,,0,Not started
+1103,111,GM32b-4,Indignant,angry at unfair treatment,,,,,,,,,,,,,,,,,0,Not started
+1104,111,GM32b-5,Ineluctable,unavoidable,,,,,,,,,,,,,,,,,0,Not started
+1105,111,GM32b-6,Inquisitive,curious; eager to know,,,,,,,,,,,,,,,,,0,Not started
+1106,111,GM32b-7,Latitude,freedom of action,,,,,,,,,,,,,,,,,0,Not started
+1107,111,GM32b-8,Levity,lack of seriousness; humor,,,,,,,,,,,,,,,,,0,Not started
+1108,111,GM32c-1,Malevolent,wishing evil on others,,,,,,,,,,,,,,,,,0,Not started
+1109,111,GM32c-2,Mediate,intervene to settle a dispute,,,,,,,,,,,,,,,,,0,Not started
+1110,111,GM32c-3,Occlude,block or obstruct,,,,,,,,,,,,,,,,,0,Not started
+1111,112,GM32c-4,Pacify,calm someone down,,,,,,,,,,,,,,,,,0,Not started
+1112,112,GM32c-5,Paragon,a perfect example,,,,,,,,,,,,,,,,,0,Not started
+1113,112,GM32c-6,Patronize,treat condescendingly,,,,,,,,,,,,,,,,,0,Not started
+1114,112,GM32c-7,Penurious,extremely poor; or stingy,,,,,,,,,,,,,,,,,0,Not started
+1115,112,GM32c-8,Piquant,pleasantly stimulating or spicy,,,,,,,,,,,,,,,,,0,Not started
+1116,112,GM32d-1,Rampant,spreading uncontrollably,,,,,,,,,,,,,,,,,0,Not started
+1117,112,GM32d-2,Remote,distant; slight,,,,,,,,,,,,,,,,,0,Not started
+1118,112,GM32d-3,Reprobate,an unprincipled person,,,,,,,,,,,,,,,,,0,Not started
+1119,112,GM32d-4,Turbid,cloudy or muddy; confused,,,,,,,,,,,,,,,,,0,Not started
+1120,112,GM32d-5,Turgid,swollen; pompous in style,,,,,,,,,,,,,,,,,0,Not started
+1121,113,GM32d-6,Vacuous,empty of ideas; mindless,,,,,,,,,,,,,,,,,0,Not started
+1122,113,GM33a-1,Affluent,wealthy,,,,,,,,,,,,,,,,,0,Not started
+1123,113,GM33a-2,Allegorical,using symbols to convey a hidden meaning,,,,,,,,,,,,,,,,,0,Not started
+1124,113,GM33a-3,Allude,refer to indirectly,,,,,,,,,,,,,,,,,0,Not started
+1125,113,GM33a-4,Amplify,increase in strength or detail,,,,,,,,,,,,,,,,,0,Not started
+1126,113,GM33a-5,Catastrophic,causing sudden great damage,,,,,,,,,,,,,,,,,0,Not started
+1127,113,GM33a-6,Conundrum,a confusing problem,,,,,,,,,,,,,,,,,0,Not started
+1128,113,GM33a-7,Defame,damage the reputation of,,,,,,,,,,,,,,,,,0,Not started
+1129,113,GM33a-8,Detract,diminish the worth of,,,,,,,,,,,,,,,,,0,Not started
+1130,113,GM33a-9,Detrimental,tending to cause harm,,,,,,,,,,,,,,,,,0,Not started
+1131,114,GM33b-1,Devious,sneaky and dishonest,,,,,,,,,,,,,,,,,0,Not started
+1132,114,GM33b-2,Dormant,temporarily inactive,,,,,,,,,,,,,,,,,0,Not started
+1133,114,GM33b-3,Draconian,excessively harsh,,,,,,,,,,,,,,,,,0,Not started
+1134,114,GM33b-4,Egalitarian,believing in equality for all,,,,,,,,,,,,,,,,,0,Not started
+1135,114,GM33b-5,Gloat,delight smugly in success or others' failure,,,,,,,,,,,,,,,,,0,Not started
+1136,114,GM33b-6,Harrowing,extremely distressing,,,,,,,,,,,,,,,,,0,Not started
+1137,114,GM33b-7,Indefinite,not clearly defined; unlimited,,,,,,,,,,,,,,,,,0,Not started
+1138,114,GM33b-8,Ingenious,clever and inventive,,,,,,,,,,,,,,,,,0,Not started
+1139,114,GM33b-9,Keen,eager; sharp,,,,,,,,,,,,,,,,,0,Not started
+1140,114,GM33c-1,Multifaceted,having many sides or aspects,,,,,,,,,,,,,,,,,0,Not started
+1141,115,GM33c-2,Omniscient,knowing everything,,,,,,,,,,,,,,,,,0,Not started
+1142,115,GM33c-3,Remarkable,worthy of attention; extraordinary,,,,,,,,,,,,,,,,,0,Not started
+1143,115,GM33c-4,Sober,serious and sensible,,,,,,,,,,,,,,,,,0,Not started
+1144,115,GM33c-5,Stem from,originate from,,,,,,,,,,,,,,,,,0,Not started
+1145,115,GM33c-6,Subdued,quiet and restrained,,,,,,,,,,,,,,,,,0,Not started
+1146,115,GM33c-7,Token,done for show; minimal,,,,,,,,,,,,,,,,,0,Not started
+1147,115,GM33c-8,Unravel,undo; or fall apart,,,,,,,,,,,,,,,,,0,Not started
+1148,115,GM33c-9,Withstand,resist; endure,,,,,,,,,,,,,,,,,0,Not started
+1149,115,GM34a-1,Abrasive,harsh and rude in manner,,,,,,,,,,,,,,,,,0,Not started
+1150,115,GM34a-2,Artful,"clever, often in a crafty way",,,,,,,,,,,,,,,,,0,Not started
+1151,116,GM34a-3,Avid,eager and enthusiastic,,,,,,,,,,,,,,,,,0,Not started
+1152,116,GM34a-4,Brevity,concise expression,,,,,,,,,,,,,,,,,0,Not started
+1153,116,GM34a-5,Bromide,"a trite, unoriginal saying",,,,,,,,,,,,,,,,,0,Not started
+1154,116,GM34a-6,Circumstantial,based on indirect evidence,,,,,,,,,,,,,,,,,0,Not started
+1155,116,GM34a-7,Cloying,sickeningly sweet,,,,,,,,,,,,,,,,,0,Not started
+1156,116,GM34a-8,Counterfeit,"fake, made to deceive",,,,,,,,,,,,,,,,,0,Not started
+1157,116,GM34a-9,Disciple,a follower of a teacher,,,,,,,,,,,,,,,,,0,Not started
+1158,116,GM34b-1,Ideologue,a rigid follower of an ideology,,,,,,,,,,,,,,,,,0,Not started
+1159,116,GM34b-2,Impediment,an obstacle,,,,,,,,,,,,,,,,,0,Not started
+1160,116,GM34b-3,Imperative,of vital importance,,,,,,,,,,,,,,,,,0,Not started
+1161,117,GM34b-4,Impulsive,acting without thinking,,,,,,,,,,,,,,,,,0,Not started
+1162,117,GM34b-5,Interminable,endless and tedious,,,,,,,,,,,,,,,,,0,Not started
+1163,117,GM34b-6,Intuitive,based on instinct; easy to use,,,,,,,,,,,,,,,,,0,Not started
+1164,117,GM34b-7,Lassitude,physical or mental weariness,,,,,,,,,,,,,,,,,0,Not started
+1165,117,GM34b-8,Omit,leave out,,,,,,,,,,,,,,,,,0,Not started
+1166,117,GM34b-9,Ornate,elaborately decorated,,,,,,,,,,,,,,,,,0,Not started
+1167,117,GM34c-1,Paltry,small and worthless,,,,,,,,,,,,,,,,,0,Not started
+1168,117,GM34c-2,Pejorative,expressing contempt,,,,,,,,,,,,,,,,,0,Not started
+1169,117,GM34c-3,Prefigure,foreshadow; hint at in advance,,,,,,,,,,,,,,,,,0,Not started
+1170,117,GM34c-4,Prescribe,recommend with authority,,,,,,,,,,,,,,,,,0,Not started
+1171,118,GM34c-5,Prevail,prove more powerful; win,,,,,,,,,,,,,,,,,0,Not started
+1172,118,GM34c-6,Propitiate,win favor by pleasing,,,,,,,,,,,,,,,,,0,Not started
+1173,118,GM34c-7,Recapitulate,summarize the main points,,,,,,,,,,,,,,,,,0,Not started
+1174,118,GM35a-1,Aplomb,self-confidence in a demanding situation,,,,,,,,,,,,,,,,,0,Not started
+1175,118,GM35a-2,Apposite,apt; appropriate,,,,,,,,,,,,,,,,,0,Not started
+1176,118,GM35a-3,Beholden,owing thanks; indebted,,,,,,,,,,,,,,,,,0,Not started
+1177,118,GM35a-4,Cluster,a group of similar things close together,,,,,,,,,,,,,,,,,0,Not started
+1178,118,GM35a-5,Coherent,logical and consistent,,,,,,,,,,,,,,,,,0,Not started
+1179,118,GM35a-6,Contemplate,think about carefully,,,,,,,,,,,,,,,,,0,Not started
+1180,118,GM35a-7,Crafty,cleverly deceitful,,,,,,,,,,,,,,,,,0,Not started
+1181,119,GM35b-1,Dismantle,take apart,,,,,,,,,,,,,,,,,0,Not started
+1182,119,GM35b-2,Elaborate,detailed and complicated,,,,,,,,,,,,,,,,,0,Not started
+1183,119,GM35b-3,Exegesis,critical explanation of a text,,,,,,,,,,,,,,,,,0,Not started
+1184,119,GM35b-4,Forgo,go without,,,,,,,,,,,,,,,,,0,Not started
+1185,119,GM35b-5,Impenetrable,impossible to pass or understand,,,,,,,,,,,,,,,,,0,Not started
+1186,119,GM35b-6,Impervious,unaffected by; not allowing entry,,,,,,,,,,,,,,,,,0,Not started
+1187,119,GM35b-7,Inalienable,unable to be taken away,,,,,,,,,,,,,,,,,0,Not started
+1188,119,GM35c-1,Martinet,a strict disciplinarian,,,,,,,,,,,,,,,,,0,Not started
+1189,119,GM35c-2,Narcissism,excessive self-admiration,,,,,,,,,,,,,,,,,0,Not started
+1190,119,GM35c-3,Objurgation,a harsh rebuke,,,,,,,,,,,,,,,,,0,Not started
+1191,120,GM35c-4,Passable,just good enough,,,,,,,,,,,,,,,,,0,Not started
+1192,120,GM35c-5,Penetrating,insightful; sharp,,,,,,,,,,,,,,,,,0,Not started
+1193,120,GM35c-6,Picturesque,visually charming,,,,,,,,,,,,,,,,,0,Not started
+1194,120,GM35c-7,Reflect,think deeply; or show,,,,,,,,,,,,,,,,,0,Not started
+1195,120,GM35d-1,Resourceful,good at finding solutions,,,,,,,,,,,,,,,,,0,Not started
+1196,120,GM35d-2,Retrench,cut costs,,,,,,,,,,,,,,,,,0,Not started
+1197,120,GM35d-3,Self-indulgent,excessively gratifying one's own desires,,,,,,,,,,,,,,,,,0,Not started
+1198,120,GM35d-4,Speculate,form theories without firm evidence,,,,,,,,,,,,,,,,,0,Not started
+1199,120,GM35d-5,Staid,sedate and unadventurous,,,,,,,,,,,,,,,,,0,Not started
+1200,120,GM35d-6,Suppress,forcibly put an end to; hold back,,,,,,,,,,,,,,,,,0,Not started
+1201,121,GM35d-7,Vestigial,remaining as a trace of something earlier,,,,,,,,,,,,,,,,,0,Not started
+1202,121,GM36a-1,Accord,agreement,,,,,,,,,,,,,,,,,0,Not started
+1203,121,GM36a-2,Ad hoc,made for a particular purpose only,,,,,,,,,,,,,,,,,0,Not started
+1204,121,GM36a-3,Adhere,stick to; follow,,,,,,,,,,,,,,,,,0,Not started
+1205,121,GM36a-4,All-encompassing,including everything,,,,,,,,,,,,,,,,,0,Not started
+1206,121,GM36a-5,Aphorism,a short wise saying,,,,,,,,,,,,,,,,,0,Not started
+1207,121,GM36a-6,Benchmark,a standard for comparison,,,,,,,,,,,,,,,,,0,Not started
+1208,121,GM36a-7,Blighted,ruined or damaged,,,,,,,,,,,,,,,,,0,Not started
+1209,121,GM36a-8,Content,satisfied,,,,,,,,,,,,,,,,,0,Not started
+1210,121,GM36b-1,Debase,lower in quality or value,,,,,,,,,,,,,,,,,0,Not started
+1211,122,GM36b-2,Disconcerting,unsettling,,,,,,,,,,,,,,,,,0,Not started
+1212,122,GM36b-3,Extant,still in existence,,,,,,,,,,,,,,,,,0,Not started
+1213,122,GM36b-4,Facility,natural ease in doing something,,,,,,,,,,,,,,,,,0,Not started
+1214,122,GM36b-5,Fitful,irregular; not steady,,,,,,,,,,,,,,,,,0,Not started
+1215,122,GM36b-6,Induce,bring about; persuade,,,,,,,,,,,,,,,,,0,Not started
+1216,122,GM36b-7,Infelicity,an inappropriate expression or act,,,,,,,,,,,,,,,,,0,Not started
+1217,122,GM36b-8,Intelligible,able to be understood,,,,,,,,,,,,,,,,,0,Not started
+1218,122,GM36c-1,Makeshift,temporary and improvised,,,,,,,,,,,,,,,,,0,Not started
+1219,122,GM36c-2,Onetime,former,,,,,,,,,,,,,,,,,0,Not started
+1220,122,GM36c-3,Opportunistic,exploiting chances selfishly,,,,,,,,,,,,,,,,,0,Not started
+1221,123,GM36c-4,Plausible,seemingly reasonable,,,,,,,,,,,,,,,,,0,Not started
+1222,123,GM36c-5,Posturing,behavior meant to impress or mislead,,,,,,,,,,,,,,,,,0,Not started
+1223,123,GM36c-6,Potent,powerful,,,,,,,,,,,,,,,,,0,Not started
+1224,123,GM36c-7,Redundant,unnecessary; repetitive,,,,,,,,,,,,,,,,,0,Not started
+1225,123,GM36c-8,Sacrosanct,too important to be interfered with,,,,,,,,,,,,,,,,,0,Not started
+1226,123,GM36d-1,Shrewd,clever and practical,,,,,,,,,,,,,,,,,0,Not started
+1227,123,GM36d-2,Unadorned,plain; undecorated,,,,,,,,,,,,,,,,,0,Not started
+1228,123,GM36d-3,Valedictory,serving as a farewell,,,,,,,,,,,,,,,,,0,Not started
+1229,123,GM36d-4,Warranted,justified,,,,,,,,,,,,,,,,,0,Not started
+1230,123,GM36d-5,Wistful,longing with sad nostalgia,,,,,,,,,,,,,,,,,0,Not started
+1231,124,GM37a-1,Attribute,regard as caused by,,,,,,,,,,,,,,,,,0,Not started
+1232,124,GM37a-2,Calamitous,disastrous,,,,,,,,,,,,,,,,,0,Not started
+1233,124,GM37a-3,Censor,suppress unacceptable parts,,,,,,,,,,,,,,,,,0,Not started
+1234,124,GM37a-4,Champion,support a cause,,,,,,,,,,,,,,,,,0,Not started
+1235,124,GM37a-5,Compound,make a problem worse,,,,,,,,,,,,,,,,,0,Not started
+1236,124,GM37a-6,Deter,discourage from acting,,,,,,,,,,,,,,,,,0,Not started
+1237,124,GM37a-7,Dictum,a formal saying or principle,,,,,,,,,,,,,,,,,0,Not started
+1238,124,GM37a-8,Dutiful,conscientiously fulfilling duties,,,,,,,,,,,,,,,,,0,Not started
+1239,124,GM37a-9,Empathetic,understanding others' feelings,,,,,,,,,,,,,,,,,0,Not started
+1240,124,GM37b-1,Ensue,happen as a result,,,,,,,,,,,,,,,,,0,Not started
+1241,125,GM37b-2,Fathom,understand after much thought,,,,,,,,,,,,,,,,,0,Not started
+1242,125,GM37b-3,Frank,honest and direct,,,,,,,,,,,,,,,,,0,Not started
+1243,125,GM37b-4,Germane,relevant,,,,,,,,,,,,,,,,,0,Not started
+1244,125,GM37b-5,Grumble,complain in a bad-tempered way,,,,,,,,,,,,,,,,,0,Not started
+1245,125,GM37b-6,Hypocrite,one who claims virtues they lack,,,,,,,,,,,,,,,,,0,Not started
+1246,125,GM37b-7,Impolitic,unwise; tactless,,,,,,,,,,,,,,,,,0,Not started
+1247,125,GM37b-8,Insidious,"harmful in a gradual, hidden way",,,,,,,,,,,,,,,,,0,Not started
+1248,125,GM37b-9,Intermediary,a go-between,,,,,,,,,,,,,,,,,0,Not started
+1249,125,GM37c-1,Passive,accepting without resistance,,,,,,,,,,,,,,,,,0,Not started
+1250,125,GM37c-2,Ramble,talk at length without focus,,,,,,,,,,,,,,,,,0,Not started
+1251,126,GM37c-3,Resent,feel bitter about,,,,,,,,,,,,,,,,,0,Not started
+1252,126,GM37c-4,Residual,remaining,,,,,,,,,,,,,,,,,0,Not started
+1253,126,GM37c-5,Resolve,firm determination,,,,,,,,,,,,,,,,,0,Not started
+1254,126,GM37c-6,Surrogate,a substitute,,,,,,,,,,,,,,,,,0,Not started
+1255,126,GM37c-7,Vilify,speak ill of; defame,,,,,,,,,,,,,,,,,0,Not started
+1256,126,GM37c-8,Wanting,lacking; deficient,,,,,,,,,,,,,,,,,0,Not started
+1257,126,GM37c-9,Willful,deliberate; stubborn,,,,,,,,,,,,,,,,,0,Not started
+1258,126,GM38a-1,Phony,fake; not genuine,,,,,,,,,,,,,,,,,0,Not started
+1259,126,GM38a-2,Check,stop or slow the progress of,,,,,,,,,,,,,,,,,0,Not started
