@@ -28,6 +28,8 @@ button{cursor:pointer}
 mark{background:var(--hi);color:var(--hiInk);padding:0 .15em;border-radius:3px}
 .wrap{max-width:760px;margin:0 auto;padding:0 max(4vw,16px)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.panel .bubble mark{background:none;color:#c8102e;text-transform:uppercase;padding:0;font-weight:700}
+.panel .bubble.cap{background:#ffe066;border-radius:4px}.panel .bubble.cap::after,.panel .bubble.cap::before{display:none}
 </style>
 </head>
 <body>
@@ -826,7 +828,7 @@ function voStop(){try{speechSynthesis.cancel()}catch(e){}VO.tok++;if(VO.au){try{
 async function voLoop(el){
   voStop();const tok=VO.tok,w=byId[el.dataset.w];VO.cur=el;
   const sc=el.dataset.k==='scene';
-  if(sc){const ci=+el.dataset.ci,b=el.querySelector('.rbig');
+  if(sc){const ci=+el.dataset.ci,b=el.querySelector('.panel .bubble,.rbig');
     if(VO.on&&!VO.paused&&w?.sa?.includes(ci)){const a=VO.au||(VO.au=new Audio());a.src=`audio/sc/${w.id}-${ci}.mp3`;
       while(tok===VO.tok&&el.classList.contains('on')){b?.classList.add('talking');try{a.currentTime=0;await a.play();await new Promise(r=>{a.onended=r;a.onpause=r})}catch(e){b?.classList.remove('talking');toast('Tap the screen to play the voice');VO.paused=true;return}b?.classList.remove('talking');if(tok!==VO.tok)return;await new Promise(r=>setTimeout(r,1400))}
       return}
@@ -972,8 +974,8 @@ function reelHTML(){
   const meter=rqMeter(e);
   if(kind==='word')return head.replace('class="reel"','class="reel has-panel"')+`<div class="rhead"><p class="rw">${esc(w.w)}</p><p class="rmn">${esc(w.m)}</p></div><div class="panel">${w.say?`<div class="bubble m-${w.mood||'calm'}">${sayHTML(w)}</div>`:''}<div class="pic${w.img?'':' noimg'}">${picHTML(w)}${w.img?'':'<span class="soon">Comic coming soon</span>'}</div></div>${rail}</section>`;
   const tag=`<span class="rtag">${esc(card.tag)}</span>`;
-  if(kind==='scene'){const pic=w.si?.includes(card.ci)?`<div class="rpic"><img alt="" src="img/sc/${w.id}-${card.ci}.webp" loading="lazy"></div>`:'';const bub=/overheard|said|dialogue/i.test(card.tag)||/^["“]/.test(card.s)?'cbub':'ccap';
-    return head.replace('data-k="scene"',`data-k="scene" data-say="${esc(card.s)}" data-ci="${card.ci}"`).replace('class="reel"','class="reel center"')+`<div class="rq"><p class="rw">${esc(w.w)}</p><p class="rmn">${esc(w.m)}</p><p class="rbig ${bub}">${hiIn(w,card.s)}</p>${pic}</div>${rail}</section>`}
+  if(kind==='scene'){const has=w.si?.includes(card.ci);const cap=!(/overheard|said|dialogue/i.test(card.tag)||/^["“]/.test(card.s));
+    return head.replace('data-k="scene"',`data-k="scene" data-say="${esc(card.s)}" data-ci="${card.ci}"`).replace('class="reel"','class="reel has-panel"')+`<div class="rhead"><p class="rw">${esc(w.w)}</p><p class="rmn">${esc(w.m)}</p></div><div class="panel"><div class="bubble${cap?' cap':''}">${hiIn(w,card.s)}</div><div class="pic${has?'':' noimg'}">${has?`<img alt="" src="img/sc/${w.id}-${card.ci}.webp" loading="lazy">`:art(w)+'<span class="soon">Comic coming soon</span>'}</div></div>${rail}</section>`}
   if(kind==='blank'){const o=shuffle([{t:w.w.split('/')[0].trim(),ok:1},...others(w,3,W,'w').map(x=>({t:x.w.split('/')[0].trim()}))]);
     return head+art(w,1)+`<div class="rq"><p class="rk">${tag} Which word fits?</p><p class="rbig">${blankIn(w,card.s)}</p>${o.map(x=>`<button class="ro" data-ok="${x.ok?1:0}">${esc(x.t)}</button>`).join('')}${meter}</div></section>`}
   const o=shuffle([{t:w.m,ok:1},...others(w,3,W,'m').map(x=>({t:x.m}))]);
