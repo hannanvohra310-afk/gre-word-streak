@@ -560,10 +560,10 @@
 559,56,GM12c-2,Magisterial,having or showing great authority,,,,✓,,,,,,,,,,,,,0,In progress
 560,56,GM12c-3,Onerous,burdensome; involving heavy effort,,,,✓,,,,,,,,,,,,,0,In progress
 561,57,GM12c-4,Opprobrium,harsh public criticism or disgrace,,,,✓,,,,,,,,,,,,,0,In progress
-562,57,GM12c-5,Parsimonious,extremely unwilling to spend,,,,,,,,,,,,,,,,,0,Not started
-563,57,GM12c-6,Peripheral,on the edge; of minor importance,,,,,,,,,,,,,,,,,0,Not started
-564,57,GM12c-7,Provocative,"causing strong reaction, often deliberately",,,,,,,,,,,,,,,,,0,Not started
-565,57,GM12c-8,Renounce,formally give up,,,,,,,,,,,,,,,,,0,Not started
+562,57,GM12c-5,Parsimonious,extremely unwilling to spend,,,,✓,,,,,,,,,,,,,0,In progress
+563,57,GM12c-6,Peripheral,on the edge; of minor importance,,,,✓,,,,,,,,,,,,,0,In progress
+564,57,GM12c-7,Provocative,"causing strong reaction, often deliberately",,,,✓,,,,,,,,,,,,,0,In progress
+565,57,GM12c-8,Renounce,formally give up,,,,✓,,,,,,,,,,,,,0,In progress
 566,57,GM12d-1,Tempestuous,stormy; full of strong emotion,,,,✓,,,,,,,,,,,,,0,In progress
 567,57,GM12d-2,Tenable,able to be defended or maintained,,,,✓,,,,,,,,,,,,,0,In progress
 568,57,GM12d-3,Transgression,an act that breaks a rule or law,,,,✓,,,,,,,,,,,,,0,In progress
@@ -572,18 +572,18 @@
 571,58,GM12d-6,Vitiate,spoil or impair the quality of,,,,✓,,,,,,,,,,,,,0,In progress
 572,58,GM13a-1,Altruistic,selflessly concerned for others,,,,✓,,,,,,,,,,,,,0,In progress
 573,58,GM13a-2,Baroque,highly ornate and elaborate,,,,✓,,,,,,,,,,,,,0,In progress
-574,58,GM13a-3,Byzantine,excessively complicated,,,,,,,,,,,,,,,,,0,Not started
-575,58,GM13a-4,Compromise,weaken or endanger; or settle by concession,,,,,,,,,,,,,,,,,0,Not started
-576,58,GM13a-5,Conciliatory,intended to make peace,,,,,,,,,,,,,,,,,0,Not started
-577,58,GM13a-6,Countenance,tolerate or approve,,,,,,,,,,,,,,,,,0,Not started
-578,58,GM13a-7,Covert,secret; hidden,,,,,,,,,,,,,,,,,0,Not started
-579,58,GM13a-8,Credible,believable; convincing,,,,,,,,,,,,,,,,,0,Not started
-580,58,GM13a-9,Documentary,consisting of documents or records,,,,,,,,,,,,,,,,,0,Not started
-581,59,GM13b-1,Exhaustive,thorough and complete,,,,,,,,,,,,,,,,,0,Not started
-582,59,GM13b-2,Exhilarating,making one very happy and excited,,,,,,,,,,,,,,,,,0,Not started
-583,59,GM13b-3,Extraneous,irrelevant or unrelated,,,,,,,,,,,,,,,,,0,Not started
-584,59,GM13b-4,Fervor,intense passion,,,,,,,,,,,,,,,,,0,Not started
-585,59,GM13b-5,Illusory,based on illusion; not real,,,,,,,,,,,,,,,,,0,Not started
+574,58,GM13a-3,Byzantine,excessively complicated,,,,✓,,,,,,,,,,,,,0,In progress
+575,58,GM13a-4,Compromise,weaken or endanger; or settle by concession,,,,✓,,,,,,,,,,,,,0,In progress
+576,58,GM13a-5,Conciliatory,intended to make peace,,,,✓,,,,,,,,,,,,,0,In progress
+577,58,GM13a-6,Countenance,tolerate or approve,,,,✓,,,,,,,,,,,,,0,In progress
+578,58,GM13a-7,Covert,secret; hidden,,,,✓,,,,,,,,,,,,,0,In progress
+579,58,GM13a-8,Credible,believable; convincing,,,,✓,,,,,,,,,,,,,0,In progress
+580,58,GM13a-9,Documentary,consisting of documents or records,,,,✓,,,,,,,,,,,,,0,In progress
+581,59,GM13b-1,Exhaustive,thorough and complete,,,,✓,,,,,,,,,,,,,0,In progress
+582,59,GM13b-2,Exhilarating,making one very happy and excited,,,,✓,,,,,,,,,,,,,0,In progress
+583,59,GM13b-3,Extraneous,irrelevant or unrelated,,,,✓,,,,,,,,,,,,,0,In progress
+584,59,GM13b-4,Fervor,intense passion,,,,✓,,,,,,,,,,,,,0,In progress
+585,59,GM13b-5,Illusory,based on illusion; not real,,,,✓,,,,,,,,,,,,,0,In progress
 586,59,GM13b-6,Invidious,likely to cause resentment; unfair,,,,,,,,,,,,,,,,,0,Not started
 587,59,GM13b-7,Lethargic,sluggish and lacking energy,,,,,,,,,,,,,,,,,0,Not started
 588,59,GM13b-8,Metaphorical,symbolic rather than literal,,,,,,,,,,,,,,,,,0,Not started
