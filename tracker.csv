@@ -488,59 +488,59 @@
 487,49,GM10a-1,Acumen,sharp insight and good judgment,,,,✓,,,,,,,,,,,,,0,In progress
 488,49,GM10a-2,Antithesis,the direct opposite,,,,✓,,,,,,,,,,,,,0,In progress
 489,49,GM10a-3,Ascribe,attribute something to a cause,,,,✓,,,,,,,,,,,,,0,In progress
-490,49,GM10a-4,Befuddled,confused; bewildered,,,,,,,,,,,,,,,,,0,Not started
-491,50,GM10a-5,Eschew,deliberately avoid,,,,,,,,,,,,,,,,,0,Not started
-492,50,GM10a-6,Esoteric,understood by only a small group,,,,,,,,,,,,,,,,,0,Not started
-493,50,GM10a-7,Exculpate,clear from blame,,,,,,,,,,,,,,,,,0,Not started
-494,50,GM10b-1,Expedite,speed up a process,,,,,,,,,,,,,,,,,0,Not started
-495,50,GM10b-2,Fastidious,very attentive to detail and cleanliness,,,,,,,,,,,,,,,,,0,Not started
-496,50,GM10b-3,Feign,pretend to feel or be,,,,,,,,,,,,,,,,,0,Not started
-497,50,GM10b-4,Furtive,secretive and sly,,,,,,,,,,,,,,,,,0,Not started
-498,50,GM10b-5,Hamper,hinder or obstruct,,,,,,,,,,,,,,,,,0,Not started
-499,50,GM10b-6,Indispensable,absolutely necessary,,,,,,,,,,,,,,,,,0,Not started
-500,50,GM10b-7,Lament,express grief or regret,,,,,,,,,,,,,,,,,0,Not started
-501,51,GM10c-1,Myopic,lacking foresight; short-sighted,,,,,,,,,,,,,,,,,0,Not started
-502,51,GM10c-2,Nonchalant,calm and casual; unconcerned,,,,,,,,,,,,,,,,,0,Not started
-503,51,GM10c-3,Partial,biased; favoring one side,,,,,,,,,,,,,,,,,0,Not started
-504,51,GM10c-4,Pensive,deeply thoughtful,,,,,,,,,,,,,,,,,0,Not started
-505,51,GM10c-5,Provincial,narrow-minded and unsophisticated,,,,,,,,,,,,,,,,,0,Not started
-506,51,GM10c-6,Rudimentary,basic; elementary,,,,,,,,,,,,,,,,,0,Not started
-507,51,GM10c-7,Salutary,"beneficial, often in an unpleasant way",,,,,,,,,,,,,,,,,0,Not started
-508,51,GM10d-1,Sever,cut off; end a relationship,,,,,,,,,,,,,,,,,0,Not started
-509,51,GM10d-2,Slight,insult by ignoring or treating as unimportant,,,,,,,,,,,,,,,,,0,Not started
-510,51,GM10d-3,Somnolent,sleepy; drowsy,,,,,,,,,,,,,,,,,0,Not started
-511,52,GM10d-4,Stoic,enduring hardship without complaint,,,,,,,,,,,,,,,,,0,Not started
-512,52,GM10d-5,Supersede,replace something older,,,,,,,,,,,,,,,,,0,Not started
-513,52,GM10d-6,Tout,promote or praise loudly,,,,,,,,,,,,,,,,,0,Not started
-514,52,GM10d-7,Wane,decrease gradually,,,,,,,,,,,,,,,,,0,Not started
-515,52,GM11a-1,Abhor,hate intensely,,,,,,,,,,,,,,,,,0,Not started
-516,52,GM11a-2,Boisterous,noisy and energetic,,,,,,,,,,,,,,,,,0,Not started
-517,52,GM11a-3,Chivalrous,courteous and gallant,,,,,,,,,,,,,,,,,0,Not started
-518,52,GM11a-4,Churlish,rude and mean-spirited,,,,,,,,,,,,,,,,,0,Not started
-519,52,GM11a-5,Clandestine,"kept secret, often illicitly",,,,,,,,,,,,,,,,,0,Not started
-520,52,GM11a-6,Cumbersome,large or heavy and hard to handle,,,,,,,,,,,,,,,,,0,Not started
-521,53,GM11a-7,Debilitating,severely weakening,,,,,,,,,,,,,,,,,0,Not started
-522,53,GM11a-8,Deliberate,intentional; done with careful thought,,,,,,,,,,,,,,,,,0,Not started
-523,53,GM11a-9,Droll,dryly amusing,,,,,,,,,,,,,,,,,0,Not started
+490,49,GM10a-4,Befuddled,confused; bewildered,,,,✓,,,,,,,,,,,,,0,In progress
+491,50,GM10a-5,Eschew,deliberately avoid,,,,✓,,,,,,,,,,,,,0,In progress
+492,50,GM10a-6,Esoteric,understood by only a small group,,,,✓,,,,,,,,,,,,,0,In progress
+493,50,GM10a-7,Exculpate,clear from blame,,,,✓,,,,,,,,,,,,,0,In progress
+494,50,GM10b-1,Expedite,speed up a process,,,,✓,,,,,,,,,,,,,0,In progress
+495,50,GM10b-2,Fastidious,very attentive to detail and cleanliness,,,,✓,,,,,,,,,,,,,0,In progress
+496,50,GM10b-3,Feign,pretend to feel or be,,,,✓,,,,,,,,,,,,,0,In progress
+497,50,GM10b-4,Furtive,secretive and sly,,,,✓,,,,,,,,,,,,,0,In progress
+498,50,GM10b-5,Hamper,hinder or obstruct,,,,✓,,,,,,,,,,,,,0,In progress
+499,50,GM10b-6,Indispensable,absolutely necessary,,,,✓,,,,,,,,,,,,,0,In progress
+500,50,GM10b-7,Lament,express grief or regret,,,,✓,,,,,,,,,,,,,0,In progress
+501,51,GM10c-1,Myopic,lacking foresight; short-sighted,,,,✓,,,,,,,,,,,,,0,In progress
+502,51,GM10c-2,Nonchalant,calm and casual; unconcerned,,,,✓,,,,,,,,,,,,,0,In progress
+503,51,GM10c-3,Partial,biased; favoring one side,,,,✓,,,,,,,,,,,,,0,In progress
+504,51,GM10c-4,Pensive,deeply thoughtful,,,,✓,,,,,,,,,,,,,0,In progress
+505,51,GM10c-5,Provincial,narrow-minded and unsophisticated,,,,✓,,,,,,,,,,,,,0,In progress
+506,51,GM10c-6,Rudimentary,basic; elementary,,,,✓,,,,,,,,,,,,,0,In progress
+507,51,GM10c-7,Salutary,"beneficial, often in an unpleasant way",,,,✓,,,,,,,,,,,,,0,In progress
+508,51,GM10d-1,Sever,cut off; end a relationship,,,,✓,,,,,,,,,,,,,0,In progress
+509,51,GM10d-2,Slight,insult by ignoring or treating as unimportant,,,,✓,,,,,,,,,,,,,0,In progress
+510,51,GM10d-3,Somnolent,sleepy; drowsy,,,,✓,,,,,,,,,,,,,0,In progress
+511,52,GM10d-4,Stoic,enduring hardship without complaint,,,,✓,,,,,,,,,,,,,0,In progress
+512,52,GM10d-5,Supersede,replace something older,,,,✓,,,,,,,,,,,,,0,In progress
+513,52,GM10d-6,Tout,promote or praise loudly,,,,✓,,,,,,,,,,,,,0,In progress
+514,52,GM10d-7,Wane,decrease gradually,,,,✓,,,,,,,,,,,,,0,In progress
+515,52,GM11a-1,Abhor,hate intensely,,,,✓,,,,,,,,,,,,,0,In progress
+516,52,GM11a-2,Boisterous,noisy and energetic,,,,✓,,,,,,,,,,,,,0,In progress
+517,52,GM11a-3,Chivalrous,courteous and gallant,,,,✓,,,,,,,,,,,,,0,In progress
+518,52,GM11a-4,Churlish,rude and mean-spirited,,,,✓,,,,,,,,,,,,,0,In progress
+519,52,GM11a-5,Clandestine,"kept secret, often illicitly",,,,✓,,,,,,,,,,,,,0,In progress
+520,52,GM11a-6,Cumbersome,large or heavy and hard to handle,,,,✓,,,,,,,,,,,,,0,In progress
+521,53,GM11a-7,Debilitating,severely weakening,,,,✓,,,,,,,,,,,,,0,In progress
+522,53,GM11a-8,Deliberate,intentional; done with careful thought,,,,✓,,,,,,,,,,,,,0,In progress
+523,53,GM11a-9,Droll,dryly amusing,,,,✓,,,,,,,,,,,,,0,In progress
 524,53,GM11b-1,Eccentric,unconventional and slightly strange,,,,,,,,,,,,,,,,,0,Not started
-525,53,GM11b-2,Fractious,irritable and quarrelsome,,,,,,,,,,,,,,,,,0,Not started
-526,53,GM11b-3,Limpid,clear and transparent,,,,,,,,,,,,,,,,,0,Not started
-527,53,GM11b-4,Mawkish,excessively sentimental,,,,,,,,,,,,,,,,,0,Not started
-528,53,GM11b-5,Obeisance,deep respect; a gesture of submission,,,,,,,,,,,,,,,,,0,Not started
-529,53,GM11b-6,Ostentatious,showy to impress others,,,,,,,,,,,,,,,,,0,Not started
-530,53,GM11b-7,Panacea,a cure-all solution,,,,,,,,,,,,,,,,,0,Not started
-531,54,GM11b-8,Perfunctory,done with minimal effort,,,,,,,,,,,,,,,,,0,Not started
-532,54,GM11b-9,Perilous,full of danger,,,,,,,,,,,,,,,,,0,Not started
-533,54,GM11c-1,Pervasive,spreading widely throughout,,,,,,,,,,,,,,,,,0,Not started
-534,54,GM11c-2,Preclude,prevent from happening,,,,,,,,,,,,,,,,,0,Not started
-535,54,GM11c-3,Rapacious,aggressively greedy,,,,,,,,,,,,,,,,,0,Not started
-536,54,GM11c-4,Relish,enjoy greatly,,,,,,,,,,,,,,,,,0,Not started
-537,54,GM11c-5,Satirical,using humor to mock or criticize,,,,,,,,,,,,,,,,,0,Not started
-538,54,GM11c-6,Sham,a fake; something false,,,,,,,,,,,,,,,,,0,Not started
-539,54,GM11c-7,Sluggish,slow-moving; lacking energy,,,,,,,,,,,,,,,,,0,Not started
-540,54,GM11c-8,Spartan,plain and without comfort,,,,,,,,,,,,,,,,,0,Not started
-541,55,GM11c-9,Truculent,eager to fight; aggressive,,,,,,,,,,,,,,,,,0,Not started
-542,55,GM12a-1,Acrimonious,angry and bitter,,,,,,,,,,,,,,,,,0,Not started
+525,53,GM11b-2,Fractious,irritable and quarrelsome,,,,✓,,,,,,,,,,,,,0,In progress
+526,53,GM11b-3,Limpid,clear and transparent,,,,✓,,,,,,,,,,,,,0,In progress
+527,53,GM11b-4,Mawkish,excessively sentimental,,,,✓,,,,,,,,,,,,,0,In progress
+528,53,GM11b-5,Obeisance,deep respect; a gesture of submission,,,,✓,,,,,,,,,,,,,0,In progress
+529,53,GM11b-6,Ostentatious,showy to impress others,,,,✓,,,,,,,,,,,,,0,In progress
+530,53,GM11b-7,Panacea,a cure-all solution,,,,✓,,,,,,,,,,,,,0,In progress
+531,54,GM11b-8,Perfunctory,done with minimal effort,,,,✓,,,,,,,,,,,,,0,In progress
+532,54,GM11b-9,Perilous,full of danger,,,,✓,,,,,,,,,,,,,0,In progress
+533,54,GM11c-1,Pervasive,spreading widely throughout,,,,✓,,,,,,,,,,,,,0,In progress
+534,54,GM11c-2,Preclude,prevent from happening,,,,✓,,,,,,,,,,,,,0,In progress
+535,54,GM11c-3,Rapacious,aggressively greedy,,,,✓,,,,,,,,,,,,,0,In progress
+536,54,GM11c-4,Relish,enjoy greatly,,,,✓,,,,,,,,,,,,,0,In progress
+537,54,GM11c-5,Satirical,using humor to mock or criticize,,,,✓,,,,,,,,,,,,,0,In progress
+538,54,GM11c-6,Sham,a fake; something false,,,,✓,,,,,,,,,,,,,0,In progress
+539,54,GM11c-7,Sluggish,slow-moving; lacking energy,,,,✓,,,,,,,,,,,,,0,In progress
+540,54,GM11c-8,Spartan,plain and without comfort,,,,✓,,,,,,,,,,,,,0,In progress
+541,55,GM11c-9,Truculent,eager to fight; aggressive,,,,✓,,,,,,,,,,,,,0,In progress
+542,55,GM12a-1,Acrimonious,angry and bitter,,,,✓,,,,,,,,,,,,,0,In progress
 543,55,GM12a-2,Belligerent,hostile and aggressive,,,,,,,,,,,,,,,,,0,Not started
 544,55,GM12a-3,Beneficent,doing good; generous,,,,,,,,,,,,,,,,,0,Not started
 545,55,GM12a-4,Canny,shrewd and careful,,,,,,,,,,,,,,,,,0,Not started
