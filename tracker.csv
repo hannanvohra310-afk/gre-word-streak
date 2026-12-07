@@ -522,7 +522,7 @@
 521,53,GM11a-7,Debilitating,severely weakening,,,,✓,,,,,,,,,,,,,0,In progress
 522,53,GM11a-8,Deliberate,intentional; done with careful thought,,,,✓,,,,,,,,,,,,,0,In progress
 523,53,GM11a-9,Droll,dryly amusing,,,,✓,,,,,,,,,,,,,0,In progress
-524,53,GM11b-1,Eccentric,unconventional and slightly strange,,,,,,,,,,,,,,,,,0,Not started
+524,53,GM11b-1,Eccentric,unconventional and slightly strange,,,,✓,,,,,,,,,,,,,0,In progress
 525,53,GM11b-2,Fractious,irritable and quarrelsome,,,,✓,,,,,,,,,,,,,0,In progress
 526,53,GM11b-3,Limpid,clear and transparent,,,,✓,,,,,,,,,,,,,0,In progress
 527,53,GM11b-4,Mawkish,excessively sentimental,,,,✓,,,,,,,,,,,,,0,In progress
@@ -541,21 +541,21 @@
 540,54,GM11c-8,Spartan,plain and without comfort,,,,✓,,,,,,,,,,,,,0,In progress
 541,55,GM11c-9,Truculent,eager to fight; aggressive,,,,✓,,,,,,,,,,,,,0,In progress
 542,55,GM12a-1,Acrimonious,angry and bitter,,,,✓,,,,,,,,,,,,,0,In progress
-543,55,GM12a-2,Belligerent,hostile and aggressive,,,,,,,,,,,,,,,,,0,Not started
-544,55,GM12a-3,Beneficent,doing good; generous,,,,,,,,,,,,,,,,,0,Not started
-545,55,GM12a-4,Canny,shrewd and careful,,,,,,,,,,,,,,,,,0,Not started
-546,55,GM12a-5,Cavalier,showing arrogant disregard,,,,,,,,,,,,,,,,,0,Not started
-547,55,GM12a-6,Distressed,suffering anxiety or hardship,,,,,,,,,,,,,,,,,0,Not started
-548,55,GM12a-7,Dwindling,gradually shrinking,,,,,,,,,,,,,,,,,0,Not started
-549,55,GM12a-8,Eclipse,overshadow; surpass,,,,,,,,,,,,,,,,,0,Not started
-550,55,GM12b-1,Encyclopedic,comprehensive; covering many subjects,,,,,,,,,,,,,,,,,0,Not started
-551,56,GM12b-2,Exacerbate,make a problem worse,,,,,,,,,,,,,,,,,0,Not started
-552,56,GM12b-3,Exasperated,intensely irritated,,,,,,,,,,,,,,,,,0,Not started
-553,56,GM12b-4,Fungible,interchangeable with something identical,,,,,,,,,,,,,,,,,0,Not started
-554,56,GM12b-5,Hackneyed,overused and unoriginal,,,,,,,,,,,,,,,,,0,Not started
-555,56,GM12b-6,Incongruous,out of place; not fitting,,,,,,,,,,,,,,,,,0,Not started
-556,56,GM12b-7,Interchangeable,able to be swapped,,,,,,,,,,,,,,,,,0,Not started
-557,56,GM12b-8,Laconic,using very few words,,,,,,,,,,,,,,,,,0,Not started
+543,55,GM12a-2,Belligerent,hostile and aggressive,,,,✓,,,,,,,,,,,,,0,In progress
+544,55,GM12a-3,Beneficent,doing good; generous,,,,✓,,,,,,,,,,,,,0,In progress
+545,55,GM12a-4,Canny,shrewd and careful,,,,✓,,,,,,,,,,,,,0,In progress
+546,55,GM12a-5,Cavalier,showing arrogant disregard,,,,✓,,,,,,,,,,,,,0,In progress
+547,55,GM12a-6,Distressed,suffering anxiety or hardship,,,,✓,,,,,,,,,,,,,0,In progress
+548,55,GM12a-7,Dwindling,gradually shrinking,,,,✓,,,,,,,,,,,,,0,In progress
+549,55,GM12a-8,Eclipse,overshadow; surpass,,,,✓,,,,,,,,,,,,,0,In progress
+550,55,GM12b-1,Encyclopedic,comprehensive; covering many subjects,,,,✓,,,,,,,,,,,,,0,In progress
+551,56,GM12b-2,Exacerbate,make a problem worse,,,,✓,,,,,,,,,,,,,0,In progress
+552,56,GM12b-3,Exasperated,intensely irritated,,,,✓,,,,,,,,,,,,,0,In progress
+553,56,GM12b-4,Fungible,interchangeable with something identical,,,,✓,,,,,,,,,,,,,0,In progress
+554,56,GM12b-5,Hackneyed,overused and unoriginal,,,,✓,,,,,,,,,,,,,0,In progress
+555,56,GM12b-6,Incongruous,out of place; not fitting,,,,✓,,,,,,,,,,,,,0,In progress
+556,56,GM12b-7,Interchangeable,able to be swapped,,,,✓,,,,,,,,,,,,,0,In progress
+557,56,GM12b-8,Laconic,using very few words,,,,✓,,,,,,,,,,,,,0,In progress
 558,56,GM12c-1,Lucrative,producing much profit,,,,,,,,,,,,,,,,,0,Not started
 559,56,GM12c-2,Magisterial,having or showing great authority,,,,,,,,,,,,,,,,,0,Not started
 560,56,GM12c-3,Onerous,burdensome; involving heavy effort,,,,,,,,,,,,,,,,,0,Not started
