@@ -390,104 +390,104 @@
 389,39,GM6a-9,Dupe,deceive or trick,,,,✓,,,,,,,,,,,,,0,In progress
 390,39,GM6b-1,Empirical,based on observation or experiment,,,,✓,,,,,,,,,,,,,0,In progress
 391,40,GM6b-2,Entitled,believing one deserves special treatment,,,,✓,,,,,,,,,,,,,0,In progress
-392,40,GM6b-3,Pertinacious,holding firmly to a purpose; persistent,,,,,,,,,,,,,,,,,0,Not started
+392,40,GM6b-3,Pertinacious,holding firmly to a purpose; persistent,,,,✓,,,,,,,,,,,,,0,In progress
 393,40,GM6b-4,Presumptuous,overstepping proper limits; too bold,,,,✓,,,,,,,,,,,,,0,In progress
 394,40,GM6b-5,Probity,strong moral honesty,,,,✓,,,,,,,,,,,,,0,In progress
 395,40,GM6b-6,Proliferate,increase rapidly in number,,,,✓,,,,,,,,,,,,,0,In progress
-396,40,GM6b-7,Specious,seemingly true but actually false,,,,,,,,,,,,,,,,,0,Not started
-397,40,GM6b-8,Spurious,false or fake; not genuine,,,,,,,,,,,,,,,,,0,Not started
-398,40,GM6b-9,Subjective,"based on personal feelings, not facts",,,,,,,,,,,,,,,,,0,Not started
-399,40,GM6c-1,Subvert,undermine the power of a system,,,,,,,,,,,,,,,,,0,Not started
-400,40,GM6c-2,Timorous,showing nervousness or fear,,,,,,,,,,,,,,,,,0,Not started
-401,41,GM6c-3,Tractable,easily managed or controlled,,,,,,,,,,,,,,,,,0,Not started
-402,41,GM6c-4,Transient,lasting only a short time,,,,,,,,,,,,,,,,,0,Not started
-403,41,GM6c-5,Ubiquitous,found everywhere,,,,,,,,,,,,,,,,,0,Not started
-404,41,GM6c-6,Venal,open to bribery; corrupt,,,,,,,,,,,,,,,,,0,Not started
-405,41,GM6c-7,Venerate,regard with great respect,,,,,,,,,,,,,,,,,0,Not started
-406,41,GM7a-1,Appease,calm someone by giving in to demands,,,,,,,,,,,,,,,,,0,Not started
-407,41,GM7a-2,Arbitrary,"based on random choice, not reason",,,,,,,,,,,,,,,,,0,Not started
-408,41,GM7a-3,Clamorous,loud and insistent; noisy,,,,,,,,,,,,,,,,,0,Not started
-409,41,GM7a-4,Dearth,a scarcity or lack,,,,,,,,,,,,,,,,,0,Not started
-410,41,GM7a-5,Explicable,able to be explained,,,,,,,,,,,,,,,,,0,Not started
-411,42,GM7a-6,Hyperbole,deliberate exaggeration,,,,,,,,,,,,,,,,,0,Not started
-412,42,GM7a-7,Immutable,unchanging over time,,,,,,,,,,,,,,,,,0,Not started
-413,42,GM7a-8,Indefatigable,tireless; never giving up,,,,,,,,,,,,,,,,,0,Not started
-414,42,GM7a-9,Indolent,lazy; avoiding effort,,,,,,,,,,,,,,,,,0,Not started
-415,42,GM7b-1,Insular,narrow-minded; isolated from outside ideas,,,,,,,,,,,,,,,,,0,Not started
-416,42,GM7b-2,Intransigent,refusing to change one's views,,,,,,,,,,,,,,,,,0,Not started
-417,42,GM7b-3,Intrepid,fearless; adventurous,,,,,,,,,,,,,,,,,0,Not started
-418,42,GM7b-4,Irreverent,showing a lack of respect for serious things,,,,,,,,,,,,,,,,,0,Not started
-419,42,GM7b-5,Malign,speak harmful untruths about,,,,,,,,,,,,,,,,,0,Not started
-420,42,GM7b-6,Malleable,easily shaped or influenced,,,,,,,,,,,,,,,,,0,Not started
-421,43,GM7b-7,Neophyte,a beginner or novice,,,,,,,,,,,,,,,,,0,Not started
-422,43,GM7b-8,Plastic,easily shaped or molded; adaptable,,,,,,,,,,,,,,,,,0,Not started
-423,43,GM7b-9,Platitude,"a dull, overused remark",,,,,,,,,,,,,,,,,0,Not started
-424,43,GM7c-1,Prescient,having knowledge of events before they happen,,,,,,,,,,,,,,,,,0,Not started
-425,43,GM7c-2,Pristine,"in original, unspoiled condition",,,,,,,,,,,,,,,,,0,Not started
-426,43,GM7c-3,Robust,strong and healthy; sturdy,,,,,,,,,,,,,,,,,0,Not started
-427,43,GM7c-4,Salubrious,good for health,,,,,,,,,,,,,,,,,0,Not started
-428,43,GM7c-5,Sanction,officially approve; or penalize,,,,,,,,,,,,,,,,,0,Not started
-429,43,GM7c-6,Sedulous,showing dedication and diligence,,,,,,,,,,,,,,,,,0,Not started
-430,43,GM7c-7,Soporific,causing sleep,,,,,,,,,,,,,,,,,0,Not started
-431,44,GM7c-8,Stern,serious and strict,,,,,,,,,,,,,,,,,0,Not started
-432,44,GM7c-9,Tendentious,promoting a particular biased cause,,,,,,,,,,,,,,,,,0,Not started
-433,44,GM8a-1,Conjectural,"based on guesswork, not proof",,,,,,,,,,,,,,,,,0,Not started
-434,44,GM8a-2,Convivial,friendly and lively; festive,,,,,,,,,,,,,,,,,0,Not started
-435,44,GM8a-3,Decadent,morally declining through self-indulgence,,,,,,,,,,,,,,,,,0,Not started
-436,44,GM8a-4,Evanescent,quickly fading from sight or memory,,,,,,,,,,,,,,,,,0,Not started
-437,44,GM8a-5,Flamboyant,showy and attention-seeking,,,,,,,,,,,,,,,,,0,Not started
-438,44,GM8a-6,Forestall,prevent by acting in advance,,,,,,,,,,,,,,,,,0,Not started
-439,44,GM8a-7,Gainsay,deny or contradict,,,,,,,,,,,,,,,,,0,Not started
-440,44,GM8a-8,Galvanize,shock or excite into action,,,,,,,,,,,,,,,,,0,Not started
-441,45,GM8a-9,Indiscriminate,done without careful choice,,,,,,,,,,,,,,,,,0,Not started
-442,45,GM8b-1,Innocuous,harmless; inoffensive,,,,,,,,,,,,,,,,,0,Not started
-443,45,GM8b-2,Momentary,lasting a very short time,,,,,,,,,,,,,,,,,0,Not started
-444,45,GM8b-3,Mundane,ordinary and dull,,,,,,,,,,,,,,,,,0,Not started
-445,45,GM8b-4,Nettlesome,causing annoyance; irritating,,,,,,,,,,,,,,,,,0,Not started
-446,45,GM8b-5,Nullify,make legally void; cancel out,,,,,,,,,,,,,,,,,0,Not started
-447,45,GM8b-6,Obviate,remove a need or difficulty,,,,,,,,,,,,,,,,,0,Not started
-448,45,GM8b-7,Omnipresent,present everywhere,,,,,,,,,,,,,,,,,0,Not started
-449,45,GM8b-8,Oust,force out of a position,,,,,,,,,,,,,,,,,0,Not started
-450,45,GM8b-9,Palpable,so intense it can almost be touched,,,,,,,,,,,,,,,,,0,Not started
-451,46,GM8c-1,Perfidy,deliberate betrayal; treachery,,,,,,,,,,,,,,,,,0,Not started
-452,46,GM8c-2,Profuse,abundant; given freely,,,,,,,,,,,,,,,,,0,Not started
-453,46,GM8c-3,Pugnacious,eager to argue or fight,,,,,,,,,,,,,,,,,0,Not started
-454,46,GM8c-4,Sagacious,wise and showing good judgment,,,,,,,,,,,,,,,,,0,Not started
-455,46,GM8c-5,Scant,barely enough; insufficient,,,,,,,,,,,,,,,,,0,Not started
-456,46,GM8c-6,Skullduggery,underhanded trickery,,,,,,,,,,,,,,,,,0,Not started
-457,46,GM8c-7,Trivial,of little importance,,,,,,,,,,,,,,,,,0,Not started
-458,46,GM8c-8,Utilitarian,designed to be useful rather than attractive,,,,,,,,,,,,,,,,,0,Not started
-459,46,GM8c-9,Vapid,lacking liveliness or substance,,,,,,,,,,,,,,,,,0,Not started
-460,46,GM9a-1,Boorish,rough and bad-mannered,,,,,,,,,,,,,,,,,0,Not started
-461,47,GM9a-2,Brook,tolerate (usually in negatives),,,,,,,,,,,,,,,,,0,Not started
-462,47,GM9a-3,Comity,courteous and friendly relations,,,,,,,,,,,,,,,,,0,Not started
-463,47,GM9a-4,Commensurate,in proportion; corresponding in size,,,,,,,,,,,,,,,,,0,Not started
-464,47,GM9a-5,Cordial,warm and friendly,,,,,,,,,,,,,,,,,0,Not started
-465,47,GM9a-6,Deleterious,causing harm,,,,,,,,,,,,,,,,,0,Not started
-466,47,GM9a-7,Dichotomy,a sharp division into two contrasting parts,,,,,,,,,,,,,,,,,0,Not started
-467,47,GM9a-8,Edify,instruct and improve morally or intellectually,,,,,,,,,,,,,,,,,0,Not started
-468,47,GM9a-9,Elicit,draw out a response or reaction,,,,,,,,,,,,,,,,,0,Not started
-469,47,GM9b-1,Fecund,highly fertile; productive,,,,,,,,,,,,,,,,,0,Not started
-470,47,GM9b-2,Feeble,weak; lacking strength,,,,,,,,,,,,,,,,,0,Not started
-471,48,GM9b-3,Felicitous,well chosen; apt; pleasing,,,,,,,,,,,,,,,,,0,Not started
-472,48,GM9b-4,Forbear,politely hold back from doing,,,,,,,,,,,,,,,,,0,Not started
-473,48,GM9b-5,Haphazard,lacking order or planning,,,,,,,,,,,,,,,,,0,Not started
-474,48,GM9b-6,Hodgepodge,a confused mixture,,,,,,,,,,,,,,,,,0,Not started
-475,48,GM9b-7,Impede,delay or block progress,,,,,,,,,,,,,,,,,0,Not started
-476,48,GM9b-8,Impetuous,acting quickly without thought,,,,,,,,,,,,,,,,,0,Not started
-477,48,GM9b-9,Irascible,easily angered,,,,,,,,,,,,,,,,,0,Not started
-478,48,GM9c-1,Mercenary,motivated only by money,,,,,,,,,,,,,,,,,0,Not started
-479,48,GM9c-2,Meticulous,very careful and precise,,,,,,,,,,,,,,,,,0,Not started
-480,48,GM9c-3,Mordant,sharply sarcastic; biting,,,,,,,,,,,,,,,,,0,Not started
-481,49,GM9c-4,Outstrip,exceed or move faster than,,,,,,,,,,,,,,,,,0,Not started
-482,49,GM9c-5,Quirky,oddly unusual in an appealing way,,,,,,,,,,,,,,,,,0,Not started
-483,49,GM9c-6,Repudiate,reject or refuse to accept,,,,,,,,,,,,,,,,,0,Not started
-484,49,GM9c-7,Tact,sensitivity in dealing with others,,,,,,,,,,,,,,,,,0,Not started
-485,49,GM9c-8,Trifling,unimportant; trivial,,,,,,,,,,,,,,,,,0,Not started
-486,49,GM9c-9,Turbulent,chaotic; marked by disorder,,,,,,,,,,,,,,,,,0,Not started
-487,49,GM10a-1,Acumen,sharp insight and good judgment,,,,,,,,,,,,,,,,,0,Not started
-488,49,GM10a-2,Antithesis,the direct opposite,,,,,,,,,,,,,,,,,0,Not started
-489,49,GM10a-3,Ascribe,attribute something to a cause,,,,,,,,,,,,,,,,,0,Not started
+396,40,GM6b-7,Specious,seemingly true but actually false,,,,✓,,,,,,,,,,,,,0,In progress
+397,40,GM6b-8,Spurious,false or fake; not genuine,,,,✓,,,,,,,,,,,,,0,In progress
+398,40,GM6b-9,Subjective,"based on personal feelings, not facts",,,,✓,,,,,,,,,,,,,0,In progress
+399,40,GM6c-1,Subvert,undermine the power of a system,,,,✓,,,,,,,,,,,,,0,In progress
+400,40,GM6c-2,Timorous,showing nervousness or fear,,,,✓,,,,,,,,,,,,,0,In progress
+401,41,GM6c-3,Tractable,easily managed or controlled,,,,✓,,,,,,,,,,,,,0,In progress
+402,41,GM6c-4,Transient,lasting only a short time,,,,✓,,,,,,,,,,,,,0,In progress
+403,41,GM6c-5,Ubiquitous,found everywhere,,,,✓,,,,,,,,,,,,,0,In progress
+404,41,GM6c-6,Venal,open to bribery; corrupt,,,,✓,,,,,,,,,,,,,0,In progress
+405,41,GM6c-7,Venerate,regard with great respect,,,,✓,,,,,,,,,,,,,0,In progress
+406,41,GM7a-1,Appease,calm someone by giving in to demands,,,,✓,,,,,,,,,,,,,0,In progress
+407,41,GM7a-2,Arbitrary,"based on random choice, not reason",,,,✓,,,,,,,,,,,,,0,In progress
+408,41,GM7a-3,Clamorous,loud and insistent; noisy,,,,✓,,,,,,,,,,,,,0,In progress
+409,41,GM7a-4,Dearth,a scarcity or lack,,,,✓,,,,,,,,,,,,,0,In progress
+410,41,GM7a-5,Explicable,able to be explained,,,,✓,,,,,,,,,,,,,0,In progress
+411,42,GM7a-6,Hyperbole,deliberate exaggeration,,,,✓,,,,,,,,,,,,,0,In progress
+412,42,GM7a-7,Immutable,unchanging over time,,,,✓,,,,,,,,,,,,,0,In progress
+413,42,GM7a-8,Indefatigable,tireless; never giving up,,,,✓,,,,,,,,,,,,,0,In progress
+414,42,GM7a-9,Indolent,lazy; avoiding effort,,,,✓,,,,,,,,,,,,,0,In progress
+415,42,GM7b-1,Insular,narrow-minded; isolated from outside ideas,,,,✓,,,,,,,,,,,,,0,In progress
+416,42,GM7b-2,Intransigent,refusing to change one's views,,,,✓,,,,,,,,,,,,,0,In progress
+417,42,GM7b-3,Intrepid,fearless; adventurous,,,,✓,,,,,,,,,,,,,0,In progress
+418,42,GM7b-4,Irreverent,showing a lack of respect for serious things,,,,✓,,,,,,,,,,,,,0,In progress
+419,42,GM7b-5,Malign,speak harmful untruths about,,,,✓,,,,,,,,,,,,,0,In progress
+420,42,GM7b-6,Malleable,easily shaped or influenced,,,,✓,,,,,,,,,,,,,0,In progress
+421,43,GM7b-7,Neophyte,a beginner or novice,,,,✓,,,,,,,,,,,,,0,In progress
+422,43,GM7b-8,Plastic,easily shaped or molded; adaptable,,,,✓,,,,,,,,,,,,,0,In progress
+423,43,GM7b-9,Platitude,"a dull, overused remark",,,,✓,,,,,,,,,,,,,0,In progress
+424,43,GM7c-1,Prescient,having knowledge of events before they happen,,,,✓,,,,,,,,,,,,,0,In progress
+425,43,GM7c-2,Pristine,"in original, unspoiled condition",,,,✓,,,,,,,,,,,,,0,In progress
+426,43,GM7c-3,Robust,strong and healthy; sturdy,,,,✓,,,,,,,,,,,,,0,In progress
+427,43,GM7c-4,Salubrious,good for health,,,,✓,,,,,,,,,,,,,0,In progress
+428,43,GM7c-5,Sanction,officially approve; or penalize,,,,✓,,,,,,,,,,,,,0,In progress
+429,43,GM7c-6,Sedulous,showing dedication and diligence,,,,✓,,,,,,,,,,,,,0,In progress
+430,43,GM7c-7,Soporific,causing sleep,,,,✓,,,,,,,,,,,,,0,In progress
+431,44,GM7c-8,Stern,serious and strict,,,,✓,,,,,,,,,,,,,0,In progress
+432,44,GM7c-9,Tendentious,promoting a particular biased cause,,,,✓,,,,,,,,,,,,,0,In progress
+433,44,GM8a-1,Conjectural,"based on guesswork, not proof",,,,✓,,,,,,,,,,,,,0,In progress
+434,44,GM8a-2,Convivial,friendly and lively; festive,,,,✓,,,,,,,,,,,,,0,In progress
+435,44,GM8a-3,Decadent,morally declining through self-indulgence,,,,✓,,,,,,,,,,,,,0,In progress
+436,44,GM8a-4,Evanescent,quickly fading from sight or memory,,,,✓,,,,,,,,,,,,,0,In progress
+437,44,GM8a-5,Flamboyant,showy and attention-seeking,,,,✓,,,,,,,,,,,,,0,In progress
+438,44,GM8a-6,Forestall,prevent by acting in advance,,,,✓,,,,,,,,,,,,,0,In progress
+439,44,GM8a-7,Gainsay,deny or contradict,,,,✓,,,,,,,,,,,,,0,In progress
+440,44,GM8a-8,Galvanize,shock or excite into action,,,,✓,,,,,,,,,,,,,0,In progress
+441,45,GM8a-9,Indiscriminate,done without careful choice,,,,✓,,,,,,,,,,,,,0,In progress
+442,45,GM8b-1,Innocuous,harmless; inoffensive,,,,✓,,,,,,,,,,,,,0,In progress
+443,45,GM8b-2,Momentary,lasting a very short time,,,,✓,,,,,,,,,,,,,0,In progress
+444,45,GM8b-3,Mundane,ordinary and dull,,,,✓,,,,,,,,,,,,,0,In progress
+445,45,GM8b-4,Nettlesome,causing annoyance; irritating,,,,✓,,,,,,,,,,,,,0,In progress
+446,45,GM8b-5,Nullify,make legally void; cancel out,,,,✓,,,,,,,,,,,,,0,In progress
+447,45,GM8b-6,Obviate,remove a need or difficulty,,,,✓,,,,,,,,,,,,,0,In progress
+448,45,GM8b-7,Omnipresent,present everywhere,,,,✓,,,,,,,,,,,,,0,In progress
+449,45,GM8b-8,Oust,force out of a position,,,,✓,,,,,,,,,,,,,0,In progress
+450,45,GM8b-9,Palpable,so intense it can almost be touched,,,,✓,,,,,,,,,,,,,0,In progress
+451,46,GM8c-1,Perfidy,deliberate betrayal; treachery,,,,✓,,,,,,,,,,,,,0,In progress
+452,46,GM8c-2,Profuse,abundant; given freely,,,,✓,,,,,,,,,,,,,0,In progress
+453,46,GM8c-3,Pugnacious,eager to argue or fight,,,,✓,,,,,,,,,,,,,0,In progress
+454,46,GM8c-4,Sagacious,wise and showing good judgment,,,,✓,,,,,,,,,,,,,0,In progress
+455,46,GM8c-5,Scant,barely enough; insufficient,,,,✓,,,,,,,,,,,,,0,In progress
+456,46,GM8c-6,Skullduggery,underhanded trickery,,,,✓,,,,,,,,,,,,,0,In progress
+457,46,GM8c-7,Trivial,of little importance,,,,✓,,,,,,,,,,,,,0,In progress
+458,46,GM8c-8,Utilitarian,designed to be useful rather than attractive,,,,✓,,,,,,,,,,,,,0,In progress
+459,46,GM8c-9,Vapid,lacking liveliness or substance,,,,✓,,,,,,,,,,,,,0,In progress
+460,46,GM9a-1,Boorish,rough and bad-mannered,,,,✓,,,,,,,,,,,,,0,In progress
+461,47,GM9a-2,Brook,tolerate (usually in negatives),,,,✓,,,,,,,,,,,,,0,In progress
+462,47,GM9a-3,Comity,courteous and friendly relations,,,,✓,,,,,,,,,,,,,0,In progress
+463,47,GM9a-4,Commensurate,in proportion; corresponding in size,,,,✓,,,,,,,,,,,,,0,In progress
+464,47,GM9a-5,Cordial,warm and friendly,,,,✓,,,,,,,,,,,,,0,In progress
+465,47,GM9a-6,Deleterious,causing harm,,,,✓,,,,,,,,,,,,,0,In progress
+466,47,GM9a-7,Dichotomy,a sharp division into two contrasting parts,,,,✓,,,,,,,,,,,,,0,In progress
+467,47,GM9a-8,Edify,instruct and improve morally or intellectually,,,,✓,,,,,,,,,,,,,0,In progress
+468,47,GM9a-9,Elicit,draw out a response or reaction,,,,✓,,,,,,,,,,,,,0,In progress
+469,47,GM9b-1,Fecund,highly fertile; productive,,,,✓,,,,,,,,,,,,,0,In progress
+470,47,GM9b-2,Feeble,weak; lacking strength,,,,✓,,,,,,,,,,,,,0,In progress
+471,48,GM9b-3,Felicitous,well chosen; apt; pleasing,,,,✓,,,,,,,,,,,,,0,In progress
+472,48,GM9b-4,Forbear,politely hold back from doing,,,,✓,,,,,,,,,,,,,0,In progress
+473,48,GM9b-5,Haphazard,lacking order or planning,,,,✓,,,,,,,,,,,,,0,In progress
+474,48,GM9b-6,Hodgepodge,a confused mixture,,,,✓,,,,,,,,,,,,,0,In progress
+475,48,GM9b-7,Impede,delay or block progress,,,,✓,,,,,,,,,,,,,0,In progress
+476,48,GM9b-8,Impetuous,acting quickly without thought,,,,✓,,,,,,,,,,,,,0,In progress
+477,48,GM9b-9,Irascible,easily angered,,,,✓,,,,,,,,,,,,,0,In progress
+478,48,GM9c-1,Mercenary,motivated only by money,,,,✓,,,,,,,,,,,,,0,In progress
+479,48,GM9c-2,Meticulous,very careful and precise,,,,✓,,,,,,,,,,,,,0,In progress
+480,48,GM9c-3,Mordant,sharply sarcastic; biting,,,,✓,,,,,,,,,,,,,0,In progress
+481,49,GM9c-4,Outstrip,exceed or move faster than,,,,✓,,,,,,,,,,,,,0,In progress
+482,49,GM9c-5,Quirky,oddly unusual in an appealing way,,,,✓,,,,,,,,,,,,,0,In progress
+483,49,GM9c-6,Repudiate,reject or refuse to accept,,,,✓,,,,,,,,,,,,,0,In progress
+484,49,GM9c-7,Tact,sensitivity in dealing with others,,,,✓,,,,,,,,,,,,,0,In progress
+485,49,GM9c-8,Trifling,unimportant; trivial,,,,✓,,,,,,,,,,,,,0,In progress
+486,49,GM9c-9,Turbulent,chaotic; marked by disorder,,,,✓,,,,,,,,,,,,,0,In progress
+487,49,GM10a-1,Acumen,sharp insight and good judgment,,,,✓,,,,,,,,,,,,,0,In progress
+488,49,GM10a-2,Antithesis,the direct opposite,,,,✓,,,,,,,,,,,,,0,In progress
+489,49,GM10a-3,Ascribe,attribute something to a cause,,,,✓,,,,,,,,,,,,,0,In progress
 490,49,GM10a-4,Befuddled,confused; bewildered,,,,,,,,,,,,,,,,,0,Not started
 491,50,GM10a-5,Eschew,deliberately avoid,,,,,,,,,,,,,,,,,0,Not started
 492,50,GM10a-6,Esoteric,understood by only a small group,,,,,,,,,,,,,,,,,0,Not started
