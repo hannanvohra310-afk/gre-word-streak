@@ -1,4 +1,4 @@
-#,Day,ID,Word,Meaning,First-look line,FL1 line,FL1 voice,FL1 comic,FL2 line,FL2 voice,FL2 comic,Everyday life line,Everyday life voice,Everyday life comic,Overheard line,Overheard voice,Overheard comic,At work line,At work voice,At work comic,Reels ready (of 5),Status
+#,Day,ID,Word,Meaning,First-look line,FL1 written,FL1 voice,FL1 comic,FL2 written,FL2 voice,FL2 comic,Everyday life written,Everyday life voice,Everyday life comic,Overheard written,Overheard voice,Overheard comic,At work written,At work voice,At work comic,Reels ready (of 5),Status
 1,1,L1G1-1,Anticipate,expect or prepare for something before it happens,I anticipated this storm! My umbrella was ready before the first drop!,✓,✓,✓,,,,✓,✓,✓,✓,✓,✓,✓,✓,✓,4,In progress
 2,1,L1G1-2,Forecast,predict a future event or trend,Tonight's forecast: sunshine in the east... and thunderstorms by midnight!,✓,✓,✓,,,,✓,✓,✓,✓,✓,✓,✓,✓,✓,4,In progress
 3,1,L1G1-3,Foresight / Foresee,ability to see or know beforehand,"Stop! STOP! A little foresight, people: that bridge ahead is broken!",✓,✓,✓,,,,✓,✓,✓,✓,✓,✓,✓,✓,✓,4,In progress
@@ -216,56 +216,56 @@
 215,22,L2G15-4,Virulent,bitterly hostile; also (of a disease) extremely harmful or infectious,This VIRULENT flu is spreading across the whole city!,✓,✓,✓,,,,,,,,,,,,,1,In progress
 216,22,L2G15-5,Nefarious,wicked or criminal,The villain's NEFARIOUS plan? Steal all the world's chocolate!,✓,✓,✓,,,,,,,,,,,,,1,In progress
 217,22,L2G16-1,Beset,trouble or threaten persistently,"BESET by deadlines, I haven't slept in two days!",✓,✓,✓,,,,,,,,,,,,,1,In progress
-218,22,L2G16-2,Beleaguered,troubled by persistent difficulties,The BELEAGUERED coach has lost ten games in a row.,✓,✓,,,,,,,,,,,,,,0,In progress
-219,22,L2G16-3,Plagued,troubled continually by something bad,"Our trip was PLAGUED by rain, delays and lost bags!",✓,✓,,,,,,,,,,,,,,0,In progress
-220,22,L2G17-1,Banter,playful teasing or joking conversation,I love the BANTER between my friends at breakfast!,✓,✓,,,,,,,,,,,,,,0,In progress
-221,23,L2G17-2,Belittle,make someone seem less important,Don't BELITTLE my dream just because it's big!,✓,✓,,,,,,,,,,,,,,0,In progress
-222,23,L2G17-3,Condescend,treat someone as inferior,Don't CONDESCEND to me. I built this engine myself!,✓,✓,,,,,,,,,,,,,,0,In progress
-223,23,L2G17-4,Contempt,scornful lack of respect,She looked at the cheater with total CONTEMPT.,✓,✓,,,,,,,,,,,,,,0,In progress
-224,23,L2G17-5,Denigrate,criticize or belittle,Stop DENIGRATING my cooking! You ate three plates!,✓,✓,,,,,,,,,,,,,,0,In progress
-225,23,L2G17-6,Deride,mock or ridicule scornfully,"They DERIDED her invention, until it made millions.",✓,✓,,,,,,,,,,,,,,0,In progress
-226,23,L2G17-7,Disdain,feel or show contempt for,The princess DISDAINS anything that isn't gold.,✓,,,,,,,,,,,,,,,0,In progress
-227,23,L2G17-8,Disparage,speak of something as inferior,Never DISPARAGE someone else's hard work.,✓,,,,,,,,,,,,,,,0,In progress
-228,23,L2G17-9,Raillery,good-humored teasing or mockery,Their friendly RAILLERY kept the whole office laughing.,✓,,,,,,,,,,,,,,,0,In progress
-229,23,L2G17-10,Sarcastic,using mocking or ironic remarks,"Oh great, another Monday. I'm SO thrilled. That's me being SARCASTIC.",✓,,,,,,,,,,,,,,,0,In progress
-230,23,L2G17-11,Scorn,contempt or rejection,She ignored their SCORN and won the gold medal!,✓,,,,,,,,,,,,,,,0,In progress
-231,24,L2G17-12,Spurn,reject with contempt,She SPURNED his offer of a million dollars!,✓,,,,,,,,,,,,,,,0,In progress
-232,24,L2G17-13,Taunt,mock or provoke deliberately,Stop TAUNTING the lion! It will bite!,✓,,,,,,,,,,,,,,,0,In progress
-233,24,L2G18-1,Acclaim,enthusiastic public praise,Her first novel won worldwide ACCLAIM!,✓,,,,,,,,,,,,,,,0,In progress
-234,24,L2G18-2,Accolade,an award or expression of praise,This ACCOLADE means everything to me. Thank you!,✓,,,,,,,,,,,,,,,0,In progress
-235,24,L2G18-3,Applaud,praise or show approval,We all APPLAUD the nurses who worked all night!,✓,,,,,,,,,,,,,,,0,In progress
-236,24,L2G18-4,Approbation,approval or praise,The plan won the APPROBATION of the whole board.,✓,,,,,,,,,,,,,,,0,In progress
-237,24,L2G18-5,Commendable,deserving praise,Returning the lost wallet was truly COMMENDABLE.,✓,,,,,,,,,,,,,,,0,In progress
-238,24,L2G18-6,Encomiastic,expressing enthusiastic praise,Her ENCOMIASTIC speech praised the teacher for ten minutes!,✓,,,,,,,,,,,,,,,0,In progress
-239,24,L2G18-7,Exalt,praise highly or glorify,The poets EXALT her as the greatest queen who ever lived.,✓,,,,,,,,,,,,,,,0,In progress
-240,24,L2G18-8,Extol,praise enthusiastically,Every critic EXTOLS her cooking. Five stars everywhere!,✓,,,,,,,,,,,,,,,0,In progress
-241,25,L2G18-9,Glorify,praise or represent as admirable,"Movies GLORIFY war, but real battles are terrifying.",✓,,,,,,,,,,,,,,,0,In progress
-242,25,L2G18-10,Hail,praise or acclaim enthusiastically,The whole town HAILED her as a hero!,✓,,,,,,,,,,,,,,,0,In progress
-243,25,L2G18-11,Laud,praise highly,Teachers LAUD her for helping every new student.,✓,,,,,,,,,,,,,,,0,In progress
-244,25,L2G18-12,Lionize,treat someone as a celebrity or hero,"After one viral video, the whole city LIONIZED her!",✓,,,,,,,,,,,,,,,0,In progress
-245,25,L2G19-1,Accentuate,make more noticeable; emphasize,This red scarf will ACCENTUATE your eyes!,✓,,,,,,,,,,,,,,,0,In progress
-246,25,L2G19-2,Foreground,give particular importance or prominence to,Let's FOREGROUND safety before profits in this report.,✓,,,,,,,,,,,,,,,0,In progress
-247,25,L2G19-3,Underscore,emphasize or highlight,These numbers UNDERSCORE how fast we're growing!,✓,,,,,,,,,,,,,,,0,In progress
-248,25,L2G20-1,Analogy,a comparison showing similarity,Here's an ANALOGY: the heart is like a water pump.,✓,,,,,,,,,,,,,,,0,In progress
-249,25,L2G20-2,Antithetical,directly opposite or strongly contrasting,Cheating is ANTITHETICAL to everything this team stands for.,✓,,,,,,,,,,,,,,,0,In progress
-250,25,L2G21-1,Coalesce,come together to form one whole,Watch the little drops COALESCE into one big puddle!,✓,,,,,,,,,,,,,,,0,In progress
-251,26,L2G21-2,Rally,come together or recover strength around a cause,Let's RALLY together and save our library!,✓,,,,,,,,,,,,,,,0,In progress
-252,26,GM1a-1,Abound,exist in large numbers; be plentiful,"Butterflies ABOUND in this garden. Look, hundreds!",✓,,,,,,,,,,,,,,,0,In progress
-253,26,GM1a-2,Amorphous,without a clear shape or structure,This plan is so AMORPHOUS. It has no shape at all!,✓,,,,,,,,,,,,,,,0,In progress
-254,26,GM1a-3,Austere,severely simple and plain; strict and serious,"Her room is so AUSTERE: one bed, one chair, nothing else.",✓,,,,,,,,,,,,,,,0,In progress
-255,26,GM1a-4,Belie,give a false impression of; contradict,Her sweet smile BELIES her fierce temper!,✓,,,,,,,,,,,,,,,0,In progress
-256,26,GM1a-5,Capricious,"given to sudden, unpredictable changes","The weather is so CAPRICIOUS: sun, snow, then rain!",✓,,,,,,,,,,,,,,,0,In progress
-257,26,GM1a-6,Congenial,pleasant and friendly; suited to one's taste,My new roommate is so CONGENIAL. We get along great!,✓,,,,,,,,,,,,,,,0,In progress
-258,26,GM1a-7,Conspicuous,clearly visible; attracting notice,A pink suit at a funeral? That's a bit CONSPICUOUS!,✓,,,,,,,,,,,,,,,0,In progress
-259,26,GM1a-8,Cursory,hasty and not thorough,You gave my essay only a CURSORY glance!,✓,,,,,,,,,,,,,,,0,In progress
-260,26,GM1b-1,Deify,treat or worship as a god,The fans practically DEIFY that pop star!,✓,,,,,,,,,,,,,,,0,In progress
-261,27,GM1b-2,Feasible,possible and practical to do,Is a trip to Mars FEASIBLE? Maybe someday!,✓,,,,,,,,,,,,,,,0,In progress
-262,27,GM1b-3,Flout,openly disregard a rule or convention,He FLOUTS every rule. He even parked on the lawn!,✓,,,,,,,,,,,,,,,0,In progress
-263,27,GM1b-4,Homogeneous,of the same kind; uniform throughout,"Every house on this street is HOMOGENEOUS. Same door, same roof!",✓,,,,,,,,,,,,,,,0,In progress
-264,27,GM1b-5,Humdrum,dull and lacking variety,Another HUMDRUM day of filing papers.,✓,,,,,,,,,,,,,,,0,In progress
-265,27,GM1b-6,Insipid,"lacking flavor, interest or vigor",This soup is so INSIPID. Did you forget the salt?,✓,,,,,,,,,,,,,,,0,In progress
-266,27,GM1b-7,Loquacious,very talkative,My LOQUACIOUS aunt talked for three hours straight!,✓,,,,,,,,,,,,,,,0,In progress
-267,27,GM1b-8,Misanthropic,disliking or distrusting people in general,The MISANTHROPIC old man yells at anyone near his gate.,✓,,,,,,,,,,,,,,,0,In progress
+218,22,L2G16-2,Beleaguered,troubled by persistent difficulties,The BELEAGUERED coach has lost ten games in a row.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+219,22,L2G16-3,Plagued,troubled continually by something bad,"Our trip was PLAGUED by rain, delays and lost bags!",✓,✓,✓,,,,,,,,,,,,,1,In progress
+220,22,L2G17-1,Banter,playful teasing or joking conversation,I love the BANTER between my friends at breakfast!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+221,23,L2G17-2,Belittle,make someone seem less important,Don't BELITTLE my dream just because it's big!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+222,23,L2G17-3,Condescend,treat someone as inferior,Don't CONDESCEND to me. I built this engine myself!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+223,23,L2G17-4,Contempt,scornful lack of respect,She looked at the cheater with total CONTEMPT.,✓,✓,✓,,,,,,,,,,,,,1,In progress
+224,23,L2G17-5,Denigrate,criticize or belittle,Stop DENIGRATING my cooking! You ate three plates!,✓,✓,✓,,,,,,,,,,,,,1,In progress
+225,23,L2G17-6,Deride,mock or ridicule scornfully,"They DERIDED her invention, until it made millions.",✓,✓,✓,,,,,,,,,,,,,1,In progress
+226,23,L2G17-7,Disdain,feel or show contempt for,The princess DISDAINS anything that isn't gold.,✓,,✓,,,,,,,,,,,,,0,In progress
+227,23,L2G17-8,Disparage,speak of something as inferior,Never DISPARAGE someone else's hard work.,✓,,✓,,,,,,,,,,,,,0,In progress
+228,23,L2G17-9,Raillery,good-humored teasing or mockery,Their friendly RAILLERY kept the whole office laughing.,✓,,✓,,,,,,,,,,,,,0,In progress
+229,23,L2G17-10,Sarcastic,using mocking or ironic remarks,"Oh great, another Monday. I'm SO thrilled. That's me being SARCASTIC.",✓,,✓,,,,,,,,,,,,,0,In progress
+230,23,L2G17-11,Scorn,contempt or rejection,She ignored their SCORN and won the gold medal!,✓,,✓,,,,,,,,,,,,,0,In progress
+231,24,L2G17-12,Spurn,reject with contempt,She SPURNED his offer of a million dollars!,✓,,✓,,,,,,,,,,,,,0,In progress
+232,24,L2G17-13,Taunt,mock or provoke deliberately,Stop TAUNTING the lion! It will bite!,✓,,✓,,,,,,,,,,,,,0,In progress
+233,24,L2G18-1,Acclaim,enthusiastic public praise,Her first novel won worldwide ACCLAIM!,✓,,✓,,,,,,,,,,,,,0,In progress
+234,24,L2G18-2,Accolade,an award or expression of praise,This ACCOLADE means everything to me. Thank you!,✓,,✓,,,,,,,,,,,,,0,In progress
+235,24,L2G18-3,Applaud,praise or show approval,We all APPLAUD the nurses who worked all night!,✓,,✓,,,,,,,,,,,,,0,In progress
+236,24,L2G18-4,Approbation,approval or praise,The plan won the APPROBATION of the whole board.,✓,,✓,,,,,,,,,,,,,0,In progress
+237,24,L2G18-5,Commendable,deserving praise,Returning the lost wallet was truly COMMENDABLE.,✓,,✓,,,,,,,,,,,,,0,In progress
+238,24,L2G18-6,Encomiastic,expressing enthusiastic praise,Her ENCOMIASTIC speech praised the teacher for ten minutes!,✓,,✓,,,,,,,,,,,,,0,In progress
+239,24,L2G18-7,Exalt,praise highly or glorify,The poets EXALT her as the greatest queen who ever lived.,✓,,✓,,,,,,,,,,,,,0,In progress
+240,24,L2G18-8,Extol,praise enthusiastically,Every critic EXTOLS her cooking. Five stars everywhere!,✓,,✓,,,,,,,,,,,,,0,In progress
+241,25,L2G18-9,Glorify,praise or represent as admirable,"Movies GLORIFY war, but real battles are terrifying.",✓,,✓,,,,,,,,,,,,,0,In progress
+242,25,L2G18-10,Hail,praise or acclaim enthusiastically,The whole town HAILED her as a hero!,✓,,✓,,,,,,,,,,,,,0,In progress
+243,25,L2G18-11,Laud,praise highly,Teachers LAUD her for helping every new student.,✓,,✓,,,,,,,,,,,,,0,In progress
+244,25,L2G18-12,Lionize,treat someone as a celebrity or hero,"After one viral video, the whole city LIONIZED her!",✓,,✓,,,,,,,,,,,,,0,In progress
+245,25,L2G19-1,Accentuate,make more noticeable; emphasize,This red scarf will ACCENTUATE your eyes!,✓,,✓,,,,,,,,,,,,,0,In progress
+246,25,L2G19-2,Foreground,give particular importance or prominence to,Let's FOREGROUND safety before profits in this report.,✓,,✓,,,,,,,,,,,,,0,In progress
+247,25,L2G19-3,Underscore,emphasize or highlight,These numbers UNDERSCORE how fast we're growing!,✓,,✓,,,,,,,,,,,,,0,In progress
+248,25,L2G20-1,Analogy,a comparison showing similarity,Here's an ANALOGY: the heart is like a water pump.,✓,,✓,,,,,,,,,,,,,0,In progress
+249,25,L2G20-2,Antithetical,directly opposite or strongly contrasting,Cheating is ANTITHETICAL to everything this team stands for.,✓,,✓,,,,,,,,,,,,,0,In progress
+250,25,L2G21-1,Coalesce,come together to form one whole,Watch the little drops COALESCE into one big puddle!,✓,,✓,,,,,,,,,,,,,0,In progress
+251,26,L2G21-2,Rally,come together or recover strength around a cause,Let's RALLY together and save our library!,✓,,✓,,,,,,,,,,,,,0,In progress
+252,26,GM1a-1,Abound,exist in large numbers; be plentiful,"Butterflies ABOUND in this garden. Look, hundreds!",✓,,✓,,,,,,,,,,,,,0,In progress
+253,26,GM1a-2,Amorphous,without a clear shape or structure,This plan is so AMORPHOUS. It has no shape at all!,✓,,✓,,,,,,,,,,,,,0,In progress
+254,26,GM1a-3,Austere,severely simple and plain; strict and serious,"Her room is so AUSTERE: one bed, one chair, nothing else.",✓,,✓,,,,,,,,,,,,,0,In progress
+255,26,GM1a-4,Belie,give a false impression of; contradict,Her sweet smile BELIES her fierce temper!,✓,,✓,,,,,,,,,,,,,0,In progress
+256,26,GM1a-5,Capricious,"given to sudden, unpredictable changes","The weather is so CAPRICIOUS: sun, snow, then rain!",✓,,✓,,,,,,,,,,,,,0,In progress
+257,26,GM1a-6,Congenial,pleasant and friendly; suited to one's taste,My new roommate is so CONGENIAL. We get along great!,✓,,✓,,,,,,,,,,,,,0,In progress
+258,26,GM1a-7,Conspicuous,clearly visible; attracting notice,A pink suit at a funeral? That's a bit CONSPICUOUS!,✓,,✓,,,,,,,,,,,,,0,In progress
+259,26,GM1a-8,Cursory,hasty and not thorough,You gave my essay only a CURSORY glance!,✓,,✓,,,,,,,,,,,,,0,In progress
+260,26,GM1b-1,Deify,treat or worship as a god,The fans practically DEIFY that pop star!,✓,,✓,,,,,,,,,,,,,0,In progress
+261,27,GM1b-2,Feasible,possible and practical to do,Is a trip to Mars FEASIBLE? Maybe someday!,✓,,✓,,,,,,,,,,,,,0,In progress
+262,27,GM1b-3,Flout,openly disregard a rule or convention,He FLOUTS every rule. He even parked on the lawn!,✓,,✓,,,,,,,,,,,,,0,In progress
+263,27,GM1b-4,Homogeneous,of the same kind; uniform throughout,"Every house on this street is HOMOGENEOUS. Same door, same roof!",✓,,✓,,,,,,,,,,,,,0,In progress
+264,27,GM1b-5,Humdrum,dull and lacking variety,Another HUMDRUM day of filing papers.,✓,,✓,,,,,,,,,,,,,0,In progress
+265,27,GM1b-6,Insipid,"lacking flavor, interest or vigor",This soup is so INSIPID. Did you forget the salt?,✓,,✓,,,,,,,,,,,,,0,In progress
+266,27,GM1b-7,Loquacious,very talkative,My LOQUACIOUS aunt talked for three hours straight!,✓,,✓,,,,,,,,,,,,,0,In progress
+267,27,GM1b-8,Misanthropic,disliking or distrusting people in general,The MISANTHROPIC old man yells at anyone near his gate.,✓,,✓,,,,,,,,,,,,,0,In progress
 268,27,GM1c-1,Misnomer,a wrong or misleading name,"""Tiny"" for a huge dog? What a MISNOMER!",✓,✓,✓,,,,,,,,,,,,,1,In progress
 269,27,GM1c-2,Negligent,failing to take proper care,The NEGLIGENT babysitter let the kids paint the walls!,✓,✓,✓,,,,,,,,,,,,,1,In progress
 270,27,GM1c-3,Placate,calm or soothe someone's anger,I tried to PLACATE the crying baby with a song.,✓,✓,✓,,,,,,,,,,,,,1,In progress
@@ -341,59 +341,59 @@
 340,34,GM4b-5,Opaque,not transparent; hard to understand,These instructions are totally OPAQUE. What is step three?,✓,✓,✓,,,,,,,,,,,,,1,In progress
 341,35,GM4b-6,Paradigmatic,serving as a typical example or model,Her career is PARADIGMATIC: the model for every young lawyer.,✓,✓,✓,,,,,,,,,,,,,1,In progress
 342,35,GM4b-7,Placid,calm and peaceful,The lake is so PLACID this morning. Not a ripple.,✓,✓,✓,,,,,,,,,,,,,1,In progress
-343,35,GM4b-8,Polemical,strongly attacking or controversial in argument,His POLEMICAL speech split the room in half!,✓,,,,,,,,,,,,,,,0,In progress
-344,35,GM4b-9,Precipitate,cause something to happen suddenly,One careless spark could PRECIPITATE a forest fire!,✓,,,,,,,,,,,,,,,0,In progress
-345,35,GM4c-1,Profundity,deep insight or wisdom,The PROFUNDITY of her words left us speechless.,✓,,,,,,,,,,,,,,,0,In progress
-346,35,GM4c-2,Prophetic,accurately predicting the future,Grandpa's dream was PROPHETIC. It came true the next day!,✓,,,,,,,,,,,,,,,0,In progress
-347,35,GM4c-3,Punctilious,very attentive to detail and correct behavior,The PUNCTILIOUS butler folds every napkin perfectly.,✓,,,,,,,,,,,,,,,0,In progress
-348,35,GM4c-4,Recondite,little known; obscure and difficult,This RECONDITE book is about ancient snail languages!,✓,,,,,,,,,,,,,,,0,In progress
-349,35,GM4c-5,Scrupulous,"very careful, honest and thorough",Be SCRUPULOUS with the accounts. Every rupee counts!,✓,,,,,,,,,,,,,,,0,In progress
-350,35,GM4c-6,Tranquil,free from disturbance; calm,This TRANQUIL garden is my favourite place to read.,✓,,,,,,,,,,,,,,,0,In progress
-351,36,GM4c-7,Vacillate,waver between options; be indecisive,Stop VACILLATING! Chocolate or vanilla? Pick one!,✓,,,,,,,,,,,,,,,0,In progress
-352,36,GM5a-1,Aloof,cool and distant; not friendly,The new boss is so ALOOF. He never says good morning.,✓,,,,,,,,,,,,,,,0,In progress
-353,36,GM5a-2,Clangor,"a loud, continuous clanging noise",,,,,,,,,,,,,,,,,0,Not started
-354,36,GM5a-3,Debunk,expose a false or exaggerated claim,,,,,,,,,,,,,,,,,0,Not started
-355,36,GM5a-4,Diminutive,extremely small,,,,,,,,,,,,,,,,,0,Not started
-356,36,GM5a-5,Discernible,able to be perceived or recognized,,,,,,,,,,,,,,,,,0,Not started
-357,36,GM5a-6,Enigmatic,mysterious and hard to understand,,,,,,,,,,,,,,,,,0,Not started
-358,36,GM5a-7,Estranged,no longer close or friendly,,,,,,,,,,,,,,,,,0,Not started
-359,36,GM5a-8,Extravagant,"excessive, especially in spending",,,,,,,,,,,,,,,,,0,Not started
-360,36,GM5b-1,Fanciful,imaginative but unrealistic,,,,,,,,,,,,,,,,,0,Not started
-361,37,GM5b-2,Frivolous,not serious; trivial,,,,,,,,,,,,,,,,,0,Not started
-362,37,GM5b-3,Heterogeneous,diverse in character or content,,,,,,,,,,,,,,,,,0,Not started
-363,37,GM5b-4,Imperious,arrogantly domineering,,,,,,,,,,,,,,,,,0,Not started
-364,37,GM5b-5,Impertinent,rude and disrespectful,,,,,,,,,,,,,,,,,0,Not started
-365,37,GM5b-6,Invasive,spreading harmfully; intrusive,,,,,,,,,,,,,,,,,0,Not started
-366,37,GM5b-7,Irresolute,uncertain how to act; indecisive,,,,,,,,,,,,,,,,,0,Not started
-367,37,GM5b-8,Laudable,deserving praise,,,,,,,,,,,,,,,,,0,Not started
-368,37,GM5c-1,Lax,not strict or careful enough,,,,,,,,,,,,,,,,,0,Not started
-369,37,GM5c-2,Marginalize,treat as unimportant or powerless,,,,,,,,,,,,,,,,,0,Not started
-370,37,GM5c-3,Panache,stylish confidence and flair,,,,,,,,,,,,,,,,,0,Not started
-371,38,GM5c-4,Plodding,"slow, dull and laborious",,,,,,,,,,,,,,,,,0,Not started
-372,38,GM5c-5,Prosaic,ordinary and lacking imagination,,,,,,,,,,,,,,,,,0,Not started
-373,38,GM5c-6,Remedial,intended to fix or improve a problem,,,,,,,,,,,,,,,,,0,Not started
-374,38,GM5c-7,Restive,restless and hard to control,,,,,,,,,,,,,,,,,0,Not started
-375,38,GM5c-8,Sporadic,occurring at irregular intervals,,,,,,,,,,,,,,,,,0,Not started
-376,38,GM5d-1,Stigmatize,mark as shameful,,,,,,,,,,,,,,,,,0,Not started
-377,38,GM5d-2,Undermine,weaken gradually or secretly,,,,,,,,,,,,,,,,,0,Not started
-378,38,GM5d-3,Utterly,completely and absolutely,,,,,,,,,,,,,,,,,0,Not started
-379,38,GM5d-4,Weary,very tired,,,,,,,,,,,,,,,,,0,Not started
-380,38,GM5d-5,Zealous,showing great passion for a cause,,,,,,,,,,,,,,,,,0,Not started
-381,39,GM6a-1,Affectation,behavior meant to impress; pretense,,,,,,,,,,,,,,,,,0,Not started
-382,39,GM6a-2,Alleviate,make pain or difficulty less severe,,,,,,,,,,,,,,,,,0,Not started
-383,39,GM6a-3,Analogous,comparable in certain respects,,,,,,,,,,,,,,,,,0,Not started
-384,39,GM6a-4,Bolster,support or strengthen,,,,,,,,,,,,,,,,,0,Not started
-385,39,GM6a-5,Chauvinistic,showing excessive or prejudiced loyalty to one's group,,,,,,,,,,,,,,,,,0,Not started
-386,39,GM6a-6,Connoisseur,an expert judge in matters of taste,,,,,,,,,,,,,,,,,0,Not started
-387,39,GM6a-7,Dissemble,hide one's true feelings or motives,,,,,,,,,,,,,,,,,0,Not started
-388,39,GM6a-8,Dogged,stubbornly persistent,,,,,,,,,,,,,,,,,0,Not started
-389,39,GM6a-9,Dupe,deceive or trick,,,,,,,,,,,,,,,,,0,Not started
-390,39,GM6b-1,Empirical,based on observation or experiment,,,,,,,,,,,,,,,,,0,Not started
-391,40,GM6b-2,Entitled,believing one deserves special treatment,,,,,,,,,,,,,,,,,0,Not started
+343,35,GM4b-8,Polemical,strongly attacking or controversial in argument,His POLEMICAL speech split the room in half!,✓,,✓,,,,,,,,,,,,,0,In progress
+344,35,GM4b-9,Precipitate,cause something to happen suddenly,One careless spark could PRECIPITATE a forest fire!,✓,,✓,,,,,,,,,,,,,0,In progress
+345,35,GM4c-1,Profundity,deep insight or wisdom,The PROFUNDITY of her words left us speechless.,✓,,✓,,,,,,,,,,,,,0,In progress
+346,35,GM4c-2,Prophetic,accurately predicting the future,Grandpa's dream was PROPHETIC. It came true the next day!,✓,,✓,,,,,,,,,,,,,0,In progress
+347,35,GM4c-3,Punctilious,very attentive to detail and correct behavior,The PUNCTILIOUS butler folds every napkin perfectly.,✓,,✓,,,,,,,,,,,,,0,In progress
+348,35,GM4c-4,Recondite,little known; obscure and difficult,This RECONDITE book is about ancient snail languages!,✓,,✓,,,,,,,,,,,,,0,In progress
+349,35,GM4c-5,Scrupulous,"very careful, honest and thorough",Be SCRUPULOUS with the accounts. Every rupee counts!,✓,,✓,,,,,,,,,,,,,0,In progress
+350,35,GM4c-6,Tranquil,free from disturbance; calm,This TRANQUIL garden is my favourite place to read.,✓,,✓,,,,,,,,,,,,,0,In progress
+351,36,GM4c-7,Vacillate,waver between options; be indecisive,Stop VACILLATING! Chocolate or vanilla? Pick one!,✓,,✓,,,,,,,,,,,,,0,In progress
+352,36,GM5a-1,Aloof,cool and distant; not friendly,The new boss is so ALOOF. He never says good morning.,✓,,✓,,,,,,,,,,,,,0,In progress
+353,36,GM5a-2,Clangor,"a loud, continuous clanging noise",,,,✓,,,,,,,,,,,,,0,In progress
+354,36,GM5a-3,Debunk,expose a false or exaggerated claim,,,,✓,,,,,,,,,,,,,0,In progress
+355,36,GM5a-4,Diminutive,extremely small,,,,✓,,,,,,,,,,,,,0,In progress
+356,36,GM5a-5,Discernible,able to be perceived or recognized,,,,✓,,,,,,,,,,,,,0,In progress
+357,36,GM5a-6,Enigmatic,mysterious and hard to understand,,,,✓,,,,,,,,,,,,,0,In progress
+358,36,GM5a-7,Estranged,no longer close or friendly,,,,✓,,,,,,,,,,,,,0,In progress
+359,36,GM5a-8,Extravagant,"excessive, especially in spending",,,,✓,,,,,,,,,,,,,0,In progress
+360,36,GM5b-1,Fanciful,imaginative but unrealistic,,,,✓,,,,,,,,,,,,,0,In progress
+361,37,GM5b-2,Frivolous,not serious; trivial,,,,✓,,,,,,,,,,,,,0,In progress
+362,37,GM5b-3,Heterogeneous,diverse in character or content,,,,✓,,,,,,,,,,,,,0,In progress
+363,37,GM5b-4,Imperious,arrogantly domineering,,,,✓,,,,,,,,,,,,,0,In progress
+364,37,GM5b-5,Impertinent,rude and disrespectful,,,,✓,,,,,,,,,,,,,0,In progress
+365,37,GM5b-6,Invasive,spreading harmfully; intrusive,,,,✓,,,,,,,,,,,,,0,In progress
+366,37,GM5b-7,Irresolute,uncertain how to act; indecisive,,,,✓,,,,,,,,,,,,,0,In progress
+367,37,GM5b-8,Laudable,deserving praise,,,,✓,,,,,,,,,,,,,0,In progress
+368,37,GM5c-1,Lax,not strict or careful enough,,,,✓,,,,,,,,,,,,,0,In progress
+369,37,GM5c-2,Marginalize,treat as unimportant or powerless,,,,✓,,,,,,,,,,,,,0,In progress
+370,37,GM5c-3,Panache,stylish confidence and flair,,,,✓,,,,,,,,,,,,,0,In progress
+371,38,GM5c-4,Plodding,"slow, dull and laborious",,,,✓,,,,,,,,,,,,,0,In progress
+372,38,GM5c-5,Prosaic,ordinary and lacking imagination,,,,✓,,,,,,,,,,,,,0,In progress
+373,38,GM5c-6,Remedial,intended to fix or improve a problem,,,,✓,,,,,,,,,,,,,0,In progress
+374,38,GM5c-7,Restive,restless and hard to control,,,,✓,,,,,,,,,,,,,0,In progress
+375,38,GM5c-8,Sporadic,occurring at irregular intervals,,,,✓,,,,,,,,,,,,,0,In progress
+376,38,GM5d-1,Stigmatize,mark as shameful,,,,✓,,,,,,,,,,,,,0,In progress
+377,38,GM5d-2,Undermine,weaken gradually or secretly,,,,✓,,,,,,,,,,,,,0,In progress
+378,38,GM5d-3,Utterly,completely and absolutely,,,,✓,,,,,,,,,,,,,0,In progress
+379,38,GM5d-4,Weary,very tired,,,,✓,,,,,,,,,,,,,0,In progress
+380,38,GM5d-5,Zealous,showing great passion for a cause,,,,✓,,,,,,,,,,,,,0,In progress
+381,39,GM6a-1,Affectation,behavior meant to impress; pretense,,,,✓,,,,,,,,,,,,,0,In progress
+382,39,GM6a-2,Alleviate,make pain or difficulty less severe,,,,✓,,,,,,,,,,,,,0,In progress
+383,39,GM6a-3,Analogous,comparable in certain respects,,,,✓,,,,,,,,,,,,,0,In progress
+384,39,GM6a-4,Bolster,support or strengthen,,,,✓,,,,,,,,,,,,,0,In progress
+385,39,GM6a-5,Chauvinistic,showing excessive or prejudiced loyalty to one's group,,,,✓,,,,,,,,,,,,,0,In progress
+386,39,GM6a-6,Connoisseur,an expert judge in matters of taste,,,,✓,,,,,,,,,,,,,0,In progress
+387,39,GM6a-7,Dissemble,hide one's true feelings or motives,,,,✓,,,,,,,,,,,,,0,In progress
+388,39,GM6a-8,Dogged,stubbornly persistent,,,,✓,,,,,,,,,,,,,0,In progress
+389,39,GM6a-9,Dupe,deceive or trick,,,,✓,,,,,,,,,,,,,0,In progress
+390,39,GM6b-1,Empirical,based on observation or experiment,,,,✓,,,,,,,,,,,,,0,In progress
+391,40,GM6b-2,Entitled,believing one deserves special treatment,,,,✓,,,,,,,,,,,,,0,In progress
 392,40,GM6b-3,Pertinacious,holding firmly to a purpose; persistent,,,,,,,,,,,,,,,,,0,Not started
-393,40,GM6b-4,Presumptuous,overstepping proper limits; too bold,,,,,,,,,,,,,,,,,0,Not started
-394,40,GM6b-5,Probity,strong moral honesty,,,,,,,,,,,,,,,,,0,Not started
-395,40,GM6b-6,Proliferate,increase rapidly in number,,,,,,,,,,,,,,,,,0,Not started
+393,40,GM6b-4,Presumptuous,overstepping proper limits; too bold,,,,✓,,,,,,,,,,,,,0,In progress
+394,40,GM6b-5,Probity,strong moral honesty,,,,✓,,,,,,,,,,,,,0,In progress
+395,40,GM6b-6,Proliferate,increase rapidly in number,,,,✓,,,,,,,,,,,,,0,In progress
 396,40,GM6b-7,Specious,seemingly true but actually false,,,,,,,,,,,,,,,,,0,Not started
 397,40,GM6b-8,Spurious,false or fake; not genuine,,,,,,,,,,,,,,,,,0,Not started
 398,40,GM6b-9,Subjective,"based on personal feelings, not facts",,,,,,,,,,,,,,,,,0,Not started
