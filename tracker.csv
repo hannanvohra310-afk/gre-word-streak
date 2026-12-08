@@ -647,38 +647,38 @@
 646,65,GM15c-4,Pertinent,relevant to the matter,,,,✓,,,,,,,,,,,,,0,In progress
 647,65,GM15c-5,Propriety,"correct, decent behavior",,,,✓,,,,,,,,,,,,,0,In progress
 648,65,GM15c-6,Scintillating,brilliantly lively and clever,,,,✓,,,,,,,,,,,,,0,In progress
-649,65,GM15c-7,Sensational,causing great excitement; lurid,,,,,,,,,,,,,,,,,0,Not started
-650,65,GM15c-8,Sophisticated,complex; worldly and refined,,,,,,,,,,,,,,,,,0,Not started
-651,66,GM15d-1,Strife,bitter conflict,,,,,,,,,,,,,,,,,0,Not started
-652,66,GM15d-2,Understated,subtle and restrained,,,,,,,,,,,,,,,,,0,Not started
-653,66,GM15d-3,Unscrupulous,without moral principles,,,,,,,,,,,,,,,,,0,Not started
-654,66,GM15d-4,Veracity,truthfulness; accuracy,,,,,,,,,,,,,,,,,0,Not started
-655,66,GM15d-5,Volatile,liable to change rapidly and unpredictably,,,,,,,,,,,,,,,,,0,Not started
-656,66,GM16a-1,Antedate,come before in time,,,,,,,,,,,,,,,,,0,Not started
-657,66,GM16a-2,Banish,send away; expel,,,,,,,,,,,,,,,,,0,Not started
-658,66,GM16a-3,Bridle,restrain; or show resentment,,,,,,,,,,,,,,,,,0,Not started
-659,66,GM16a-4,Comply,act in accordance with a rule,,,,,,,,,,,,,,,,,0,Not started
-660,66,GM16a-5,Crestfallen,sad and disappointed,,,,,,,,,,,,,,,,,0,Not started
-661,67,GM16a-6,Curtail,reduce or cut short,,,,,,,,,,,,,,,,,0,Not started
-662,67,GM16a-7,Elucidate,make clear; explain,,,,,,,,,,,,,,,,,0,Not started
-663,67,GM16a-8,Fester,become worse over time,,,,,,,,,,,,,,,,,0,Not started
-664,67,GM16a-9,Iconoclastic,attacking established beliefs,,,,,,,,,,,,,,,,,0,Not started
-665,67,GM16b-1,Immure,confine or imprison,,,,,,,,,,,,,,,,,0,Not started
-666,67,GM16b-2,Improvise,create without preparation,,,,,,,,,,,,,,,,,0,Not started
-667,67,GM16b-3,Inhibit,hinder or restrain,,,,,,,,,,,,,,,,,0,Not started
+649,65,GM15c-7,Sensational,causing great excitement; lurid,,,,✓,,,,,,,,,,,,,0,In progress
+650,65,GM15c-8,Sophisticated,complex; worldly and refined,,,,✓,,,,,,,,,,,,,0,In progress
+651,66,GM15d-1,Strife,bitter conflict,,,,✓,,,,,,,,,,,,,0,In progress
+652,66,GM15d-2,Understated,subtle and restrained,,,,✓,,,,,,,,,,,,,0,In progress
+653,66,GM15d-3,Unscrupulous,without moral principles,,,,✓,,,,,,,,,,,,,0,In progress
+654,66,GM15d-4,Veracity,truthfulness; accuracy,,,,✓,,,,,,,,,,,,,0,In progress
+655,66,GM15d-5,Volatile,liable to change rapidly and unpredictably,,,,✓,,,,,,,,,,,,,0,In progress
+656,66,GM16a-1,Antedate,come before in time,,,,✓,,,,,,,,,,,,,0,In progress
+657,66,GM16a-2,Banish,send away; expel,,,,✓,,,,,,,,,,,,,0,In progress
+658,66,GM16a-3,Bridle,restrain; or show resentment,,,,✓,,,,,,,,,,,,,0,In progress
+659,66,GM16a-4,Comply,act in accordance with a rule,,,,✓,,,,,,,,,,,,,0,In progress
+660,66,GM16a-5,Crestfallen,sad and disappointed,,,,✓,,,,,,,,,,,,,0,In progress
+661,67,GM16a-6,Curtail,reduce or cut short,,,,✓,,,,,,,,,,,,,0,In progress
+662,67,GM16a-7,Elucidate,make clear; explain,,,,✓,,,,,,,,,,,,,0,In progress
+663,67,GM16a-8,Fester,become worse over time,,,,✓,,,,,,,,,,,,,0,In progress
+664,67,GM16a-9,Iconoclastic,attacking established beliefs,,,,✓,,,,,,,,,,,,,0,In progress
+665,67,GM16b-1,Immure,confine or imprison,,,,✓,,,,,,,,,,,,,0,In progress
+666,67,GM16b-2,Improvise,create without preparation,,,,✓,,,,,,,,,,,,,0,In progress
+667,67,GM16b-3,Inhibit,hinder or restrain,,,,✓,,,,,,,,,,,,,0,In progress
 668,67,GM16b-4,Inscrutable,impossible to understand or interpret,,,,,,,,,,,,,,,,,0,Not started
-669,67,GM16b-5,Monotonous,dull and repetitive,,,,,,,,,,,,,,,,,0,Not started
-670,67,GM16b-6,Peculiar,strange; or belonging to one,,,,,,,,,,,,,,,,,0,Not started
-671,68,GM16b-7,Premeditate,plan beforehand,,,,,,,,,,,,,,,,,0,Not started
-672,68,GM16b-8,Profligate,recklessly wasteful,,,,,,,,,,,,,,,,,0,Not started
-673,68,GM16b-9,Reconcile,restore friendly relations; make consistent,,,,,,,,,,,,,,,,,0,Not started
-674,68,GM16c-1,Refine,improve by small changes,,,,,,,,,,,,,,,,,0,Not started
-675,68,GM16c-2,Relinquish,give up willingly,,,,,,,,,,,,,,,,,0,Not started
-676,68,GM16c-3,Ruminate,think deeply about,,,,,,,,,,,,,,,,,0,Not started
-677,68,GM16c-4,Skittish,nervous and easily scared,,,,,,,,,,,,,,,,,0,Not started
-678,68,GM16c-5,Superfluous,unnecessary; more than needed,,,,,,,,,,,,,,,,,0,Not started
-679,68,GM16c-6,Synoptic,giving a general summary,,,,,,,,,,,,,,,,,0,Not started
-680,68,GM16c-7,Thorough,complete and careful,,,,,,,,,,,,,,,,,0,Not started
+669,67,GM16b-5,Monotonous,dull and repetitive,,,,✓,,,,,,,,,,,,,0,In progress
+670,67,GM16b-6,Peculiar,strange; or belonging to one,,,,✓,,,,,,,,,,,,,0,In progress
+671,68,GM16b-7,Premeditate,plan beforehand,,,,✓,,,,,,,,,,,,,0,In progress
+672,68,GM16b-8,Profligate,recklessly wasteful,,,,✓,,,,,,,,,,,,,0,In progress
+673,68,GM16b-9,Reconcile,restore friendly relations; make consistent,,,,✓,,,,,,,,,,,,,0,In progress
+674,68,GM16c-1,Refine,improve by small changes,,,,✓,,,,,,,,,,,,,0,In progress
+675,68,GM16c-2,Relinquish,give up willingly,,,,✓,,,,,,,,,,,,,0,In progress
+676,68,GM16c-3,Ruminate,think deeply about,,,,✓,,,,,,,,,,,,,0,In progress
+677,68,GM16c-4,Skittish,nervous and easily scared,,,,✓,,,,,,,,,,,,,0,In progress
+678,68,GM16c-5,Superfluous,unnecessary; more than needed,,,,✓,,,,,,,,,,,,,0,In progress
+679,68,GM16c-6,Synoptic,giving a general summary,,,,✓,,,,,,,,,,,,,0,In progress
+680,68,GM16c-7,Thorough,complete and careful,,,,✓,,,,,,,,,,,,,0,In progress
 681,69,GM16c-8,Visionary,thinking about the future with imagination,,,,,,,,,,,,,,,,,0,Not started
 682,69,GM16c-9,Vociferous,loud and forceful in expressing opinions,,,,,,,,,,,,,,,,,0,Not started
 683,69,GM17a-1,Ascertain,find out for certain,,,,,,,,,,,,,,,,,0,Not started
