@@ -666,7 +666,7 @@
 665,67,GM16b-1,Immure,confine or imprison,,,,✓,,,,,,,,,,,,,0,In progress
 666,67,GM16b-2,Improvise,create without preparation,,,,✓,,,,,,,,,,,,,0,In progress
 667,67,GM16b-3,Inhibit,hinder or restrain,,,,✓,,,,,,,,,,,,,0,In progress
-668,67,GM16b-4,Inscrutable,impossible to understand or interpret,,,,,,,,,,,,,,,,,0,Not started
+668,67,GM16b-4,Inscrutable,impossible to understand or interpret,,,,✓,,,,,,,,,,,,,0,In progress
 669,67,GM16b-5,Monotonous,dull and repetitive,,,,✓,,,,,,,,,,,,,0,In progress
 670,67,GM16b-6,Peculiar,strange; or belonging to one,,,,✓,,,,,,,,,,,,,0,In progress
 671,68,GM16b-7,Premeditate,plan beforehand,,,,✓,,,,,,,,,,,,,0,In progress
@@ -679,9 +679,9 @@
 678,68,GM16c-5,Superfluous,unnecessary; more than needed,,,,✓,,,,,,,,,,,,,0,In progress
 679,68,GM16c-6,Synoptic,giving a general summary,,,,✓,,,,,,,,,,,,,0,In progress
 680,68,GM16c-7,Thorough,complete and careful,,,,✓,,,,,,,,,,,,,0,In progress
-681,69,GM16c-8,Visionary,thinking about the future with imagination,,,,,,,,,,,,,,,,,0,Not started
-682,69,GM16c-9,Vociferous,loud and forceful in expressing opinions,,,,,,,,,,,,,,,,,0,Not started
-683,69,GM17a-1,Ascertain,find out for certain,,,,,,,,,,,,,,,,,0,Not started
+681,69,GM16c-8,Visionary,thinking about the future with imagination,,,,✓,,,,,,,,,,,,,0,In progress
+682,69,GM16c-9,Vociferous,loud and forceful in expressing opinions,,,,✓,,,,,,,,,,,,,0,In progress
+683,69,GM17a-1,Ascertain,find out for certain,,,,✓,,,,,,,,,,,,,0,In progress
 684,69,GM17a-2,Assertive,confident and forceful,,,,,,,,,,,,,,,,,0,Not started
 685,69,GM17a-3,Bogus,fake; not genuine,,,,,,,,,,,,,,,,,0,Not started
 686,69,GM17a-4,Cataclysmic,violently destructive,,,,,,,,,,,,,,,,,0,Not started
