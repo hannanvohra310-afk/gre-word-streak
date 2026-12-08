@@ -611,42 +611,42 @@
 610,61,GM14b-5,Elitist,favoring a privileged few,,,,✓,,,,,,,,,,,,,0,In progress
 611,62,GM14b-6,Exacting,demanding great effort or skill,,,,✓,,,,,,,,,,,,,0,In progress
 612,62,GM14b-7,Flummoxed,completely bewildered,,,,✓,,,,,,,,,,,,,0,In progress
-613,62,GM14c-1,Fruitful,producing good results,,,,,,,,,,,,,,,,,0,Not started
+613,62,GM14c-1,Fruitful,producing good results,,,,✓,,,,,,,,,,,,,0,In progress
 614,62,GM14c-2,Inborn,present from birth; natural,,,,✓,,,,,,,,,,,,,0,In progress
 615,62,GM14c-3,Polymath,a person with wide-ranging knowledge,,,,✓,,,,,,,,,,,,,0,In progress
 616,62,GM14c-4,Reticent,not revealing one's thoughts readily,,,,✓,,,,,,,,,,,,,0,In progress
 617,62,GM14c-5,Stringent,strict and precise,,,,✓,,,,,,,,,,,,,0,In progress
-618,62,GM14c-6,Subservient,overly willing to obey others,,,,,,,,,,,,,,,,,0,Not started
-619,62,GM14c-7,Surreptitious,done secretly,,,,,,,,,,,,,,,,,0,Not started
-620,62,GM14d-1,Tantalizing,tempting but out of reach,,,,,,,,,,,,,,,,,0,Not started
-621,63,GM14d-2,Tantamount,equivalent in effect,,,,,,,,,,,,,,,,,0,Not started
-622,63,GM14d-3,Torpor,a state of sluggish inactivity,,,,,,,,,,,,,,,,,0,Not started
-623,63,GM14d-4,Trenchant,vigorous and incisive,,,,,,,,,,,,,,,,,0,Not started
-624,63,GM14d-5,Umbrage,offense or annoyance,,,,,,,,,,,,,,,,,0,Not started
-625,63,GM14d-6,Versatile,able to adapt to many functions,,,,,,,,,,,,,,,,,0,Not started
-626,63,GM14d-7,Wayward,difficult to control; unpredictable,,,,,,,,,,,,,,,,,0,Not started
-627,63,GM15a-1,Alienate,cause to feel isolated or estranged,,,,,,,,,,,,,,,,,0,Not started
-628,63,GM15a-2,Apathy,lack of interest or concern,,,,,,,,,,,,,,,,,0,Not started
-629,63,GM15a-3,Apropos,appropriate to the situation,,,,,,,,,,,,,,,,,0,Not started
-630,63,GM15a-4,Apt,suitable; fitting,,,,,,,,,,,,,,,,,0,Not started
-631,64,GM15a-5,Cloak,hide or disguise,,,,,,,,,,,,,,,,,0,Not started
-632,64,GM15a-6,Consensus,general agreement,,,,,,,,,,,,,,,,,0,Not started
-633,64,GM15a-7,Distort,twist the meaning or shape of,,,,,,,,,,,,,,,,,0,Not started
-634,64,GM15a-8,Divergent,tending to differ or move apart,,,,,,,,,,,,,,,,,0,Not started
-635,64,GM15b-1,Elated,extremely happy,,,,,,,,,,,,,,,,,0,Not started
-636,64,GM15b-2,Enchant,charm or delight,,,,,,,,,,,,,,,,,0,Not started
-637,64,GM15b-3,Entrenched,firmly established and hard to change,,,,,,,,,,,,,,,,,0,Not started
-638,64,GM15b-4,Exotic,strikingly foreign or unusual,,,,,,,,,,,,,,,,,0,Not started
-639,64,GM15b-5,Exploitative,taking unfair advantage of others,,,,,,,,,,,,,,,,,0,Not started
-640,64,GM15b-6,Foreseeable,able to be predicted,,,,,,,,,,,,,,,,,0,Not started
-641,65,GM15b-7,Forsake,abandon; give up,,,,,,,,,,,,,,,,,0,Not started
-642,65,GM15b-8,Gratify,give pleasure or satisfaction,,,,,,,,,,,,,,,,,0,Not started
-643,65,GM15c-1,Heed,pay careful attention to,,,,,,,,,,,,,,,,,0,Not started
-644,65,GM15c-2,Judicious,showing good judgment,,,,,,,,,,,,,,,,,0,Not started
-645,65,GM15c-3,Lucid,clear and easy to understand,,,,,,,,,,,,,,,,,0,Not started
-646,65,GM15c-4,Pertinent,relevant to the matter,,,,,,,,,,,,,,,,,0,Not started
-647,65,GM15c-5,Propriety,"correct, decent behavior",,,,,,,,,,,,,,,,,0,Not started
-648,65,GM15c-6,Scintillating,brilliantly lively and clever,,,,,,,,,,,,,,,,,0,Not started
+618,62,GM14c-6,Subservient,overly willing to obey others,,,,✓,,,,,,,,,,,,,0,In progress
+619,62,GM14c-7,Surreptitious,done secretly,,,,✓,,,,,,,,,,,,,0,In progress
+620,62,GM14d-1,Tantalizing,tempting but out of reach,,,,✓,,,,,,,,,,,,,0,In progress
+621,63,GM14d-2,Tantamount,equivalent in effect,,,,✓,,,,,,,,,,,,,0,In progress
+622,63,GM14d-3,Torpor,a state of sluggish inactivity,,,,✓,,,,,,,,,,,,,0,In progress
+623,63,GM14d-4,Trenchant,vigorous and incisive,,,,✓,,,,,,,,,,,,,0,In progress
+624,63,GM14d-5,Umbrage,offense or annoyance,,,,✓,,,,,,,,,,,,,0,In progress
+625,63,GM14d-6,Versatile,able to adapt to many functions,,,,✓,,,,,,,,,,,,,0,In progress
+626,63,GM14d-7,Wayward,difficult to control; unpredictable,,,,✓,,,,,,,,,,,,,0,In progress
+627,63,GM15a-1,Alienate,cause to feel isolated or estranged,,,,✓,,,,,,,,,,,,,0,In progress
+628,63,GM15a-2,Apathy,lack of interest or concern,,,,✓,,,,,,,,,,,,,0,In progress
+629,63,GM15a-3,Apropos,appropriate to the situation,,,,✓,,,,,,,,,,,,,0,In progress
+630,63,GM15a-4,Apt,suitable; fitting,,,,✓,,,,,,,,,,,,,0,In progress
+631,64,GM15a-5,Cloak,hide or disguise,,,,✓,,,,,,,,,,,,,0,In progress
+632,64,GM15a-6,Consensus,general agreement,,,,✓,,,,,,,,,,,,,0,In progress
+633,64,GM15a-7,Distort,twist the meaning or shape of,,,,✓,,,,,,,,,,,,,0,In progress
+634,64,GM15a-8,Divergent,tending to differ or move apart,,,,✓,,,,,,,,,,,,,0,In progress
+635,64,GM15b-1,Elated,extremely happy,,,,✓,,,,,,,,,,,,,0,In progress
+636,64,GM15b-2,Enchant,charm or delight,,,,✓,,,,,,,,,,,,,0,In progress
+637,64,GM15b-3,Entrenched,firmly established and hard to change,,,,✓,,,,,,,,,,,,,0,In progress
+638,64,GM15b-4,Exotic,strikingly foreign or unusual,,,,✓,,,,,,,,,,,,,0,In progress
+639,64,GM15b-5,Exploitative,taking unfair advantage of others,,,,✓,,,,,,,,,,,,,0,In progress
+640,64,GM15b-6,Foreseeable,able to be predicted,,,,✓,,,,,,,,,,,,,0,In progress
+641,65,GM15b-7,Forsake,abandon; give up,,,,✓,,,,,,,,,,,,,0,In progress
+642,65,GM15b-8,Gratify,give pleasure or satisfaction,,,,✓,,,,,,,,,,,,,0,In progress
+643,65,GM15c-1,Heed,pay careful attention to,,,,✓,,,,,,,,,,,,,0,In progress
+644,65,GM15c-2,Judicious,showing good judgment,,,,✓,,,,,,,,,,,,,0,In progress
+645,65,GM15c-3,Lucid,clear and easy to understand,,,,✓,,,,,,,,,,,,,0,In progress
+646,65,GM15c-4,Pertinent,relevant to the matter,,,,✓,,,,,,,,,,,,,0,In progress
+647,65,GM15c-5,Propriety,"correct, decent behavior",,,,✓,,,,,,,,,,,,,0,In progress
+648,65,GM15c-6,Scintillating,brilliantly lively and clever,,,,✓,,,,,,,,,,,,,0,In progress
 649,65,GM15c-7,Sensational,causing great excitement; lurid,,,,,,,,,,,,,,,,,0,Not started
 650,65,GM15c-8,Sophisticated,complex; worldly and refined,,,,,,,,,,,,,,,,,0,Not started
 651,66,GM15d-1,Strife,bitter conflict,,,,,,,,,,,,,,,,,0,Not started
