@@ -584,38 +584,38 @@
 583,59,GM13b-3,Extraneous,irrelevant or unrelated,,,,✓,,,,,,,,,,,,,0,In progress
 584,59,GM13b-4,Fervor,intense passion,,,,✓,,,,,,,,,,,,,0,In progress
 585,59,GM13b-5,Illusory,based on illusion; not real,,,,✓,,,,,,,,,,,,,0,In progress
-586,59,GM13b-6,Invidious,likely to cause resentment; unfair,,,,,,,,,,,,,,,,,0,Not started
-587,59,GM13b-7,Lethargic,sluggish and lacking energy,,,,,,,,,,,,,,,,,0,Not started
-588,59,GM13b-8,Metaphorical,symbolic rather than literal,,,,,,,,,,,,,,,,,0,Not started
-589,59,GM13b-9,Mimic,imitate closely,,,,,,,,,,,,,,,,,0,Not started
-590,59,GM13c-1,Numinous,having a mysterious spiritual quality,,,,,,,,,,,,,,,,,0,Not started
-591,60,GM13c-2,Obscure,not well known; unclear,,,,,,,,,,,,,,,,,0,Not started
-592,60,GM13c-3,Overt,done openly; not hidden,,,,,,,,,,,,,,,,,0,Not started
-593,60,GM13c-4,Pellucid,very clear; easy to understand,,,,,,,,,,,,,,,,,0,Not started
-594,60,GM13c-5,Perpetuate,make something continue indefinitely,,,,,,,,,,,,,,,,,0,Not started
-595,60,GM13c-6,Rational,based on reason and logic,,,,,,,,,,,,,,,,,0,Not started
-596,60,GM13c-7,Scathing,bitterly severe in criticism,,,,,,,,,,,,,,,,,0,Not started
-597,60,GM13c-8,Subtle,delicate; hard to notice,,,,,,,,,,,,,,,,,0,Not started
-598,60,GM13c-9,Superficial,existing only on the surface; shallow,,,,,,,,,,,,,,,,,0,Not started
-599,60,GM14a-1,Acquiesce,accept reluctantly without protest,,,,,,,,,,,,,,,,,0,Not started
-600,60,GM14a-2,Amend,make changes to improve,,,,,,,,,,,,,,,,,0,Not started
-601,61,GM14a-3,Animus,hostility or ill feeling,,,,,,,,,,,,,,,,,0,Not started
-602,61,GM14a-4,Apologist,a person who defends a controversial cause,,,,,,,,,,,,,,,,,0,Not started
-603,61,GM14a-5,Astringent,sharp and severe in manner,,,,,,,,,,,,,,,,,0,Not started
-604,61,GM14a-6,Collaborate,work jointly with others,,,,,,,,,,,,,,,,,0,Not started
-605,61,GM14a-7,Competent,having the needed skill,,,,,,,,,,,,,,,,,0,Not started
-606,61,GM14b-1,Correlate,have a mutual relationship,,,,,,,,,,,,,,,,,0,Not started
-607,61,GM14b-2,Dictate,state or order authoritatively,,,,,,,,,,,,,,,,,0,Not started
-608,61,GM14b-3,Discreet,careful to avoid embarrassment,,,,,,,,,,,,,,,,,0,Not started
-609,61,GM14b-4,Divorced,separated or cut off from,,,,,,,,,,,,,,,,,0,Not started
-610,61,GM14b-5,Elitist,favoring a privileged few,,,,,,,,,,,,,,,,,0,Not started
-611,62,GM14b-6,Exacting,demanding great effort or skill,,,,,,,,,,,,,,,,,0,Not started
-612,62,GM14b-7,Flummoxed,completely bewildered,,,,,,,,,,,,,,,,,0,Not started
+586,59,GM13b-6,Invidious,likely to cause resentment; unfair,,,,✓,,,,,,,,,,,,,0,In progress
+587,59,GM13b-7,Lethargic,sluggish and lacking energy,,,,✓,,,,,,,,,,,,,0,In progress
+588,59,GM13b-8,Metaphorical,symbolic rather than literal,,,,✓,,,,,,,,,,,,,0,In progress
+589,59,GM13b-9,Mimic,imitate closely,,,,✓,,,,,,,,,,,,,0,In progress
+590,59,GM13c-1,Numinous,having a mysterious spiritual quality,,,,✓,,,,,,,,,,,,,0,In progress
+591,60,GM13c-2,Obscure,not well known; unclear,,,,✓,,,,,,,,,,,,,0,In progress
+592,60,GM13c-3,Overt,done openly; not hidden,,,,✓,,,,,,,,,,,,,0,In progress
+593,60,GM13c-4,Pellucid,very clear; easy to understand,,,,✓,,,,,,,,,,,,,0,In progress
+594,60,GM13c-5,Perpetuate,make something continue indefinitely,,,,✓,,,,,,,,,,,,,0,In progress
+595,60,GM13c-6,Rational,based on reason and logic,,,,✓,,,,,,,,,,,,,0,In progress
+596,60,GM13c-7,Scathing,bitterly severe in criticism,,,,✓,,,,,,,,,,,,,0,In progress
+597,60,GM13c-8,Subtle,delicate; hard to notice,,,,✓,,,,,,,,,,,,,0,In progress
+598,60,GM13c-9,Superficial,existing only on the surface; shallow,,,,✓,,,,,,,,,,,,,0,In progress
+599,60,GM14a-1,Acquiesce,accept reluctantly without protest,,,,✓,,,,,,,,,,,,,0,In progress
+600,60,GM14a-2,Amend,make changes to improve,,,,✓,,,,,,,,,,,,,0,In progress
+601,61,GM14a-3,Animus,hostility or ill feeling,,,,✓,,,,,,,,,,,,,0,In progress
+602,61,GM14a-4,Apologist,a person who defends a controversial cause,,,,✓,,,,,,,,,,,,,0,In progress
+603,61,GM14a-5,Astringent,sharp and severe in manner,,,,✓,,,,,,,,,,,,,0,In progress
+604,61,GM14a-6,Collaborate,work jointly with others,,,,✓,,,,,,,,,,,,,0,In progress
+605,61,GM14a-7,Competent,having the needed skill,,,,✓,,,,,,,,,,,,,0,In progress
+606,61,GM14b-1,Correlate,have a mutual relationship,,,,✓,,,,,,,,,,,,,0,In progress
+607,61,GM14b-2,Dictate,state or order authoritatively,,,,✓,,,,,,,,,,,,,0,In progress
+608,61,GM14b-3,Discreet,careful to avoid embarrassment,,,,✓,,,,,,,,,,,,,0,In progress
+609,61,GM14b-4,Divorced,separated or cut off from,,,,✓,,,,,,,,,,,,,0,In progress
+610,61,GM14b-5,Elitist,favoring a privileged few,,,,✓,,,,,,,,,,,,,0,In progress
+611,62,GM14b-6,Exacting,demanding great effort or skill,,,,✓,,,,,,,,,,,,,0,In progress
+612,62,GM14b-7,Flummoxed,completely bewildered,,,,✓,,,,,,,,,,,,,0,In progress
 613,62,GM14c-1,Fruitful,producing good results,,,,,,,,,,,,,,,,,0,Not started
-614,62,GM14c-2,Inborn,present from birth; natural,,,,,,,,,,,,,,,,,0,Not started
-615,62,GM14c-3,Polymath,a person with wide-ranging knowledge,,,,,,,,,,,,,,,,,0,Not started
-616,62,GM14c-4,Reticent,not revealing one's thoughts readily,,,,,,,,,,,,,,,,,0,Not started
-617,62,GM14c-5,Stringent,strict and precise,,,,,,,,,,,,,,,,,0,Not started
+614,62,GM14c-2,Inborn,present from birth; natural,,,,✓,,,,,,,,,,,,,0,In progress
+615,62,GM14c-3,Polymath,a person with wide-ranging knowledge,,,,✓,,,,,,,,,,,,,0,In progress
+616,62,GM14c-4,Reticent,not revealing one's thoughts readily,,,,✓,,,,,,,,,,,,,0,In progress
+617,62,GM14c-5,Stringent,strict and precise,,,,✓,,,,,,,,,,,,,0,In progress
 618,62,GM14c-6,Subservient,overly willing to obey others,,,,,,,,,,,,,,,,,0,Not started
 619,62,GM14c-7,Surreptitious,done secretly,,,,,,,,,,,,,,,,,0,Not started
 620,62,GM14d-1,Tantalizing,tempting but out of reach,,,,,,,,,,,,,,,,,0,Not started
