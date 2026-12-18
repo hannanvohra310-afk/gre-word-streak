@@ -519,7 +519,8 @@ function rStats(){
   <div class="sect"><h3>Words you keep missing</h3>${weak.length?`<ul class="miss">${weak.map(w=>`<li><b class="serif">${esc(w.w)}</b> · missed ${S.p[w.id][4]}× — ${esc(w.m)}</li>`).join('')}</ul>`:'<p class="sub">None yet. Mistakes from your rounds will show up here.</p>'}</div>
   <div class="sect"><h3>Settings</h3>
   <p class="note">Changing the date only changes how many new words you get each day from tomorrow on.</p>
-  <button class="btn ghost" data-act="reset" style="margin-top:8px">Reset all progress</button></div>`;
+  <button class="btn ghost" data-act="reset" style="margin-top:8px">Reset all progress</button>
+  <p class="note" style="margin-top:14px">App version: daily 10-word plan (v85)</p></div>`;
 }
 
 /* ---------- learn ---------- */
@@ -1100,6 +1101,6 @@ document.addEventListener('keydown',e=>{
 })();
 }
 </script>
-<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})</script>
+<script>if('serviceWorker' in navigator){const had=!!navigator.serviceWorker.controller;let done=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&!done){done=true;location.reload()}});navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>r.update()).catch(()=>{})}</script>
 </body>
 </html>
