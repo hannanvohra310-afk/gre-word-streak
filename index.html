@@ -259,7 +259,6 @@ textarea{width:100%;min-height:96px;padding:12px;border:2px solid var(--line);bo
 .reel.has-panel .rhead{padding-right:16px}
 .reel.has-panel .panel{padding-right:12px}
 .panel .pic .art{width:min(46vw,220px);height:min(46vw,220px);animation:none!important;transform:none!important}
-.panel .pic .soon{position:absolute;bottom:12px;left:0;right:0;text-align:center;font:600 12px/1.2 system-ui,sans-serif;color:#8a7f72;letter-spacing:.02em}
 .panel .bubble,.lbub{position:relative;top:auto;left:auto;max-width:100%;align-self:stretch;margin:0 0 16px;font-size:16px}
 .panel .bubble::after,.lbub::after{left:34px;right:auto}
 .panel .bubble::before,.lbub::before{left:37px;right:auto}
@@ -459,7 +458,7 @@ function rToday(){
   <div class="steps">
     ${bw.length?st(d.learnDone,1,`Learn ${bw.length} new words`,'Meaning, a sentence, and the group they belong to. Ends with a quick check.',d.learnDone?'Review again':'Start learning','learn'):''}
   </div>
-  <div class="step" style="margin-top:12px;background:linear-gradient(120deg,var(--red),#5a0c1f);color:#fff;border:0"><span class="n" style="background:rgba(255,255,255,.18);color:#fff">▶</span><div><h3>Word reels</h3><p style="color:#fff;opacity:.85">Your words on repeat, each in 4 real-life scenarios with a voice. Double-tap a word you know.${d.reels?` · ${d.reels} watched today`:''}</p></div><button class="btn hi" data-act="reels">Open reels</button></div>
+  <div class="step" style="margin-top:12px;background:linear-gradient(120deg,var(--red),#5a0c1f);color:#fff;border:0"><span class="n" style="background:rgba(255,255,255,.18);color:#fff">▶</span><div><h3>Word reels</h3><p style="color:#fff;opacity:.85">Your voiced words on repeat: the comic, real-life sentences and quick quizzes. Double-tap a word you know.${d.reels?` · ${d.reels} watched today`:''}</p></div><button class="btn hi" data-act="reels">Open reels</button></div>
   ${d.learnDone&&!finished?`<p class="note">Got time? <button class="btn ghost" data-act="ahead" style="min-height:38px;padding:6px 12px">Learn the next set early</button></p>`:''}`;
 }
 function rWords(){
@@ -960,22 +959,31 @@ const dots=()=>Array.from({length:7},()=>`<span class="dot" style="left:${Math.r
 function rqMeter(e){return `<div class="rmeter" title="How well this word is sticking">${Array.from({length:RQ_DONE},(_,i)=>`<i class="${i<e.st?'on':''}"></i>`).join('')}<span>seen ${e.n}×</span></div>`}
 function reelHTML(){
   const id=rqPick(),w=byId[id],e=rqS()[id];exWant(w);
-  if(!e.v)e.v=[...(w.au?[-1]:[]),...shuffle([...(w.sa||[])])];
-  const slot=e.v.length?e.v[e.n%e.v.length]:(e.n===0?-1:e.o[(e.n-1)%4]);
-  let kind=slot===-1?'word':'scene',card=null;
-  if(kind==='scene'){const c=exCards(w);card=c?{...c[slot],ci:slot}:null;if(!card){if(w.au)kind='word';else card={tag:'Example',s:w.s,ci:-1}}}
-  if(kind==='blank'&&!blankIn(w,card.s))kind='scene';
-  e.st++;if(e.st>=RQ_DONE){S.rn+=0;e.due=S.rn+RQ_BACK}
+  /* rotation: -1 = the voiced comic reel, 0-3 = recorded scenario reels, -2 = the word's example sentence over its comic */
+  if(!e.v||e.vk!==2){e.v=[...(w.au?[-1]:[]),...shuffle([...(w.sa||[])])];if(e.v.length<2&&w.s)e.v.push(-2);e.vk=2}
+  let kind,card=null;
+  const sents=()=>{const c=exCards(w);return c?c.map((x,i)=>({...x,ci:i})):[{tag:'Example',s:w.s,ci:-1}]};
+  if(e.n>=2&&e.n%3===2){ /* every third view after the first two: a quick quiz instead of another watch */
+    const ok=sents().filter(x=>blankIn(w,x.s));
+    if(ok.length){kind='blank';card=pick(ok)}else{kind='quiz';card=pick(sents())}
+  }else{
+    const slot=e.v.length?e.v[e.n%e.v.length]:(e.n===0?-1:e.o[(e.n-1)%4]);
+    kind=slot===-1?'word':'scene';
+    if(slot===-2)card={tag:'Example',s:w.s,ci:-1};
+    else if(kind==='scene'){const c=exCards(w);card=c?{...c[slot],ci:slot}:null;if(!card){if(w.au)kind='word';else card={tag:'Example',s:w.s,ci:-1}}}
+  }
+  const quiz=kind==='blank'||kind==='quiz';
+  if(!quiz){e.st++;if(e.st>=RQ_DONE)e.due=S.rn+RQ_BACK}
   rqShown(id);
   const p=S.p[w.id];
   const head=`<section class="reel" data-w="${w.id}" data-k="${kind}" style="--h:${hue(w)}"><div class="rbg"></div>${dots()}`;
   const chips=`<div class="rchips"><span>${POS[w.p]||''}</span><span>${w.t===1?'positive':w.t===-1?'negative':'neutral'}</span>${!p?(ensureDay().batch.includes(w.id)?'<span>new today</span>':'<span>coming up</span>'):''}</div>`;
   const rail=`<div class="rail"><button data-r="like" aria-label="I know this word"><i>${ICON.heart}</i>Know it</button><button data-r="hard" aria-label="Mark as hard"><i>${ICON.flag}</i>Hard</button>${reel.tts?`<button data-r="say" aria-label="Pronounce"><i>${ICON.spk}</i>Say it</button>`:''}</div>`;
   const meter=rqMeter(e);
-  if(kind==='word')return head.replace('class="reel"','class="reel has-panel"')+`<div class="rhead"><p class="rw">${esc(w.w)}</p><p class="rmn">${esc(w.m)}</p></div><div class="panel">${w.say?`<div class="bubble m-${w.mood||'calm'}">${sayHTML(w)}</div>`:''}<div class="pic${w.img?'':' noimg'}">${picHTML(w)}${w.img?'':'<span class="soon">Comic coming soon</span>'}</div></div>${rail}</section>`;
+  if(kind==='word')return head.replace('class="reel"','class="reel has-panel"')+`<div class="rhead"><p class="rw">${esc(w.w)}</p><p class="rmn">${esc(w.m)}</p></div><div class="panel">${w.say?`<div class="bubble m-${w.mood||'calm'}">${sayHTML(w)}</div>`:''}<div class="pic${w.img?'':' noimg'}">${picHTML(w)}</div></div>${rail}</section>`;
   const tag=`<span class="rtag">${esc(card.tag)}</span>`;
   if(kind==='scene'){const has=w.si?.includes(card.ci);const cap=!(/overheard|said|dialogue/i.test(card.tag)||/^["“]/.test(card.s));
-    return head.replace('data-k="scene"',`data-k="scene" data-say="${esc(card.s)}" data-ci="${card.ci}"`).replace('class="reel"','class="reel has-panel"')+`<div class="rhead"><p class="rw">${esc(w.w)}</p><p class="rmn">${esc(w.m)}</p></div><div class="panel"><div class="bubble${cap?' cap':''}">${hiIn(w,card.s)}</div><div class="pic${has?'':' noimg'}">${has?`<img alt="" src="img/sc/${w.id}-${card.ci}.webp" loading="lazy">`:art(w)+'<span class="soon">Comic coming soon</span>'}</div></div>${rail}</section>`}
+    return head.replace('data-k="scene"',`data-k="scene" data-say="${esc(card.s)}" data-ci="${card.ci}"`).replace('class="reel"','class="reel has-panel"')+`<div class="rhead"><p class="rw">${esc(w.w)}</p><p class="rmn">${esc(w.m)}</p></div><div class="panel"><div class="bubble${cap?' cap':''}">${hiIn(w,card.s)}</div><div class="pic${has||w.img?'':' noimg'}">${has?`<img alt="" src="img/sc/${w.id}-${card.ci}.webp" loading="lazy">`:picHTML(w)}</div></div>${rail}</section>`}
   if(kind==='blank'){const o=shuffle([{t:w.w.split('/')[0].trim(),ok:1},...others(w,3,W,'w').map(x=>({t:x.w.split('/')[0].trim()}))]);
     return head+art(w,1)+`<div class="rq"><p class="rk">${tag} Which word fits?</p><p class="rbig">${blankIn(w,card.s)}</p>${o.map(x=>`<button class="ro" data-ok="${x.ok?1:0}">${esc(x.t)}</button>`).join('')}${meter}</div></section>`}
   const o=shuffle([{t:w.m,ok:1},...others(w,3,W,'m').map(x=>({t:x.m}))]);
@@ -988,7 +996,7 @@ function openReels(){
   const R=$('#reels');R.hidden=false;document.body.classList.add('reels-on');document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.v==='reels'));document.body.style.overflow='hidden';$('#rXp').textContent=ensureDay().reelXp||0;
   if(!reel.obs)reel.obs=new IntersectionObserver(es=>{for(const e of es){e.target.classList.toggle('on',e.isIntersecting);if(e.isIntersecting)setTimeout(()=>{if(e.target.classList.contains('on'))voLoop(e.target)},350);else if(VO.cur===e.target)voStop();
     if(e.isIntersecting){const all=[...$('#rfeed').children];if(all.indexOf(e.target)>all.length-3)reelAppend();
-      const el=e.target;clearTimeout(el._t);el._t=setTimeout(()=>{if(!el.classList.contains('on')||el.dataset.seen)return;el.dataset.seen=1;const d=ensureDay();d.reels=(d.reels||0)+1;if(el.dataset.k!=='quiz')reelXp(1)},1500)}}},{root:$('#rfeed'),threshold:.6});
+      const el=e.target;clearTimeout(el._t);el._t=setTimeout(()=>{if(!el.classList.contains('on')||el.dataset.seen)return;el.dataset.seen=1;const d=ensureDay();d.reels=(d.reels||0)+1;if(el.dataset.k!=='quiz'&&el.dataset.k!=='blank')reelXp(1)},1500)}}},{root:$('#rfeed'),threshold:.6});
   if(!$('#rfeed').children.length){rqWarm();reelAppend(3)}
   $('#rfeed').focus?.();
 }
