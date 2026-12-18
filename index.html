@@ -168,6 +168,11 @@ h3{font-size:18px;margin:0 0 4px}
 .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--mute)}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
 .sect{margin-top:30px}
+.tally{display:flex;height:16px;border-radius:8px;overflow:hidden;background:var(--soft);margin:10px 0 8px}.tally i{display:block;height:100%}
+.tally .t3{background:var(--ok)}.tally .t2{background:color-mix(in srgb,var(--ok) 55%,var(--soft))}.tally .t1{background:var(--hi)}
+.tw{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:6px}.tw li{display:flex;align-items:center;gap:10px;background:var(--soft);border-radius:10px;padding:8px 12px}
+.tw .wd{font-weight:700;min-width:7em}.tw .mn{flex:1;font-size:14px;color:var(--mute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cal span b{display:block;font-size:9px;font-weight:700;line-height:1;opacity:.8}
 .row2{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .row2 input[type=date]{padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--page);min-height:44px}
 textarea{width:100%;min-height:96px;padding:12px;border:2px solid var(--line);border-radius:12px;background:var(--page);font-size:17px;resize:vertical}
@@ -389,18 +394,19 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 const learned=id=>!!S.p[id];
 const learnedWords=()=>W.filter(w=>learned(w.id));
 function daysLeft(){return Math.max(1,idx(S.end)-idx(today())+1)}
+/* Daily plan: each day unlocks DAILY new words. Unlocked = every word from today's and earlier days' sets, plus anything learned.
+   Reels and quizzes only ever use unlocked words, so day 1 is 10 words, day 2 is 20, day 3 is 30, and so on. */
+const ready=w=>!!(w.img&&w.au); // has a first-look comic and a voice
+function batched(upTo){const b=new Set();for(const [k,d] of Object.entries(S.days))if(!upTo||k<=upTo)for(const id of d.batch)b.add(id);return b}
+function unlockedIds(){const u=batched(today());for(const id of Object.keys(S.p))u.add(id);return u}
+const unlockedWords=()=>{const u=unlockedIds();return W.filter(w=>u.has(w.id))};
+function nextBatch(n){const inB=batched(),out=[];
+  const fresh=W.filter(w=>!learned(w.id)&&!inB.has(w.id));
+  for(const w of [...fresh.filter(ready),...fresh.filter(w=>!ready(w))]){if(out.length>=n)break;out.push(w.id)}
+  return out}
 function ensureDay(k=today()){
   if(S.days[k])return S.days[k];
-  const rem=W.filter(w=>!learned(w.id));
-  const N=DAILY;
-  const batch=[];
-  for(const g of Object.keys(G)){
-    const ws=G[g].words.filter(w=>!learned(w.id));
-    if(!ws.length)continue;
-    if(batch.length&&batch.length+ws.length>N*1.6)break;
-    batch.push(...ws.map(w=>w.id));
-    if(batch.length>=N)break;
-  }
+  const batch=nextBatch(DAILY);
   S.days[k]={batch,rounds:0,best:0,xp:0,learnDone:batch.length===0};
   save();return S.days[k];
 }
@@ -450,15 +456,16 @@ function render(){
 function rToday(){
   const d=ensureDay(),bw=d.batch.map(id=>byId[id]).filter(Boolean);
   const pool=learnedWords().length,due=learnedWords().filter(w=>S.p[w.id][1]<=idx(today())).length;
-  const finished=W.length&&pool===W.length;
+  const finished=W.length&&pool===W.length,un=unlockedWords().length;
   const st=(done,n,title,desc,btn,act,dis)=>`<div class="step ${done?'done':''}"><span class="n">${done?'✓':n}</span><div><h3>${title}</h3><p>${desc}</p></div><button class="btn ${done?'ghost':''}" data-act="${act}" ${dis?'disabled':''}>${btn}</button></div>`;
   $('#view').innerHTML=`
   <h2>${dayDone(d)?'Today is done. Streak kept.':finished?'Every word learned. Keep it sharp.':'Today’s plan'}</h2>
-  <p class="sub">${bw.length?`${bw.length} new words today, then watch them come back again and again in Reels.`:'No new words due today. Watch Reels to keep them fresh.'}</p>
+  <p class="sub">${bw.length?`${bw.length} new words today. Reels and quizzes use only your ${un} unlocked words, so they keep coming back.`:'No new words due today. Watch Reels to keep them fresh.'}</p>
   <div class="steps">
     ${bw.length?st(d.learnDone,1,`Learn ${bw.length} new words`,'Meaning, a sentence, and the group they belong to. Ends with a quick check.',d.learnDone?'Review again':'Start learning','learn'):''}
+    ${un?st(false,bw.length?2:1,`Quiz on your ${un} word${un===1?'':'s'}`,`${un===bw.length?'Just today’s words.':`Today’s ${bw.length} plus every word from earlier days.`} Play as many rounds as you like${d.rounds?` · ${d.rounds} played today, best ${d.best}%`:''}.`,d.rounds?'Play again':'Start quiz','play',bw.length&&!d.learnDone):''}
   </div>
-  <div class="step" style="margin-top:12px;background:linear-gradient(120deg,var(--red),#5a0c1f);color:#fff;border:0"><span class="n" style="background:rgba(255,255,255,.18);color:#fff">▶</span><div><h3>Word reels</h3><p style="color:#fff;opacity:.85">Your voiced words on repeat: the comic, real-life sentences and quick quizzes. Double-tap a word you know.${d.reels?` · ${d.reels} watched today`:''}</p></div><button class="btn hi" data-act="reels">Open reels</button></div>
+  <div class="step" style="margin-top:12px;background:linear-gradient(120deg,var(--red),#5a0c1f);color:#fff;border:0"><span class="n" style="background:rgba(255,255,255,.18);color:#fff">▶</span><div><h3>Word reels</h3><p style="color:#fff;opacity:.85">Your ${un} unlocked words on repeat: the comic, real-life sentences and quick quizzes. Double-tap a word you know.${d.reels?` · ${d.reels} watched today`:''}</p></div><button class="btn hi" data-act="reels">Open reels</button></div>
   ${d.learnDone&&!finished?`<p class="note">Got time? <button class="btn ghost" data-act="ahead" style="min-height:38px;padding:6px 12px">Learn the next set early</button></p>`:''}`;
 }
 function rWords(){
@@ -486,10 +493,18 @@ function rStats(){
   const lead=(s0.getDay()+6)%7;for(let i=0;i<lead;i++)cells+='<span style="background:none"></span>';
   for(let d=new Date(s0);d<=e;d.setDate(d.getDate()+1)){const k=keyOf(d),dd=S.days[k],past=idx(k)<t;
     const c=dayDone(dd)?'c2':dd&&(dd.rounds||dd.learnDone)?'c1':past?'c0':'';
-    cells+=`<span class="${c} ${k===today()?'today':''}" title="${k}">${d.getDate()===1?d.toLocaleDateString('en-IN',{month:'short'}):d.getDate()}</span>`}
-  const remaining=W.length-L.length;
+    const nb=dd?dd.batch.length:0;
+    cells+=`<span class="${c} ${k===today()?'today':''}" title="${k}${nb?` · ${nb} new words`:''}">${d.getDate()===1?d.toLocaleDateString('en-IN',{month:'short'}):d.getDate()}${nb?`<b>+${nb}</b>`:''}</span>`}
+  const remaining=W.length-L.length,U=unlockedWords(),td=ensureDay(),tw=td.batch.map(id=>byId[id]).filter(Boolean);
+  const nM=mastered,nL=L.length-mastered,nU=U.filter(w=>!learned(w.id)).length,pc=n=>(U.length?n/U.length*100:0).toFixed(2)+'%';
+  const nDays=Object.values(S.days).filter(x=>x.batch.length).length;
   $('#view').innerHTML=`<h2>${remaining?`${DAILY} new words a day · done by ${parseKey(S.end).toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'})}`:'Plan complete'}</h2>
   <p class="sub">${remaining} words left · ${daysLeft()} days to go · ${esc(syncNote)}</p>
+  <div class="sect"><h3>Today’s words</h3>${tw.length?`<ul class="tw">${tw.map(w=>{const p=S.p[w.id];return `<li><span class="wd serif">${esc(w.w)}</span><span class="mn">${esc(w.m)}</span><span class="lvl ${p?'':'new'}" title="${p?'Level '+p[0]+' of 5':'Not learned yet'}">${[1,2,3,4,5].map(i=>`<i class="${p&&p[0]>=i?'on':''}"></i>`).join('')}</span></li>`}).join('')}</ul>`:'<p class="sub">No new words today.</p>'}</div>
+  <div class="sect"><h3>Word tally · ${U.length} words unlocked</h3>
+  <div class="tally" role="img" aria-label="${nM} mastered, ${nL} learned, ${nU} unlocked but not learned yet"><i class="t3" style="width:${pc(nM)}"></i><i class="t2" style="width:${pc(nL)}"></i><i class="t1" style="width:${pc(nU)}"></i></div>
+  <div class="legend"><span><i style="background:var(--ok)"></i>${nM} mastered</span><span><i style="background:color-mix(in srgb,var(--ok) 55%,var(--soft))"></i>${nL} learned</span><span><i style="background:var(--hi)"></i>${nU} to learn</span></div>
+  <p class="note" style="margin-top:6px">Day ${nDays} · ${DAILY} new words a day · ${W.length-U.length} words still locked</p></div>
   <div class="grid3">
     <div class="kpi"><b>${streak()}</b><span>day streak (best ${Math.max(S.bestStreak,streak())})</span></div>
     <div class="kpi"><b>${seen?Math.round(right/seen*100):0}%</b><span>accuracy</span></div>
@@ -573,9 +588,10 @@ function makeQ(w,pool,mode){NO=mode==='check'?4:5;
   for(const k of order.concat(['meaning'])){const q=B[k](w,pool);if(q)return q}
 }
 function buildRound(){
-  const pool=learnedWords(),t=idx(today()),d=ensureDay(),tb=new Set(d.batch);
+  const pool=unlockedWords(),t=idx(today()),d=ensureDay(),tb=new Set(d.batch);
   const R=Math.min(20,Math.max(10,pool.length));
-  const pr=w=>{const p=S.p[w.id];return(tb.has(w.id)?5:0)+(p[1]<=t?4:0)+(5-p[0])+p[4]*.6+Math.random()*2.5};
+  /* favour today's words, due and weak words, and words quizzed least so far */
+  const pr=w=>{const p=S.p[w.id]||[0,t,0,0,0];return(tb.has(w.id)?4:0)+(p[1]<=t?3:0)+(5-p[0])+p[4]*.6-Math.min(p[2],12)*.25+Math.random()*2.5};
   const ranked=pool.map(w=>[pr(w),w]).sort((a,b)=>b[0]-a[0]).map(x=>x[1]);
   const pickW=[];while(pickW.length<R)pickW.push(...ranked.slice(0,R-pickW.length));
   let list=shuffle(pickW);
@@ -901,31 +917,33 @@ let reel={n:0,obs:null,tts:null,last:null};
 /* ---------- Reels engine: a few words at a time, each repeated many times in different scenarios ----------
    Each word in play has an entry in S.rq: {st: solid exposures, n: times shown, due: reel number when it may return, o: shuffled order of its 4 scenarios}.
    S.rn counts reels shown. A word graduates after RQ_DONE solid exposures; the set in play grows as words graduate. */
-const RQ_GAP=[2,2,3,4,5,6,8,10,12],RQ_DONE=8,RQ_BACK=60;
+const RQ_GAP=[2,2,3,4,5,6,8,10,12],RQ_DONE=8;
+const rqBack=()=>Math.max(6,Math.min(60,unlockedIds().size)); /* words that have stuck return after about one pass through the unlocked set */
 const FMT=['scene'];
 const EX={mem:{},q:[],busy:false,pause:0,LS:'gre-ex-v1'};
 try{Object.assign(EX.mem,JSON.parse(localStorage.getItem(EX.LS)||'{}'))}catch(e){}
 function rqS(){S.rq=S.rq||{};S.rn=S.rn||0;return S.rq}
-function rqCap(){return ensureDay().batch.length+DAILY} // today's new words + the previous day's words
 const voiced=w=>!!(w&&(w.au||w.sa?.length)); // only words with ElevenLabs audio go into Reels
 function rqNext(){const q=rqS(),d=ensureDay(),t=idx(today()),seen=new Set(Object.keys(q)),ok=w=>w&&!seen.has(w.id)&&voiced(w);
   for(const id of d.batch)if(ok(byId[id]))return byId[id];
   const prev=Object.keys(S.days).filter(k=>k<today()).sort().reverse();for(const k of prev)for(const id of S.days[k].batch)if(ok(byId[id]))return byId[id];
   const due=W.find(w=>ok(w)&&S.p[w.id]&&S.p[w.id][1]<=t);if(due)return due;
-  const lrn=W.find(w=>ok(w)&&learned(w.id));if(lrn)return lrn;
-  return W.find(ok)||null}
-function rqPick(){const q=rqS(),rn=S.rn;for(const id of Object.keys(q))if(!voiced(byId[id]))delete q[id];const act=Object.entries(q).filter(([,e])=>e.st<RQ_DONE);
-  const ready=act.filter(([id,e])=>e.due<=rn&&id!==reel.last).sort((a,b)=>a[1].due-b[1].due);
-  if(ready.length)return pick(ready.slice(0,4))[0];
-  if(act.length<rqCap()){const w=rqNext();if(w){q[w.id]={st:0,n:0,due:rn,o:shuffle([0,1,2,3])};return w.id}}
-  const back=Object.entries(q).filter(([id,e])=>e.st>=RQ_DONE&&e.due<=rn&&id!==reel.last).sort((a,b)=>a[1].due-b[1].due)[0];
-  if(back){back[1].st=RQ_DONE-3;return back[0]}
-  const soon=act.filter(([id])=>id!==reel.last).sort((a,b)=>a[1].due-b[1].due)[0]||act[0];
+  return W.find(w=>ok(w)&&learned(w.id))||null}
+function rqPick(){const q=rqS(),rn=S.rn,u=unlockedIds();for(const id of Object.keys(q))if(!voiced(byId[id])||!u.has(id))delete q[id];
+  const add=w=>{q[w.id]={st:0,n:0,due:rn,o:shuffle([0,1,2,3])};return w.id};
+  const act=Object.entries(q).filter(([,e])=>e.st<RQ_DONE);
+  /* keep up to DAILY words in active learning; new unlocked words join as soon as there is room */
+  if(act.length<DAILY){const w=rqNext();if(w)return add(w)}
+  /* anything due, learning or already stuck, oldest first, so every unlocked word keeps coming round */
+  const ready=Object.entries(q).filter(([id,e])=>e.due<=rn&&id!==reel.last).sort((a,b)=>a[1].due-b[1].due);
+  if(ready.length)return pick(ready.slice(0,3))[0];
+  const w=rqNext();if(w)return add(w);
+  const soon=Object.entries(q).filter(([id])=>id!==reel.last).sort((a,b)=>a[1].due-b[1].due)[0]||Object.entries(q)[0];
   if(soon)return soon[0];
-  const w=rqNext()||pick(W.filter(voiced).length?W.filter(voiced):W);q[w.id]=q[w.id]||{st:0,n:0,due:rn,o:shuffle([0,1,2,3])};return w.id}
-function rqShown(id){const e=rqS()[id];S.rn++;e.n++;e.due=e.st>=RQ_DONE?S.rn+RQ_BACK:S.rn+RQ_GAP[Math.min(e.st,RQ_GAP.length-1)]+Math.floor(Math.random()*3);reel.last=id;save()}
+  const f=pick(W.filter(voiced).length?W.filter(voiced):W);q[f.id]=q[f.id]||{st:0,n:0,due:rn,o:shuffle([0,1,2,3])};return f.id}
+function rqShown(id){const e=rqS()[id];S.rn++;e.n++;e.due=e.st>=RQ_DONE?S.rn+rqBack():S.rn+RQ_GAP[Math.min(e.st,RQ_GAP.length-1)]+Math.floor(Math.random()*3);reel.last=id;save()}
 function rqGrade(id,ok,strong){const e=rqS()[id];if(!e)return;
-  if(ok){e.st+=strong?2:1;if(e.st>=RQ_DONE){e.due=S.rn+RQ_BACK;toast(`${byId[id].w} is sticking. It will come back later.`)}else e.due=S.rn+RQ_GAP[Math.min(e.st,RQ_GAP.length-1)]}
+  if(ok){e.st+=strong?2:1;if(e.st>=RQ_DONE){e.due=S.rn+rqBack();toast(`${byId[id].w} is sticking. It will come back later.`)}else e.due=S.rn+RQ_GAP[Math.min(e.st,RQ_GAP.length-1)]}
   else{e.st=Math.max(0,e.st-2);e.due=S.rn+1}
   save();rqWarm()}
 /* scenario cards: 4 fresh real-life sentences per word, written once by Claude and kept */
@@ -973,7 +991,7 @@ function reelHTML(){
     else if(kind==='scene'){const c=exCards(w);card=c?{...c[slot],ci:slot}:null;if(!card){if(w.au)kind='word';else card={tag:'Example',s:w.s,ci:-1}}}
   }
   const quiz=kind==='blank'||kind==='quiz';
-  if(!quiz){e.st++;if(e.st>=RQ_DONE)e.due=S.rn+RQ_BACK}
+  if(!quiz){e.st++;if(e.st>=RQ_DONE)e.due=S.rn+rqBack()}
   rqShown(id);
   const p=S.p[w.id];
   const head=`<section class="reel" data-w="${w.id}" data-k="${kind}" style="--h:${hue(w)}"><div class="rbg"></div>${dots()}`;
@@ -1037,7 +1055,7 @@ function act(a){
   if(a==='arena')return startArena();
   if(a==='acheck')return arenaCheck();
   if(a==='anext'){s.i++;s.ans=null;s.sel=[];s.t0=Date.now();if(s.i>=s.qs.length)arenaEnd();return rArena()}
-  if(a==='ahead'){const rem=W.filter(w=>!learned(w.id));const N=Math.max(4,Math.ceil(rem.length/daysLeft()));const ids=[];for(const g of Object.keys(G)){const ws=G[g].words.filter(w=>!learned(w.id));if(!ws.length)continue;if(ids.length&&ids.length+ws.length>N*1.6)break;ids.push(...ws.map(w=>w.id));if(ids.length>=N)break}
+  if(a==='ahead'){const ids=nextBatch(DAILY).filter(id=>!d.batch.includes(id));if(!ids.length)return;
     d.batch.push(...ids);d.learnDone=false;save();return startLearn(ids)}
   if(a==='prev'){s.i--;return rLearn()}
   if(a==='next'){if(s.i<s.ids.length-1){s.i++;return rLearn()}return startCheck(s.ids)}
