@@ -1061,14 +1061,14 @@
 1060,106,GM30c-6,Stolid,calm and showing little emotion,,,,✓,,,,,,,,,,,,,0,In progress
 1061,107,GM30c-7,Temerity,reckless boldness,,,,✓,,,,,,,,,,,,,0,In progress
 1062,107,GM30c-8,Tenuous,very weak or slight,,,,✓,,,,,,,,,,,,,0,In progress
-1063,107,GM30c-9,Verve,vigor and enthusiasm,,,,,,,,,,,,,,,,,0,Not started
-1064,107,GM31a-1,Abrogate,repeal or abolish a law,,,,,,,,,,,,,,,,,0,Not started
-1065,107,GM31a-2,Apprise,inform,,,,,,,,,,,,,,,,,0,Not started
-1066,107,GM31a-3,Beguile,"charm, sometimes deceptively",,,,,,,,,,,,,,,,,0,Not started
-1067,107,GM31a-4,Boon,a helpful benefit,,,,,,,,,,,,,,,,,0,Not started
-1068,107,GM31a-5,Callous,insensitive and cruel,,,,,,,,,,,,,,,,,0,Not started
-1069,107,GM31a-6,Coddle,treat too indulgently,,,,,,,,,,,,,,,,,0,Not started
-1070,107,GM31a-7,Crescendo,a gradual increase to a peak,,,,,,,,,,,,,,,,,0,Not started
+1063,107,GM30c-9,Verve,vigor and enthusiasm,,,,✓,,,,,,,,,,,,,0,In progress
+1064,107,GM31a-1,Abrogate,repeal or abolish a law,,,,✓,,,,,,,,,,,,,0,In progress
+1065,107,GM31a-2,Apprise,inform,,,,✓,,,,,,,,,,,,,0,In progress
+1066,107,GM31a-3,Beguile,"charm, sometimes deceptively",,,,✓,,,,,,,,,,,,,0,In progress
+1067,107,GM31a-4,Boon,a helpful benefit,,,,✓,,,,,,,,,,,,,0,In progress
+1068,107,GM31a-5,Callous,insensitive and cruel,,,,✓,,,,,,,,,,,,,0,In progress
+1069,107,GM31a-6,Coddle,treat too indulgently,,,,✓,,,,,,,,,,,,,0,In progress
+1070,107,GM31a-7,Crescendo,a gradual increase to a peak,,,,✓,,,,,,,,,,,,,0,In progress
 1071,108,GM31b-1,Extenuating,making a fault seem less serious,,,,,,,,,,,,,,,,,0,Not started
 1072,108,GM31b-2,Frenetic,fast and energetic in a wild way,,,,,,,,,,,,,,,,,0,Not started
 1073,108,GM31b-3,Fringe,not mainstream; peripheral,,,,,,,,,,,,,,,,,0,Not started
@@ -1077,10 +1077,10 @@
 1076,108,GM31b-6,Obfuscate,make unclear deliberately,,,,✓,,,,,,,,,,,,,0,In progress
 1077,108,GM31b-7,Ossify,become rigid and unchanging,,,,✓,,,,,,,,,,,,,0,In progress
 1078,108,GM31c-1,Pastiche,a work imitating other styles,,,,✓,,,,,,,,,,,,,0,In progress
-1079,108,GM31c-2,Perspicacious,having keen insight,,,,,,,,,,,,,,,,,0,Not started
-1080,108,GM31c-3,Ponderous,slow and clumsy; dull,,,,,,,,,,,,,,,,,0,Not started
-1081,109,GM31c-4,Recluse,a person who lives alone and avoids others,,,,,,,,,,,,,,,,,0,Not started
-1082,109,GM31c-5,Retaliate,strike back,,,,,,,,,,,,,,,,,0,Not started
+1079,108,GM31c-2,Perspicacious,having keen insight,,,,✓,,,,,,,,,,,,,0,In progress
+1080,108,GM31c-3,Ponderous,slow and clumsy; dull,,,,✓,,,,,,,,,,,,,0,In progress
+1081,109,GM31c-4,Recluse,a person who lives alone and avoids others,,,,✓,,,,,,,,,,,,,0,In progress
+1082,109,GM31c-5,Retaliate,strike back,,,,✓,,,,,,,,,,,,,0,In progress
 1083,109,GM31c-6,Rhapsody,an expression of great enthusiasm,,,,✓,,,,,,,,,,,,,0,In progress
 1084,109,GM31c-7,Serendipitous,occurring by happy chance,,,,✓,,,,,,,,,,,,,0,In progress
 1085,109,GM31d-1,Sinecure,a paid job with little work,,,,✓,,,,,,,,,,,,,0,In progress
@@ -1097,10 +1097,10 @@
 1096,110,GM32a-5,Dilettante,a dabbler without serious commitment,,,,✓,,,,,,,,,,,,,0,In progress
 1097,110,GM32a-6,Effrontery,insolent boldness,,,,✓,,,,,,,,,,,,,0,In progress
 1098,110,GM32a-7,Encroach,intrude gradually,,,,✓,,,,,,,,,,,,,0,In progress
-1099,110,GM32a-8,Endow,provide with a quality or fund,,,,,,,,,,,,,,,,,0,Not started
-1100,110,GM32b-1,Entreat,ask earnestly,,,,,,,,,,,,,,,,,0,Not started
-1101,111,GM32b-2,Gregarious,sociable; fond of company,,,,,,,,,,,,,,,,,0,Not started
-1102,111,GM32b-3,Indictment,a formal charge; strong criticism,,,,,,,,,,,,,,,,,0,Not started
+1099,110,GM32a-8,Endow,provide with a quality or fund,,,,✓,,,,,,,,,,,,,0,In progress
+1100,110,GM32b-1,Entreat,ask earnestly,,,,✓,,,,,,,,,,,,,0,In progress
+1101,111,GM32b-2,Gregarious,sociable; fond of company,,,,✓,,,,,,,,,,,,,0,In progress
+1102,111,GM32b-3,Indictment,a formal charge; strong criticism,,,,✓,,,,,,,,,,,,,0,In progress
 1103,111,GM32b-4,Indignant,angry at unfair treatment,,,,,,,,,,,,,,,,,0,Not started
 1104,111,GM32b-5,Ineluctable,unavoidable,,,,,,,,,,,,,,,,,0,Not started
 1105,111,GM32b-6,Inquisitive,curious; eager to know,,,,,,,,,,,,,,,,,0,Not started
