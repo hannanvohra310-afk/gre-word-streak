@@ -1101,18 +1101,18 @@
 1100,110,GM32b-1,Entreat,ask earnestly,,,,✓,,,,,,,,,,,,,0,In progress
 1101,111,GM32b-2,Gregarious,sociable; fond of company,,,,✓,,,,,,,,,,,,,0,In progress
 1102,111,GM32b-3,Indictment,a formal charge; strong criticism,,,,✓,,,,,,,,,,,,,0,In progress
-1103,111,GM32b-4,Indignant,angry at unfair treatment,,,,,,,,,,,,,,,,,0,Not started
-1104,111,GM32b-5,Ineluctable,unavoidable,,,,,,,,,,,,,,,,,0,Not started
-1105,111,GM32b-6,Inquisitive,curious; eager to know,,,,,,,,,,,,,,,,,0,Not started
-1106,111,GM32b-7,Latitude,freedom of action,,,,,,,,,,,,,,,,,0,Not started
-1107,111,GM32b-8,Levity,lack of seriousness; humor,,,,,,,,,,,,,,,,,0,Not started
-1108,111,GM32c-1,Malevolent,wishing evil on others,,,,,,,,,,,,,,,,,0,Not started
-1109,111,GM32c-2,Mediate,intervene to settle a dispute,,,,,,,,,,,,,,,,,0,Not started
-1110,111,GM32c-3,Occlude,block or obstruct,,,,,,,,,,,,,,,,,0,Not started
-1111,112,GM32c-4,Pacify,calm someone down,,,,,,,,,,,,,,,,,0,Not started
-1112,112,GM32c-5,Paragon,a perfect example,,,,,,,,,,,,,,,,,0,Not started
-1113,112,GM32c-6,Patronize,treat condescendingly,,,,,,,,,,,,,,,,,0,Not started
-1114,112,GM32c-7,Penurious,extremely poor; or stingy,,,,,,,,,,,,,,,,,0,Not started
+1103,111,GM32b-4,Indignant,angry at unfair treatment,,,,✓,,,,,,,,,,,,,0,In progress
+1104,111,GM32b-5,Ineluctable,unavoidable,,,,✓,,,,,,,,,,,,,0,In progress
+1105,111,GM32b-6,Inquisitive,curious; eager to know,,,,✓,,,,,,,,,,,,,0,In progress
+1106,111,GM32b-7,Latitude,freedom of action,,,,✓,,,,,,,,,,,,,0,In progress
+1107,111,GM32b-8,Levity,lack of seriousness; humor,,,,✓,,,,,,,,,,,,,0,In progress
+1108,111,GM32c-1,Malevolent,wishing evil on others,,,,✓,,,,,,,,,,,,,0,In progress
+1109,111,GM32c-2,Mediate,intervene to settle a dispute,,,,✓,,,,,,,,,,,,,0,In progress
+1110,111,GM32c-3,Occlude,block or obstruct,,,,✓,,,,,,,,,,,,,0,In progress
+1111,112,GM32c-4,Pacify,calm someone down,,,,✓,,,,,,,,,,,,,0,In progress
+1112,112,GM32c-5,Paragon,a perfect example,,,,✓,,,,,,,,,,,,,0,In progress
+1113,112,GM32c-6,Patronize,treat condescendingly,,,,✓,,,,,,,,,,,,,0,In progress
+1114,112,GM32c-7,Penurious,extremely poor; or stingy,,,,✓,,,,,,,,,,,,,0,In progress
 1115,112,GM32c-8,Piquant,pleasantly stimulating or spicy,,,,,,,,,,,,,,,,,0,Not started
 1116,112,GM32d-1,Rampant,spreading uncontrollably,,,,,,,,,,,,,,,,,0,Not started
 1117,112,GM32d-2,Remote,distant; slight,,,,,,,,,,,,,,,,,0,Not started
