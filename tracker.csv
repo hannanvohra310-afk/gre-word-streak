@@ -729,10 +729,10 @@
 728,73,GM18c-3,Pernicious,harmful in a gradual or subtle way,"It looks healthy above ground, but the PERNICIOUS rot spreads in the roots.",✓,✓,✓,,,,,,,,,,,,,1,In progress
 729,73,GM18c-4,Predicament,a difficult situation,Locked out on the roof in the rain? What a PREDICAMENT!,✓,✓,✓,,,,,,,,,,,,,1,In progress
 730,73,GM18c-5,Prolix,tediously long and wordy,Two hours and still on his first point. His PROLIX toast put us all to sleep.,✓,✓,✓,,,,,,,,,,,,,1,In progress
-731,74,GM18c-6,Subordinate,lower in rank or importance,,,,,,,,,,,,,,,,,0,Not started
-732,74,GM18c-7,Unseemly,improper; inappropriate,,,,,,,,,,,,,,,,,0,Not started
-733,74,GM18c-8,Veritable,truly; genuine (used for emphasis),,,,,,,,,,,,,,,,,0,Not started
-734,74,GM19a-1,Acolyte,a devoted follower or assistant,,,,,,,,,,,,,,,,,0,Not started
+731,74,GM18c-6,Subordinate,lower in rank or importance,,,,✓,,,,,,,,,,,,,0,In progress
+732,74,GM18c-7,Unseemly,improper; inappropriate,,,,✓,,,,,,,,,,,,,0,In progress
+733,74,GM18c-8,Veritable,truly; genuine (used for emphasis),,,,✓,,,,,,,,,,,,,0,In progress
+734,74,GM19a-1,Acolyte,a devoted follower or assistant,,,,✓,,,,,,,,,,,,,0,In progress
 735,74,GM19a-2,Anoint,choose or nominate as if by divine election,"With this oil, I ANOINT you knight of the realm!",✓,✓,✓,,,,,,,,,,,,,1,In progress
 736,74,GM19a-3,Base,without moral principles; low,Tripping your rival to win? That's BASE and cowardly!,✓,✓,✓,,,,,,,,,,,,,1,In progress
 737,74,GM19a-4,Coercion,use of force or threats to persuade,Sign the paper or else! That's COERCION!,✓,✓,✓,,,,,,,,,,,,,1,In progress
@@ -762,128 +762,128 @@
 761,77,GM19d-7,Viable,capable of working successfully,It flies! Our plan is VIABLE after all!,✓,✓,✓,,,,,,,,,,,,,1,In progress
 762,77,GM20a-1,Abreast,up to date with the latest,"TV, radio and three newspapers. I keep ABREAST of all the news!",✓,✓,✓,,,,,,,,,,,,,1,In progress
 763,77,GM20a-2,Confound,confuse; or prove wrong,The rabbit vanished and came back! The trick CONFOUNDS the whole audience!,✓,✓,✓,,,,,,,,,,,,,1,In progress
-764,77,GM20a-3,Digression,a temporary departure from the main topic,,,,,,,,,,,,,,,,,0,Not started
-765,77,GM20a-4,Discrepancy,a lack of agreement between facts,,,,,,,,,,,,,,,,,0,Not started
-766,77,GM20a-5,Duplicitous,deceitful; two-faced,,,,,,,,,,,,,,,,,0,Not started
-767,77,GM20a-6,Expedient,convenient but possibly improper,,,,,,,,,,,,,,,,,0,Not started
-768,77,GM20a-7,Fabricate,invent in order to deceive,,,,,,,,,,,,,,,,,0,Not started
-769,77,GM20b-1,Glum,looking dejected,,,,,,,,,,,,,,,,,0,Not started
-770,77,GM20b-2,Harbinger,a sign of something to come,,,,,,,,,,,,,,,,,0,Not started
-771,78,GM20b-3,Intrinsic,belonging naturally; essential,,,,,,,,,,,,,,,,,0,Not started
-772,78,GM20b-4,Largesse,generosity in giving,,,,,,,,,,,,,,,,,0,Not started
-773,78,GM20b-5,Libertine,one who lives without moral restraint,,,,,,,,,,,,,,,,,0,Not started
-774,78,GM20b-6,Malfeasance,wrongdoing by a public official,,,,,,,,,,,,,,,,,0,Not started
-775,78,GM20b-7,Manifest,show clearly; display,,,,,,,,,,,,,,,,,0,Not started
-776,78,GM20c-1,Minute,extremely small,,,,,,,,,,,,,,,,,0,Not started
-777,78,GM20c-2,Modish,fashionable,,,,,,,,,,,,,,,,,0,Not started
-778,78,GM20c-3,Nascent,just beginning to develop,,,,,,,,,,,,,,,,,0,Not started
-779,78,GM20c-4,Perennial,lasting a long time; recurring,,,,,,,,,,,,,,,,,0,Not started
-780,78,GM20c-5,Pious,devoutly religious,,,,,,,,,,,,,,,,,0,Not started
-781,79,GM20c-6,Providential,occurring at a lucky time,,,,,,,,,,,,,,,,,0,Not started
-782,79,GM20c-7,Schism,a split into opposing groups,,,,,,,,,,,,,,,,,0,Not started
-783,79,GM20d-1,Slander,false spoken statements damaging a reputation,,,,,,,,,,,,,,,,,0,Not started
-784,79,GM20d-2,Stalwart,loyal and hardworking,,,,,,,,,,,,,,,,,0,Not started
-785,79,GM20d-3,Supplicate,ask humbly for something,,,,,,,,,,,,,,,,,0,Not started
-786,79,GM20d-4,Terse,brief and abrupt,,,,,,,,,,,,,,,,,0,Not started
-787,79,GM20d-5,Tirade,a long angry speech,,,,,,,,,,,,,,,,,0,Not started
-788,79,GM20d-6,Universal,applying to everyone,,,,,,,,,,,,,,,,,0,Not started
-789,79,GM20d-7,Woeful,very sad; or very bad,,,,,,,,,,,,,,,,,0,Not started
-790,79,GM21a-1,Abject,extremely bad; hopeless,,,,,,,,,,,,,,,,,0,Not started
-791,80,GM21a-2,Amicable,friendly and without disagreement,,,,,,,,,,,,,,,,,0,Not started
-792,80,GM21a-3,Aver,state firmly,,,,,,,,,,,,,,,,,0,Not started
-793,80,GM21a-4,Barrage,an overwhelming quantity,,,,,,,,,,,,,,,,,0,Not started
-794,80,GM21a-5,Cathartic,providing emotional release,,,,,,,,,,,,,,,,,0,Not started
-795,80,GM21a-6,Decipher,figure out the meaning of,,,,,,,,,,,,,,,,,0,Not started
-796,80,GM21a-7,Delusion,a false belief held firmly,,,,,,,,,,,,,,,,,0,Not started
-797,80,GM21b-1,Dispense,distribute; or do without,,,,,,,,,,,,,,,,,0,Not started
-798,80,GM21b-2,Eloquent,fluent and persuasive in speaking,,,,,,,,,,,,,,,,,0,Not started
-799,80,GM21b-3,Enthrall,captivate; hold attention,,,,,,,,,,,,,,,,,0,Not started
-800,80,GM21b-4,Eradicate,destroy completely,,,,,,,,,,,,,,,,,0,Not started
-801,81,GM21b-5,Fledgling,new and inexperienced,,,,,,,,,,,,,,,,,0,Not started
-802,81,GM21b-6,Fortitude,courage in pain or adversity,,,,,,,,,,,,,,,,,0,Not started
-803,81,GM21b-7,Fortuitous,"happening by chance, often luckily",,,,,,,,,,,,,,,,,0,Not started
-804,81,GM21c-1,Goad,provoke or urge on,,,,,,,,,,,,,,,,,0,Not started
-805,81,GM21c-2,Imminent,about to happen,,,,,,,,,,,,,,,,,0,Not started
-806,81,GM21c-3,Incontrovertible,not able to be denied,,,,,,,,,,,,,,,,,0,Not started
-807,81,GM21c-4,Itinerant,traveling from place to place,,,,,,,,,,,,,,,,,0,Not started
-808,81,GM21c-5,Magnanimous,generous toward a rival,,,,,,,,,,,,,,,,,0,Not started
-809,81,GM21c-6,Meritorious,deserving praise,,,,,,,,,,,,,,,,,0,Not started
-810,81,GM21c-7,Mutiny,a rebellion against authority,,,,,,,,,,,,,,,,,0,Not started
-811,82,GM21d-1,Paradoxical,seemingly contradictory,,,,,,,,,,,,,,,,,0,Not started
-812,82,GM21d-2,Perseverance,persistence despite difficulty,,,,,,,,,,,,,,,,,0,Not started
-813,82,GM21d-3,Render,cause to become; provide,,,,,,,,,,,,,,,,,0,Not started
-814,82,GM21d-4,Repertoire,a stock of skills or works one can perform,,,,,,,,,,,,,,,,,0,Not started
-815,82,GM21d-5,Resilient,able to recover quickly,,,,,,,,,,,,,,,,,0,Not started
-816,82,GM21d-6,Resolute,determined and unwavering,,,,,,,,,,,,,,,,,0,Not started
-817,82,GM21d-7,Valor,great courage in danger,,,,,,,,,,,,,,,,,0,Not started
-818,82,GM22a-1,Arresting,striking; attracting attention,,,,,,,,,,,,,,,,,0,Not started
-819,82,GM22a-2,Economy,careful use of resources; efficiency,,,,,,,,,,,,,,,,,0,Not started
-820,82,GM22a-3,Elementary,basic; simple,,,,,,,,,,,,,,,,,0,Not started
-821,83,GM22a-4,Embellish,decorate; add details to a story,,,,,,,,,,,,,,,,,0,Not started
-822,83,GM22a-5,Euphoric,intensely happy,,,,,,,,,,,,,,,,,0,Not started
-823,83,GM22a-6,Exonerate,clear from blame,,,,,,,,,,,,,,,,,0,Not started
-824,83,GM22a-7,Extrapolate,extend known data to estimate unknowns,,,,,,,,,,,,,,,,,0,Not started
-825,83,GM22a-8,Falter,lose strength; hesitate,,,,,,,,,,,,,,,,,0,Not started
-826,83,GM22a-9,Fervent,having intense feeling,,,,,,,,,,,,,,,,,0,Not started
-827,83,GM22b-1,Foment,stir up trouble,,,,,,,,,,,,,,,,,0,Not started
-828,83,GM22b-2,Gaffe,an embarrassing blunder,,,,,,,,,,,,,,,,,0,Not started
-829,83,GM22b-3,Histrionic,overly dramatic,,,,,,,,,,,,,,,,,0,Not started
-830,83,GM22b-4,Implicit,implied though not stated,,,,,,,,,,,,,,,,,0,Not started
-831,84,GM22b-5,Inviolate,free from injury; untouched,,,,,,,,,,,,,,,,,0,Not started
-832,84,GM22b-6,Liability,a disadvantage; or legal responsibility,,,,,,,,,,,,,,,,,0,Not started
-833,84,GM22b-7,Obstinate,stubbornly refusing to change,,,,,,,,,,,,,,,,,0,Not started
-834,84,GM22b-8,Painstaking,done with great care,,,,,,,,,,,,,,,,,0,Not started
-835,84,GM22b-9,Phlegmatic,calm and unemotional,,,,,,,,,,,,,,,,,0,Not started
-836,84,GM22c-1,Prodigious,remarkably great in size or degree,,,,,,,,,,,,,,,,,0,Not started
-837,84,GM22c-2,Qualm,an uneasy feeling of doubt,,,,,,,,,,,,,,,,,0,Not started
-838,84,GM22c-3,Renege,go back on a promise,,,,,,,,,,,,,,,,,0,Not started
-839,84,GM22c-4,Stinting,ungenerous; limited,,,,,,,,,,,,,,,,,0,Not started
-840,84,GM22c-5,Temper,moderate or soften,,,,,,,,,,,,,,,,,0,Not started
-841,85,GM22c-6,Tentative,not certain; provisional,,,,,,,,,,,,,,,,,0,Not started
-842,85,GM22c-7,Unprecedented,never done or known before,,,,,,,,,,,,,,,,,0,Not started
-843,85,GM22c-8,Vivacious,lively and animated,,,,,,,,,,,,,,,,,0,Not started
-844,85,GM23a-1,Allusive,containing indirect references,,,,,,,,,,,,,,,,,0,Not started
-845,85,GM23a-2,Astute,sharp and shrewd,,,,,,,,,,,,,,,,,0,Not started
-846,85,GM23a-3,Commence,begin,,,,,,,,,,,,,,,,,0,Not started
-847,85,GM23a-4,Convalescent,recovering from illness,,,,,,,,,,,,,,,,,0,Not started
-848,85,GM23a-5,Curb,restrain or limit,,,,,,,,,,,,,,,,,0,Not started
-849,85,GM23a-6,Duress,threats or pressure used to force action,,,,,,,,,,,,,,,,,0,Not started
-850,85,GM23a-7,Evoke,bring a memory or feeling to mind,,,,,,,,,,,,,,,,,0,Not started
-851,86,GM23a-8,Fawn,flatter excessively to gain favor,,,,,,,,,,,,,,,,,0,Not started
-852,86,GM23a-9,Fret,worry anxiously,,,,,,,,,,,,,,,,,0,Not started
-853,86,GM23b-1,Glib,fluent but insincere and shallow,,,,,,,,,,,,,,,,,0,Not started
-854,86,GM23b-2,Headstrong,stubbornly self-willed,,,,,,,,,,,,,,,,,0,Not started
-855,86,GM23b-3,Intermittent,occurring at irregular intervals,,,,,,,,,,,,,,,,,0,Not started
-856,86,GM23b-4,Languid,slow and relaxed; lacking energy,,,,,,,,,,,,,,,,,0,Not started
-857,86,GM23b-5,Lull,a temporary calm,,,,,,,,,,,,,,,,,0,Not started
-858,86,GM23b-6,Mettlesome,full of spirit and courage,,,,,,,,,,,,,,,,,0,Not started
-859,86,GM23b-7,Mollify,soothe anger,,,,,,,,,,,,,,,,,0,Not started
-860,86,GM23b-8,Neutralize,render ineffective,,,,,,,,,,,,,,,,,0,Not started
-861,87,GM23b-9,Nonplussed,so surprised one doesn't know how to react,,,,,,,,,,,,,,,,,0,Not started
-862,87,GM23c-1,Precipitous,dangerously steep; sudden,,,,,,,,,,,,,,,,,0,Not started
-863,87,GM23c-2,Pretentious,trying to seem more important than one is,,,,,,,,,,,,,,,,,0,Not started
-864,87,GM23c-3,Profound,very deep or intense,,,,,,,,,,,,,,,,,0,Not started
-865,87,GM23c-4,Recourse,a source of help in difficulty,,,,,,,,,,,,,,,,,0,Not started
-866,87,GM23c-5,Refute,prove to be false,,,,,,,,,,,,,,,,,0,Not started
-867,87,GM23c-6,Regress,return to an earlier state,,,,,,,,,,,,,,,,,0,Not started
-868,87,GM23c-7,Repercussion,an unintended consequence,,,,,,,,,,,,,,,,,0,Not started
-869,87,GM23c-8,Replenish,fill up again,,,,,,,,,,,,,,,,,0,Not started
-870,87,GM23c-9,Vigilant,watchful for danger,,,,,,,,,,,,,,,,,0,Not started
-871,88,GM24a-1,Benevolent,kind and well-meaning,,,,,,,,,,,,,,,,,0,Not started
-872,88,GM24a-2,Buttress,support or reinforce,,,,,,,,,,,,,,,,,0,Not started
-873,88,GM24a-3,Condone,accept or allow wrong behavior,,,,,,,,,,,,,,,,,0,Not started
-874,88,GM24a-4,Contravene,violate a law or rule,,,,,,,,,,,,,,,,,0,Not started
-875,88,GM24a-5,Despotic,having absolute and cruel power,,,,,,,,,,,,,,,,,0,Not started
-876,88,GM24a-6,Deviate,depart from a standard course,,,,,,,,,,,,,,,,,0,Not started
-877,88,GM24a-7,Disinterested,impartial; not influenced by personal gain,,,,,,,,,,,,,,,,,0,Not started
-878,88,GM24a-8,Escalate,increase rapidly,,,,,,,,,,,,,,,,,0,Not started
-879,88,GM24a-9,Exorcise,drive out an evil spirit or memory,,,,,,,,,,,,,,,,,0,Not started
-880,88,GM24b-1,Finicky,fussy and hard to please,,,,,,,,,,,,,,,,,0,Not started
-881,89,GM24b-2,Foil,prevent from succeeding,,,,,,,,,,,,,,,,,0,Not started
-882,89,GM24b-3,Inundate,overwhelm; flood,,,,,,,,,,,,,,,,,0,Not started
-883,89,GM24b-4,Ironclad,impossible to break or contradict,,,,,,,,,,,,,,,,,0,Not started
-884,89,GM24b-5,Jeopardize,put at risk,,,,,,,,,,,,,,,,,0,Not started
-885,89,GM24b-6,Mercurial,subject to sudden changes of mood,,,,,,,,,,,,,,,,,0,Not started
+764,77,GM20a-3,Digression,a temporary departure from the main topic,,,,✓,,,,,,,,,,,,,0,In progress
+765,77,GM20a-4,Discrepancy,a lack of agreement between facts,,,,✓,,,,,,,,,,,,,0,In progress
+766,77,GM20a-5,Duplicitous,deceitful; two-faced,,,,✓,,,,,,,,,,,,,0,In progress
+767,77,GM20a-6,Expedient,convenient but possibly improper,,,,✓,,,,,,,,,,,,,0,In progress
+768,77,GM20a-7,Fabricate,invent in order to deceive,,,,✓,,,,,,,,,,,,,0,In progress
+769,77,GM20b-1,Glum,looking dejected,,,,✓,,,,,,,,,,,,,0,In progress
+770,77,GM20b-2,Harbinger,a sign of something to come,,,,✓,,,,,,,,,,,,,0,In progress
+771,78,GM20b-3,Intrinsic,belonging naturally; essential,,,,✓,,,,,,,,,,,,,0,In progress
+772,78,GM20b-4,Largesse,generosity in giving,,,,✓,,,,,,,,,,,,,0,In progress
+773,78,GM20b-5,Libertine,one who lives without moral restraint,,,,✓,,,,,,,,,,,,,0,In progress
+774,78,GM20b-6,Malfeasance,wrongdoing by a public official,,,,✓,,,,,,,,,,,,,0,In progress
+775,78,GM20b-7,Manifest,show clearly; display,,,,✓,,,,,,,,,,,,,0,In progress
+776,78,GM20c-1,Minute,extremely small,,,,✓,,,,,,,,,,,,,0,In progress
+777,78,GM20c-2,Modish,fashionable,,,,✓,,,,,,,,,,,,,0,In progress
+778,78,GM20c-3,Nascent,just beginning to develop,,,,✓,,,,,,,,,,,,,0,In progress
+779,78,GM20c-4,Perennial,lasting a long time; recurring,,,,✓,,,,,,,,,,,,,0,In progress
+780,78,GM20c-5,Pious,devoutly religious,,,,✓,,,,,,,,,,,,,0,In progress
+781,79,GM20c-6,Providential,occurring at a lucky time,,,,✓,,,,,,,,,,,,,0,In progress
+782,79,GM20c-7,Schism,a split into opposing groups,,,,✓,,,,,,,,,,,,,0,In progress
+783,79,GM20d-1,Slander,false spoken statements damaging a reputation,,,,✓,,,,,,,,,,,,,0,In progress
+784,79,GM20d-2,Stalwart,loyal and hardworking,,,,✓,,,,,,,,,,,,,0,In progress
+785,79,GM20d-3,Supplicate,ask humbly for something,,,,✓,,,,,,,,,,,,,0,In progress
+786,79,GM20d-4,Terse,brief and abrupt,,,,✓,,,,,,,,,,,,,0,In progress
+787,79,GM20d-5,Tirade,a long angry speech,,,,✓,,,,,,,,,,,,,0,In progress
+788,79,GM20d-6,Universal,applying to everyone,,,,✓,,,,,,,,,,,,,0,In progress
+789,79,GM20d-7,Woeful,very sad; or very bad,,,,✓,,,,,,,,,,,,,0,In progress
+790,79,GM21a-1,Abject,extremely bad; hopeless,,,,✓,,,,,,,,,,,,,0,In progress
+791,80,GM21a-2,Amicable,friendly and without disagreement,,,,✓,,,,,,,,,,,,,0,In progress
+792,80,GM21a-3,Aver,state firmly,,,,✓,,,,,,,,,,,,,0,In progress
+793,80,GM21a-4,Barrage,an overwhelming quantity,,,,✓,,,,,,,,,,,,,0,In progress
+794,80,GM21a-5,Cathartic,providing emotional release,,,,✓,,,,,,,,,,,,,0,In progress
+795,80,GM21a-6,Decipher,figure out the meaning of,,,,✓,,,,,,,,,,,,,0,In progress
+796,80,GM21a-7,Delusion,a false belief held firmly,,,,✓,,,,,,,,,,,,,0,In progress
+797,80,GM21b-1,Dispense,distribute; or do without,,,,✓,,,,,,,,,,,,,0,In progress
+798,80,GM21b-2,Eloquent,fluent and persuasive in speaking,,,,✓,,,,,,,,,,,,,0,In progress
+799,80,GM21b-3,Enthrall,captivate; hold attention,,,,✓,,,,,,,,,,,,,0,In progress
+800,80,GM21b-4,Eradicate,destroy completely,,,,✓,,,,,,,,,,,,,0,In progress
+801,81,GM21b-5,Fledgling,new and inexperienced,,,,✓,,,,,,,,,,,,,0,In progress
+802,81,GM21b-6,Fortitude,courage in pain or adversity,,,,✓,,,,,,,,,,,,,0,In progress
+803,81,GM21b-7,Fortuitous,"happening by chance, often luckily",,,,✓,,,,,,,,,,,,,0,In progress
+804,81,GM21c-1,Goad,provoke or urge on,,,,✓,,,,,,,,,,,,,0,In progress
+805,81,GM21c-2,Imminent,about to happen,,,,✓,,,,,,,,,,,,,0,In progress
+806,81,GM21c-3,Incontrovertible,not able to be denied,,,,✓,,,,,,,,,,,,,0,In progress
+807,81,GM21c-4,Itinerant,traveling from place to place,,,,✓,,,,,,,,,,,,,0,In progress
+808,81,GM21c-5,Magnanimous,generous toward a rival,,,,✓,,,,,,,,,,,,,0,In progress
+809,81,GM21c-6,Meritorious,deserving praise,,,,✓,,,,,,,,,,,,,0,In progress
+810,81,GM21c-7,Mutiny,a rebellion against authority,,,,✓,,,,,,,,,,,,,0,In progress
+811,82,GM21d-1,Paradoxical,seemingly contradictory,,,,✓,,,,,,,,,,,,,0,In progress
+812,82,GM21d-2,Perseverance,persistence despite difficulty,,,,✓,,,,,,,,,,,,,0,In progress
+813,82,GM21d-3,Render,cause to become; provide,,,,✓,,,,,,,,,,,,,0,In progress
+814,82,GM21d-4,Repertoire,a stock of skills or works one can perform,,,,✓,,,,,,,,,,,,,0,In progress
+815,82,GM21d-5,Resilient,able to recover quickly,,,,✓,,,,,,,,,,,,,0,In progress
+816,82,GM21d-6,Resolute,determined and unwavering,,,,✓,,,,,,,,,,,,,0,In progress
+817,82,GM21d-7,Valor,great courage in danger,,,,✓,,,,,,,,,,,,,0,In progress
+818,82,GM22a-1,Arresting,striking; attracting attention,,,,✓,,,,,,,,,,,,,0,In progress
+819,82,GM22a-2,Economy,careful use of resources; efficiency,,,,✓,,,,,,,,,,,,,0,In progress
+820,82,GM22a-3,Elementary,basic; simple,,,,✓,,,,,,,,,,,,,0,In progress
+821,83,GM22a-4,Embellish,decorate; add details to a story,,,,✓,,,,,,,,,,,,,0,In progress
+822,83,GM22a-5,Euphoric,intensely happy,,,,✓,,,,,,,,,,,,,0,In progress
+823,83,GM22a-6,Exonerate,clear from blame,,,,✓,,,,,,,,,,,,,0,In progress
+824,83,GM22a-7,Extrapolate,extend known data to estimate unknowns,,,,✓,,,,,,,,,,,,,0,In progress
+825,83,GM22a-8,Falter,lose strength; hesitate,,,,✓,,,,,,,,,,,,,0,In progress
+826,83,GM22a-9,Fervent,having intense feeling,,,,✓,,,,,,,,,,,,,0,In progress
+827,83,GM22b-1,Foment,stir up trouble,,,,✓,,,,,,,,,,,,,0,In progress
+828,83,GM22b-2,Gaffe,an embarrassing blunder,,,,✓,,,,,,,,,,,,,0,In progress
+829,83,GM22b-3,Histrionic,overly dramatic,,,,✓,,,,,,,,,,,,,0,In progress
+830,83,GM22b-4,Implicit,implied though not stated,,,,✓,,,,,,,,,,,,,0,In progress
+831,84,GM22b-5,Inviolate,free from injury; untouched,,,,✓,,,,,,,,,,,,,0,In progress
+832,84,GM22b-6,Liability,a disadvantage; or legal responsibility,,,,✓,,,,,,,,,,,,,0,In progress
+833,84,GM22b-7,Obstinate,stubbornly refusing to change,,,,✓,,,,,,,,,,,,,0,In progress
+834,84,GM22b-8,Painstaking,done with great care,,,,✓,,,,,,,,,,,,,0,In progress
+835,84,GM22b-9,Phlegmatic,calm and unemotional,,,,✓,,,,,,,,,,,,,0,In progress
+836,84,GM22c-1,Prodigious,remarkably great in size or degree,,,,✓,,,,,,,,,,,,,0,In progress
+837,84,GM22c-2,Qualm,an uneasy feeling of doubt,,,,✓,,,,,,,,,,,,,0,In progress
+838,84,GM22c-3,Renege,go back on a promise,,,,✓,,,,,,,,,,,,,0,In progress
+839,84,GM22c-4,Stinting,ungenerous; limited,,,,✓,,,,,,,,,,,,,0,In progress
+840,84,GM22c-5,Temper,moderate or soften,,,,✓,,,,,,,,,,,,,0,In progress
+841,85,GM22c-6,Tentative,not certain; provisional,,,,✓,,,,,,,,,,,,,0,In progress
+842,85,GM22c-7,Unprecedented,never done or known before,,,,✓,,,,,,,,,,,,,0,In progress
+843,85,GM22c-8,Vivacious,lively and animated,,,,✓,,,,,,,,,,,,,0,In progress
+844,85,GM23a-1,Allusive,containing indirect references,,,,✓,,,,,,,,,,,,,0,In progress
+845,85,GM23a-2,Astute,sharp and shrewd,,,,✓,,,,,,,,,,,,,0,In progress
+846,85,GM23a-3,Commence,begin,,,,✓,,,,,,,,,,,,,0,In progress
+847,85,GM23a-4,Convalescent,recovering from illness,,,,✓,,,,,,,,,,,,,0,In progress
+848,85,GM23a-5,Curb,restrain or limit,,,,✓,,,,,,,,,,,,,0,In progress
+849,85,GM23a-6,Duress,threats or pressure used to force action,,,,✓,,,,,,,,,,,,,0,In progress
+850,85,GM23a-7,Evoke,bring a memory or feeling to mind,,,,✓,,,,,,,,,,,,,0,In progress
+851,86,GM23a-8,Fawn,flatter excessively to gain favor,,,,✓,,,,,,,,,,,,,0,In progress
+852,86,GM23a-9,Fret,worry anxiously,,,,✓,,,,,,,,,,,,,0,In progress
+853,86,GM23b-1,Glib,fluent but insincere and shallow,,,,✓,,,,,,,,,,,,,0,In progress
+854,86,GM23b-2,Headstrong,stubbornly self-willed,,,,✓,,,,,,,,,,,,,0,In progress
+855,86,GM23b-3,Intermittent,occurring at irregular intervals,,,,✓,,,,,,,,,,,,,0,In progress
+856,86,GM23b-4,Languid,slow and relaxed; lacking energy,,,,✓,,,,,,,,,,,,,0,In progress
+857,86,GM23b-5,Lull,a temporary calm,,,,✓,,,,,,,,,,,,,0,In progress
+858,86,GM23b-6,Mettlesome,full of spirit and courage,,,,✓,,,,,,,,,,,,,0,In progress
+859,86,GM23b-7,Mollify,soothe anger,,,,✓,,,,,,,,,,,,,0,In progress
+860,86,GM23b-8,Neutralize,render ineffective,,,,✓,,,,,,,,,,,,,0,In progress
+861,87,GM23b-9,Nonplussed,so surprised one doesn't know how to react,,,,✓,,,,,,,,,,,,,0,In progress
+862,87,GM23c-1,Precipitous,dangerously steep; sudden,,,,✓,,,,,,,,,,,,,0,In progress
+863,87,GM23c-2,Pretentious,trying to seem more important than one is,,,,✓,,,,,,,,,,,,,0,In progress
+864,87,GM23c-3,Profound,very deep or intense,,,,✓,,,,,,,,,,,,,0,In progress
+865,87,GM23c-4,Recourse,a source of help in difficulty,,,,✓,,,,,,,,,,,,,0,In progress
+866,87,GM23c-5,Refute,prove to be false,,,,✓,,,,,,,,,,,,,0,In progress
+867,87,GM23c-6,Regress,return to an earlier state,,,,✓,,,,,,,,,,,,,0,In progress
+868,87,GM23c-7,Repercussion,an unintended consequence,,,,✓,,,,,,,,,,,,,0,In progress
+869,87,GM23c-8,Replenish,fill up again,,,,✓,,,,,,,,,,,,,0,In progress
+870,87,GM23c-9,Vigilant,watchful for danger,,,,✓,,,,,,,,,,,,,0,In progress
+871,88,GM24a-1,Benevolent,kind and well-meaning,,,,✓,,,,,,,,,,,,,0,In progress
+872,88,GM24a-2,Buttress,support or reinforce,,,,✓,,,,,,,,,,,,,0,In progress
+873,88,GM24a-3,Condone,accept or allow wrong behavior,,,,✓,,,,,,,,,,,,,0,In progress
+874,88,GM24a-4,Contravene,violate a law or rule,,,,✓,,,,,,,,,,,,,0,In progress
+875,88,GM24a-5,Despotic,having absolute and cruel power,,,,✓,,,,,,,,,,,,,0,In progress
+876,88,GM24a-6,Deviate,depart from a standard course,,,,✓,,,,,,,,,,,,,0,In progress
+877,88,GM24a-7,Disinterested,impartial; not influenced by personal gain,,,,✓,,,,,,,,,,,,,0,In progress
+878,88,GM24a-8,Escalate,increase rapidly,,,,✓,,,,,,,,,,,,,0,In progress
+879,88,GM24a-9,Exorcise,drive out an evil spirit or memory,,,,✓,,,,,,,,,,,,,0,In progress
+880,88,GM24b-1,Finicky,fussy and hard to please,,,,✓,,,,,,,,,,,,,0,In progress
+881,89,GM24b-2,Foil,prevent from succeeding,,,,✓,,,,,,,,,,,,,0,In progress
+882,89,GM24b-3,Inundate,overwhelm; flood,,,,✓,,,,,,,,,,,,,0,In progress
+883,89,GM24b-4,Ironclad,impossible to break or contradict,,,,✓,,,,,,,,,,,,,0,In progress
+884,89,GM24b-5,Jeopardize,put at risk,,,,✓,,,,,,,,,,,,,0,In progress
+885,89,GM24b-6,Mercurial,subject to sudden changes of mood,,,,✓,,,,,,,,,,,,,0,In progress
 886,89,GM24b-7,Oblivious,unaware of what is happening,,,,,,,,,,,,,,,,,0,Not started
 887,89,GM24b-8,Perpetrate,carry out a harmful act,,,,,,,,,,,,,,,,,0,Not started
 888,89,GM24b-9,Plaintive,sounding sad,,,,,,,,,,,,,,,,,0,Not started
