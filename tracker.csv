@@ -1045,10 +1045,10 @@
 1044,105,GM30a-8,Factious,causing disagreement within a group,The FACTIOUS committee couldn't agree on anything.,✓,✓,✓,,,,,,,,,,,,,1,In progress
 1045,105,GM30a-9,Fallow,unused; inactive,,,,✓,,,,,,,,,,,,,0,In progress
 1046,105,GM30b-1,Feint,a deceptive move to distract,"The boxer made a FEINT to the left, then struck right!",✓,✓,✓,,,,,,,,,,,,,1,In progress
-1047,105,GM30b-2,Flagrant,conspicuously offensive,,,,,,,,,,,,,,,,,0,Not started
-1048,105,GM30b-3,Gratuitous,uncalled for; unjustified,,,,,,,,,,,,,,,,,0,Not started
-1049,105,GM30b-4,Grovel,act humbly to gain favor,,,,,,,,,,,,,,,,,0,Not started
-1050,105,GM30b-5,Indecorous,improper; in bad taste,,,,,,,,,,,,,,,,,0,Not started
+1047,105,GM30b-2,Flagrant,conspicuously offensive,,,,✓,,,,,,,,,,,,,0,In progress
+1048,105,GM30b-3,Gratuitous,uncalled for; unjustified,,,,✓,,,,,,,,,,,,,0,In progress
+1049,105,GM30b-4,Grovel,act humbly to gain favor,,,,✓,,,,,,,,,,,,,0,In progress
+1050,105,GM30b-5,Indecorous,improper; in bad taste,,,,✓,,,,,,,,,,,,,0,In progress
 1051,106,GM30b-6,Intrigue,secret scheming,,,,,,,,,,,,,,,,,0,Not started
 1052,106,GM30b-7,Nominal,in name only; very small,,,,,,,,,,,,,,,,,0,Not started
 1053,106,GM30b-8,Obdurate,stubbornly refusing to change,,,,,,,,,,,,,,,,,0,Not started
@@ -1057,10 +1057,10 @@
 1056,106,GM30c-2,Plucky,brave and determined,,,,,,,,,,,,,,,,,0,Not started
 1057,106,GM30c-3,Remuneration,payment for work,,,,,,,,,,,,,,,,,0,Not started
 1058,106,GM30c-4,Slovenly,messy and careless,,,,,,,,,,,,,,,,,0,Not started
-1059,106,GM30c-5,Soliloquy,"a speech to oneself, as in a play",,,,,,,,,,,,,,,,,0,Not started
-1060,106,GM30c-6,Stolid,calm and showing little emotion,,,,,,,,,,,,,,,,,0,Not started
-1061,107,GM30c-7,Temerity,reckless boldness,,,,,,,,,,,,,,,,,0,Not started
-1062,107,GM30c-8,Tenuous,very weak or slight,,,,,,,,,,,,,,,,,0,Not started
+1059,106,GM30c-5,Soliloquy,"a speech to oneself, as in a play",,,,✓,,,,,,,,,,,,,0,In progress
+1060,106,GM30c-6,Stolid,calm and showing little emotion,,,,✓,,,,,,,,,,,,,0,In progress
+1061,107,GM30c-7,Temerity,reckless boldness,,,,✓,,,,,,,,,,,,,0,In progress
+1062,107,GM30c-8,Tenuous,very weak or slight,,,,✓,,,,,,,,,,,,,0,In progress
 1063,107,GM30c-9,Verve,vigor and enthusiasm,,,,,,,,,,,,,,,,,0,Not started
 1064,107,GM31a-1,Abrogate,repeal or abolish a law,,,,,,,,,,,,,,,,,0,Not started
 1065,107,GM31a-2,Apprise,inform,,,,,,,,,,,,,,,,,0,Not started
@@ -1073,30 +1073,30 @@
 1072,108,GM31b-2,Frenetic,fast and energetic in a wild way,,,,,,,,,,,,,,,,,0,Not started
 1073,108,GM31b-3,Fringe,not mainstream; peripheral,,,,,,,,,,,,,,,,,0,Not started
 1074,108,GM31b-4,Hapless,unlucky,,,,,,,,,,,,,,,,,0,Not started
-1075,108,GM31b-5,Immaculate,perfectly clean; flawless,,,,,,,,,,,,,,,,,0,Not started
-1076,108,GM31b-6,Obfuscate,make unclear deliberately,,,,,,,,,,,,,,,,,0,Not started
-1077,108,GM31b-7,Ossify,become rigid and unchanging,,,,,,,,,,,,,,,,,0,Not started
-1078,108,GM31c-1,Pastiche,a work imitating other styles,,,,,,,,,,,,,,,,,0,Not started
+1075,108,GM31b-5,Immaculate,perfectly clean; flawless,,,,✓,,,,,,,,,,,,,0,In progress
+1076,108,GM31b-6,Obfuscate,make unclear deliberately,,,,✓,,,,,,,,,,,,,0,In progress
+1077,108,GM31b-7,Ossify,become rigid and unchanging,,,,✓,,,,,,,,,,,,,0,In progress
+1078,108,GM31c-1,Pastiche,a work imitating other styles,,,,✓,,,,,,,,,,,,,0,In progress
 1079,108,GM31c-2,Perspicacious,having keen insight,,,,,,,,,,,,,,,,,0,Not started
 1080,108,GM31c-3,Ponderous,slow and clumsy; dull,,,,,,,,,,,,,,,,,0,Not started
 1081,109,GM31c-4,Recluse,a person who lives alone and avoids others,,,,,,,,,,,,,,,,,0,Not started
 1082,109,GM31c-5,Retaliate,strike back,,,,,,,,,,,,,,,,,0,Not started
-1083,109,GM31c-6,Rhapsody,an expression of great enthusiasm,,,,,,,,,,,,,,,,,0,Not started
-1084,109,GM31c-7,Serendipitous,occurring by happy chance,,,,,,,,,,,,,,,,,0,Not started
-1085,109,GM31d-1,Sinecure,a paid job with little work,,,,,,,,,,,,,,,,,0,Not started
-1086,109,GM31d-2,Sinuous,curving; winding,,,,,,,,,,,,,,,,,0,Not started
-1087,109,GM31d-3,Sordid,dishonorable; dirty,,,,,,,,,,,,,,,,,0,Not started
-1088,109,GM31d-4,Stanch,stop the flow of,,,,,,,,,,,,,,,,,0,Not started
-1089,109,GM31d-5,Surfeit,an excessive amount,,,,,,,,,,,,,,,,,0,Not started
-1090,109,GM31d-6,Ulterior,hidden beyond what is stated,,,,,,,,,,,,,,,,,0,Not started
+1083,109,GM31c-6,Rhapsody,an expression of great enthusiasm,,,,✓,,,,,,,,,,,,,0,In progress
+1084,109,GM31c-7,Serendipitous,occurring by happy chance,,,,✓,,,,,,,,,,,,,0,In progress
+1085,109,GM31d-1,Sinecure,a paid job with little work,,,,✓,,,,,,,,,,,,,0,In progress
+1086,109,GM31d-2,Sinuous,curving; winding,,,,✓,,,,,,,,,,,,,0,In progress
+1087,109,GM31d-3,Sordid,dishonorable; dirty,,,,✓,,,,,,,,,,,,,0,In progress
+1088,109,GM31d-4,Stanch,stop the flow of,,,,✓,,,,,,,,,,,,,0,In progress
+1089,109,GM31d-5,Surfeit,an excessive amount,,,,✓,,,,,,,,,,,,,0,In progress
+1090,109,GM31d-6,Ulterior,hidden beyond what is stated,,,,✓,,,,,,,,,,,,,0,In progress
 1091,110,GM31d-7,Voluble,talking fluently and at length,,,,,,,,,,,,,,,,,0,Not started
 1092,110,GM32a-1,Abstruse,difficult to understand,,,,,,,,,,,,,,,,,0,Not started
 1093,110,GM32a-2,Auxiliary,providing extra support,,,,,,,,,,,,,,,,,0,Not started
 1094,110,GM32a-3,Caricature,an exaggerated depiction,,,,,,,,,,,,,,,,,0,Not started
-1095,110,GM32a-4,Depravity,moral corruption,,,,,,,,,,,,,,,,,0,Not started
-1096,110,GM32a-5,Dilettante,a dabbler without serious commitment,,,,,,,,,,,,,,,,,0,Not started
-1097,110,GM32a-6,Effrontery,insolent boldness,,,,,,,,,,,,,,,,,0,Not started
-1098,110,GM32a-7,Encroach,intrude gradually,,,,,,,,,,,,,,,,,0,Not started
+1095,110,GM32a-4,Depravity,moral corruption,,,,✓,,,,,,,,,,,,,0,In progress
+1096,110,GM32a-5,Dilettante,a dabbler without serious commitment,,,,✓,,,,,,,,,,,,,0,In progress
+1097,110,GM32a-6,Effrontery,insolent boldness,,,,✓,,,,,,,,,,,,,0,In progress
+1098,110,GM32a-7,Encroach,intrude gradually,,,,✓,,,,,,,,,,,,,0,In progress
 1099,110,GM32a-8,Endow,provide with a quality or fund,,,,,,,,,,,,,,,,,0,Not started
 1100,110,GM32b-1,Entreat,ask earnestly,,,,,,,,,,,,,,,,,0,Not started
 1101,111,GM32b-2,Gregarious,sociable; fond of company,,,,,,,,,,,,,,,,,0,Not started
